@@ -62,6 +62,8 @@ First victory grants that boss’s relic, usable once per battle. The city use r
 
 # Balance check
 
+> Historical standard-enemy study. [Current boss tests and limitations](engineering.md) use the live turn engine. See [the current purchasing route](launch.md) for prototype stock and prices.
+
 These numbers are a prototype. Each of 64 keepers faces five acts, three heavy attack timings and three tactics for 2,880 deterministic runs. Rates measure scenarios won before the scripted death. They do not predict player success.
 
 Strike deals 18 and restores 1 vigour. Spell deals 24 for 3. Start with 4 of 6. Guard blocks 75% and restores 3. The first heavy lands on turn 2, 3 or 4 and repeats every three turns. The next turn exposes a ×1.6 weakness. Cap 30 turns.

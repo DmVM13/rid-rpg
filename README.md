@@ -18,6 +18,8 @@ She smiles. “Well. I’ve had less to worry about.”
 
 ![Lantern Town, Japan](client/art/lanterns.webp)
 
+[Start here for implementation](CLAUDE.md) · [Game design](docs/production.md) · [Engineering and QA](docs/engineering.md) · [Launch and monetisation](docs/launch.md)
+
 ## Play the reference chapter
 
 With Node 20 or newer, run `npm run check` at the repository root. No dependency installation, account or secret is required. Open `dist/RID-Playtest.html` in a modern browser. Reopen the same file in the same browser to resume if local storage is enabled. The decision log can be exported under the information icon.
