@@ -1,0 +1,1658 @@
+{
+  "file": "client/art/houses/egy-parts.webp",
+  "size": [
+    1536,
+    839
+  ],
+  "cell": [
+    362,
+    543
+  ],
+  "draw": [
+    4,
+    3,
+    6,
+    8,
+    10,
+    2,
+    1,
+    0,
+    5,
+    7,
+    9
+  ],
+  "heroes": [
+    {
+      "id": "egy.keeper.1",
+      "name": "Hori",
+      "layers": [
+        {
+          "name": "head",
+          "parent": "chest",
+          "origin": [
+            154,
+            6
+          ],
+          "pivot": [
+            30,
+            89
+          ],
+          "rect": [
+            141,
+            573,
+            83,
+            99
+          ]
+        },
+        {
+          "name": "chest",
+          "parent": "coat",
+          "origin": [
+            116,
+            92
+          ],
+          "pivot": [
+            79,
+            138
+          ],
+          "rect": [
+            675,
+            251,
+            140,
+            142
+          ]
+        },
+        {
+          "name": "coat",
+          "parent": null,
+          "origin": [
+            93,
+            223
+          ],
+          "pivot": [
+            102,
+            45
+          ],
+          "rect": [
+            768,
+            4,
+            209,
+            226
+          ]
+        },
+        {
+          "name": "legL",
+          "parent": "coat",
+          "origin": [
+            89,
+            434
+          ],
+          "pivot": [
+            50,
+            2
+          ],
+          "rect": [
+            344,
+            573,
+            110,
+            98
+          ]
+        },
+        {
+          "name": "legR",
+          "parent": "coat",
+          "origin": [
+            193,
+            434
+          ],
+          "pivot": [
+            57,
+            2
+          ],
+          "rect": [
+            746,
+            573,
+            115,
+            93
+          ]
+        },
+        {
+          "name": "armL",
+          "parent": "chest",
+          "origin": [
+            90,
+            115
+          ],
+          "pivot": [
+            38,
+            22
+          ],
+          "rect": [
+            232,
+            573,
+            58,
+            99
+          ]
+        },
+        {
+          "name": "armR",
+          "parent": "chest",
+          "origin": [
+            244,
+            115
+          ],
+          "pivot": [
+            15,
+            23
+          ],
+          "rect": [
+            298,
+            573,
+            38,
+            99
+          ]
+        },
+        {
+          "name": "sleeveL",
+          "parent": "armL",
+          "origin": [
+            88,
+            208
+          ],
+          "pivot": [
+            29,
+            3
+          ],
+          "rect": [
+            568,
+            681,
+            44,
+            61
+          ]
+        },
+        {
+          "name": "sleeveR",
+          "parent": "armR",
+          "origin": [
+            248,
+            208
+          ],
+          "pivot": [
+            28,
+            3
+          ],
+          "rect": [
+            620,
+            681,
+            46,
+            61
+          ]
+        },
+        {
+          "name": "handL",
+          "parent": "sleeveL",
+          "origin": [
+            88,
+            263
+          ],
+          "pivot": [
+            18,
+            3
+          ],
+          "rect": [
+            4,
+            777,
+            50,
+            58
+          ]
+        },
+        {
+          "name": "handR",
+          "parent": "sleeveR",
+          "origin": [
+            250,
+            263
+          ],
+          "pivot": [
+            40,
+            3
+          ],
+          "rect": [
+            62,
+            777,
+            58,
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.2",
+      "name": "Merit",
+      "layers": [
+        {
+          "name": "head",
+          "parent": "chest",
+          "origin": [
+            119,
+            9
+          ],
+          "pivot": [
+            61,
+            90
+          ],
+          "rect": [
+            1395,
+            427,
+            117,
+            100
+          ]
+        },
+        {
+          "name": "chest",
+          "parent": "coat",
+          "origin": [
+            115,
+            94
+          ],
+          "pivot": [
+            76,
+            136
+          ],
+          "rect": [
+            1353,
+            251,
+            124,
+            139
+          ]
+        },
+        {
+          "name": "coat",
+          "parent": null,
+          "origin": [
+            88,
+            223
+          ],
+          "pivot": [
+            103,
+            45
+          ],
+          "rect": [
+            397,
+            4,
+            171,
+            233
+          ]
+        },
+        {
+          "name": "legL",
+          "parent": "coat",
+          "origin": [
+            87,
+            441
+          ],
+          "pivot": [
+            48,
+            2
+          ],
+          "rect": [
+            1198,
+            573,
+            108,
+            90
+          ]
+        },
+        {
+          "name": "legR",
+          "parent": "coat",
+          "origin": [
+            189,
+            441
+          ],
+          "pivot": [
+            57,
+            2
+          ],
+          "rect": [
+            363,
+            681,
+            98,
+            83
+          ]
+        },
+        {
+          "name": "armL",
+          "parent": "chest",
+          "origin": [
+            93,
+            120
+          ],
+          "pivot": [
+            37,
+            21
+          ],
+          "rect": [
+            570,
+            573,
+            51,
+            96
+          ]
+        },
+        {
+          "name": "armR",
+          "parent": "chest",
+          "origin": [
+            231,
+            140
+          ],
+          "pivot": [
+            17,
+            2
+          ],
+          "rect": [
+            515,
+            681,
+            20,
+            76
+          ]
+        },
+        {
+          "name": "sleeveL",
+          "parent": "armL",
+          "origin": [
+            81,
+            210
+          ],
+          "pivot": [
+            23,
+            3
+          ],
+          "rect": [
+            674,
+            681,
+            53,
+            61
+          ]
+        },
+        {
+          "name": "sleeveR",
+          "parent": "armR",
+          "origin": [
+            230,
+            210
+          ],
+          "pivot": [
+            28,
+            3
+          ],
+          "rect": [
+            735,
+            681,
+            45,
+            61
+          ]
+        },
+        {
+          "name": "handL",
+          "parent": "sleeveL",
+          "origin": [
+            76,
+            265
+          ],
+          "pivot": [
+            17,
+            3
+          ],
+          "rect": [
+            128,
+            777,
+            58,
+            58
+          ]
+        },
+        {
+          "name": "handR",
+          "parent": "sleeveR",
+          "origin": [
+            232,
+            265
+          ],
+          "pivot": [
+            40,
+            3
+          ],
+          "rect": [
+            194,
+            777,
+            56,
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.3",
+      "name": "Nebamun",
+      "layers": [
+        {
+          "name": "head",
+          "parent": "chest",
+          "origin": [
+            120,
+            5
+          ],
+          "pivot": [
+            59,
+            93
+          ],
+          "rect": [
+            1051,
+            427,
+            103,
+            103
+          ]
+        },
+        {
+          "name": "chest",
+          "parent": "coat",
+          "origin": [
+            94,
+            94
+          ],
+          "pivot": [
+            91,
+            136
+          ],
+          "rect": [
+            823,
+            251,
+            154,
+            140
+          ]
+        },
+        {
+          "name": "coat",
+          "parent": null,
+          "origin": [
+            73,
+            223
+          ],
+          "pivot": [
+            112,
+            45
+          ],
+          "rect": [
+            985,
+            251,
+            222,
+            140
+          ]
+        },
+        {
+          "name": "legL",
+          "parent": "coat",
+          "origin": [
+            68,
+            348
+          ],
+          "pivot": [
+            61,
+            2
+          ],
+          "rect": [
+            1232,
+            4,
+            121,
+            184
+          ]
+        },
+        {
+          "name": "legR",
+          "parent": "coat",
+          "origin": [
+            183,
+            348
+          ],
+          "pivot": [
+            57,
+            2
+          ],
+          "rect": [
+            1361,
+            4,
+            118,
+            177
+          ]
+        },
+        {
+          "name": "armL",
+          "parent": "chest",
+          "origin": [
+            72,
+            118
+          ],
+          "pivot": [
+            48,
+            22
+          ],
+          "rect": [
+            869,
+            573,
+            67,
+            93
+          ]
+        },
+        {
+          "name": "armR",
+          "parent": "chest",
+          "origin": [
+            232,
+            118
+          ],
+          "pivot": [
+            14,
+            23
+          ],
+          "rect": [
+            944,
+            573,
+            36,
+            93
+          ]
+        },
+        {
+          "name": "sleeveL",
+          "parent": "armL",
+          "origin": [
+            67,
+            205
+          ],
+          "pivot": [
+            34,
+            3
+          ],
+          "rect": [
+            788,
+            681,
+            64,
+            61
+          ]
+        },
+        {
+          "name": "sleeveR",
+          "parent": "armR",
+          "origin": [
+            240,
+            205
+          ],
+          "pivot": [
+            28,
+            3
+          ],
+          "rect": [
+            860,
+            681,
+            48,
+            61
+          ]
+        },
+        {
+          "name": "handL",
+          "parent": "sleeveL",
+          "origin": [
+            68,
+            260
+          ],
+          "pivot": [
+            22,
+            3
+          ],
+          "rect": [
+            258,
+            777,
+            63,
+            58
+          ]
+        },
+        {
+          "name": "handR",
+          "parent": "sleeveR",
+          "origin": [
+            242,
+            260
+          ],
+          "pivot": [
+            40,
+            3
+          ],
+          "rect": [
+            329,
+            777,
+            60,
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.4",
+      "name": "Tia",
+      "layers": [
+        {
+          "name": "head",
+          "parent": "chest",
+          "origin": [
+            115,
+            6
+          ],
+          "pivot": [
+            60,
+            95
+          ],
+          "rect": [
+            942,
+            427,
+            101,
+            105
+          ]
+        },
+        {
+          "name": "chest",
+          "parent": "coat",
+          "origin": [
+            113,
+            95
+          ],
+          "pivot": [
+            69,
+            135
+          ],
+          "rect": [
+            4,
+            427,
+            121,
+            138
+          ]
+        },
+        {
+          "name": "coat",
+          "parent": null,
+          "origin": [
+            91,
+            223
+          ],
+          "pivot": [
+            91,
+            45
+          ],
+          "rect": [
+            576,
+            4,
+            184,
+            232
+          ]
+        },
+        {
+          "name": "legL",
+          "parent": "coat",
+          "origin": [
+            89,
+            440
+          ],
+          "pivot": [
+            37,
+            2
+          ],
+          "rect": [
+            1093,
+            573,
+            97,
+            92
+          ]
+        },
+        {
+          "name": "legR",
+          "parent": "coat",
+          "origin": [
+            180,
+            440
+          ],
+          "pivot": [
+            57,
+            2
+          ],
+          "rect": [
+            222,
+            681,
+            99,
+            86
+          ]
+        },
+        {
+          "name": "armL",
+          "parent": "chest",
+          "origin": [
+            99,
+            121
+          ],
+          "pivot": [
+            21,
+            22
+          ],
+          "rect": [
+            629,
+            573,
+            40,
+            95
+          ]
+        },
+        {
+          "name": "armR",
+          "parent": "chest",
+          "origin": [
+            226,
+            144
+          ],
+          "pivot": [
+            14,
+            0
+          ],
+          "rect": [
+            543,
+            681,
+            17,
+            72
+          ]
+        },
+        {
+          "name": "sleeveL",
+          "parent": "armL",
+          "origin": [
+            87,
+            210
+          ],
+          "pivot": [
+            20,
+            3
+          ],
+          "rect": [
+            916,
+            681,
+            52,
+            61
+          ]
+        },
+        {
+          "name": "sleeveR",
+          "parent": "armR",
+          "origin": [
+            226,
+            210
+          ],
+          "pivot": [
+            28,
+            3
+          ],
+          "rect": [
+            976,
+            681,
+            40,
+            61
+          ]
+        },
+        {
+          "name": "handL",
+          "parent": "sleeveL",
+          "origin": [
+            82,
+            265
+          ],
+          "pivot": [
+            14,
+            3
+          ],
+          "rect": [
+            397,
+            777,
+            55,
+            58
+          ]
+        },
+        {
+          "name": "handR",
+          "parent": "sleeveR",
+          "origin": [
+            228,
+            265
+          ],
+          "pivot": [
+            40,
+            3
+          ],
+          "rect": [
+            460,
+            777,
+            54,
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.5",
+      "name": "Senmut",
+      "layers": [
+        {
+          "name": "head",
+          "parent": "chest",
+          "origin": [
+            133,
+            6
+          ],
+          "pivot": [
+            54,
+            92
+          ],
+          "rect": [
+            1282,
+            427,
+            105,
+            102
+          ]
+        },
+        {
+          "name": "chest",
+          "parent": "coat",
+          "origin": [
+            80,
+            92
+          ],
+          "pivot": [
+            124,
+            138
+          ],
+          "rect": [
+            479,
+            251,
+            188,
+            149
+          ]
+        },
+        {
+          "name": "coat",
+          "parent": null,
+          "origin": [
+            59,
+            223
+          ],
+          "pivot": [
+            145,
+            45
+          ],
+          "rect": [
+            985,
+            4,
+            239,
+            217
+          ]
+        },
+        {
+          "name": "legL",
+          "parent": "coat",
+          "origin": [
+            68,
+            425
+          ],
+          "pivot": [
+            80,
+            2
+          ],
+          "rect": [
+            562,
+            427,
+            140,
+            112
+          ]
+        },
+        {
+          "name": "legR",
+          "parent": "coat",
+          "origin": [
+            202,
+            425
+          ],
+          "pivot": [
+            57,
+            2
+          ],
+          "rect": [
+            710,
+            427,
+            106,
+            108
+          ]
+        },
+        {
+          "name": "armL",
+          "parent": "chest",
+          "origin": [
+            81,
+            118
+          ],
+          "pivot": [
+            62,
+            22
+          ],
+          "rect": [
+            4,
+            573,
+            84,
+            100
+          ]
+        },
+        {
+          "name": "armR",
+          "parent": "chest",
+          "origin": [
+            246,
+            118
+          ],
+          "pivot": [
+            15,
+            23
+          ],
+          "rect": [
+            96,
+            573,
+            37,
+            100
+          ]
+        },
+        {
+          "name": "sleeveL",
+          "parent": "armL",
+          "origin": [
+            83,
+            212
+          ],
+          "pivot": [
+            51,
+            3
+          ],
+          "rect": [
+            1024,
+            681,
+            83,
+            61
+          ]
+        },
+        {
+          "name": "sleeveR",
+          "parent": "armR",
+          "origin": [
+            249,
+            212
+          ],
+          "pivot": [
+            28,
+            3
+          ],
+          "rect": [
+            1115,
+            681,
+            50,
+            61
+          ]
+        },
+        {
+          "name": "handL",
+          "parent": "sleeveL",
+          "origin": [
+            83,
+            267
+          ],
+          "pivot": [
+            40,
+            3
+          ],
+          "rect": [
+            522,
+            777,
+            81,
+            58
+          ]
+        },
+        {
+          "name": "handR",
+          "parent": "sleeveR",
+          "origin": [
+            251,
+            267
+          ],
+          "pivot": [
+            40,
+            3
+          ],
+          "rect": [
+            611,
+            777,
+            60,
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.6",
+      "name": "Ankhesen",
+      "layers": [
+        {
+          "name": "head",
+          "parent": "chest",
+          "origin": [
+            117,
+            8
+          ],
+          "pivot": [
+            59,
+            93
+          ],
+          "rect": [
+            1162,
+            427,
+            112,
+            103
+          ]
+        },
+        {
+          "name": "chest",
+          "parent": "coat",
+          "origin": [
+            108,
+            94
+          ],
+          "pivot": [
+            73,
+            136
+          ],
+          "rect": [
+            1215,
+            251,
+            130,
+            140
+          ]
+        },
+        {
+          "name": "coat",
+          "parent": null,
+          "origin": [
+            94,
+            223
+          ],
+          "pivot": [
+            87,
+            45
+          ],
+          "rect": [
+            190,
+            4,
+            199,
+            234
+          ]
+        },
+        {
+          "name": "legL",
+          "parent": "coat",
+          "origin": [
+            88,
+            442
+          ],
+          "pivot": [
+            37,
+            2
+          ],
+          "rect": [
+            988,
+            573,
+            97,
+            93
+          ]
+        },
+        {
+          "name": "legR",
+          "parent": "coat",
+          "origin": [
+            179,
+            442
+          ],
+          "pivot": [
+            57,
+            2
+          ],
+          "rect": [
+            4,
+            681,
+            114,
+            88
+          ]
+        },
+        {
+          "name": "armL",
+          "parent": "chest",
+          "origin": [
+            93,
+            121
+          ],
+          "pivot": [
+            24,
+            22
+          ],
+          "rect": [
+            462,
+            573,
+            56,
+            98
+          ]
+        },
+        {
+          "name": "armR",
+          "parent": "chest",
+          "origin": [
+            227,
+            121
+          ],
+          "pivot": [
+            15,
+            23
+          ],
+          "rect": [
+            526,
+            573,
+            36,
+            98
+          ]
+        },
+        {
+          "name": "sleeveL",
+          "parent": "armL",
+          "origin": [
+            94,
+            213
+          ],
+          "pivot": [
+            24,
+            3
+          ],
+          "rect": [
+            1173,
+            681,
+            56,
+            61
+          ]
+        },
+        {
+          "name": "sleeveR",
+          "parent": "armR",
+          "origin": [
+            229,
+            213
+          ],
+          "pivot": [
+            28,
+            3
+          ],
+          "rect": [
+            1237,
+            681,
+            56,
+            61
+          ]
+        },
+        {
+          "name": "handL",
+          "parent": "sleeveL",
+          "origin": [
+            89,
+            268
+          ],
+          "pivot": [
+            18,
+            3
+          ],
+          "rect": [
+            679,
+            777,
+            59,
+            58
+          ]
+        },
+        {
+          "name": "handR",
+          "parent": "sleeveR",
+          "origin": [
+            231,
+            268
+          ],
+          "pivot": [
+            40,
+            3
+          ],
+          "rect": [
+            746,
+            777,
+            69,
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.7",
+      "name": "Pepi",
+      "layers": [
+        {
+          "name": "head",
+          "parent": "chest",
+          "origin": [
+            124,
+            3
+          ],
+          "pivot": [
+            52,
+            98
+          ],
+          "rect": [
+            824,
+            427,
+            110,
+            108
+          ]
+        },
+        {
+          "name": "chest",
+          "parent": "coat",
+          "origin": [
+            94,
+            99
+          ],
+          "pivot": [
+            90,
+            131
+          ],
+          "rect": [
+            133,
+            427,
+            147,
+            135
+          ]
+        },
+        {
+          "name": "coat",
+          "parent": null,
+          "origin": [
+            68,
+            223
+          ],
+          "pivot": [
+            116,
+            45
+          ],
+          "rect": [
+            248,
+            251,
+            223,
+            160
+          ]
+        },
+        {
+          "name": "legL",
+          "parent": "coat",
+          "origin": [
+            71,
+            368
+          ],
+          "pivot": [
+            57,
+            2
+          ],
+          "rect": [
+            4,
+            251,
+            117,
+            168
+          ]
+        },
+        {
+          "name": "legR",
+          "parent": "coat",
+          "origin": [
+            182,
+            368
+          ],
+          "pivot": [
+            57,
+            2
+          ],
+          "rect": [
+            129,
+            251,
+            111,
+            163
+          ]
+        },
+        {
+          "name": "armL",
+          "parent": "chest",
+          "origin": [
+            83,
+            121
+          ],
+          "pivot": [
+            37,
+            22
+          ],
+          "rect": [
+            1314,
+            573,
+            56,
+            90
+          ]
+        },
+        {
+          "name": "armR",
+          "parent": "chest",
+          "origin": [
+            230,
+            125
+          ],
+          "pivot": [
+            15,
+            19
+          ],
+          "rect": [
+            329,
+            681,
+            26,
+            86
+          ]
+        },
+        {
+          "name": "sleeveL",
+          "parent": "armL",
+          "origin": [
+            74,
+            205
+          ],
+          "pivot": [
+            27,
+            3
+          ],
+          "rect": [
+            1301,
+            681,
+            45,
+            61
+          ]
+        },
+        {
+          "name": "sleeveR",
+          "parent": "armR",
+          "origin": [
+            233,
+            205
+          ],
+          "pivot": [
+            28,
+            3
+          ],
+          "rect": [
+            1354,
+            681,
+            41,
+            61
+          ]
+        },
+        {
+          "name": "handL",
+          "parent": "sleeveL",
+          "origin": [
+            67,
+            260
+          ],
+          "pivot": [
+            23,
+            3
+          ],
+          "rect": [
+            823,
+            777,
+            55,
+            58
+          ]
+        },
+        {
+          "name": "handR",
+          "parent": "sleeveR",
+          "origin": [
+            247,
+            260
+          ],
+          "pivot": [
+            28,
+            3
+          ],
+          "rect": [
+            886,
+            777,
+            48,
+            58
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.8",
+      "name": "Nofret",
+      "layers": [
+        {
+          "name": "head",
+          "parent": "chest",
+          "origin": [
+            113,
+            5
+          ],
+          "pivot": [
+            71,
+            104
+          ],
+          "rect": [
+            433,
+            427,
+            121,
+            114
+          ]
+        },
+        {
+          "name": "chest",
+          "parent": "coat",
+          "origin": [
+            110,
+            105
+          ],
+          "pivot": [
+            84,
+            125
+          ],
+          "rect": [
+            288,
+            427,
+            137,
+            128
+          ]
+        },
+        {
+          "name": "coat",
+          "parent": null,
+          "origin": [
+            89,
+            223
+          ],
+          "pivot": [
+            105,
+            45
+          ],
+          "rect": [
+            4,
+            4,
+            178,
+            239
+          ]
+        },
+        {
+          "name": "legL",
+          "parent": "coat",
+          "origin": [
+            99,
+            447
+          ],
+          "pivot": [
+            39,
+            2
+          ],
+          "rect": [
+            1378,
+            573,
+            99,
+            90
+          ]
+        },
+        {
+          "name": "legR",
+          "parent": "coat",
+          "origin": [
+            192,
+            447
+          ],
+          "pivot": [
+            57,
+            2
+          ],
+          "rect": [
+            126,
+            681,
+            88,
+            88
+          ]
+        },
+        {
+          "name": "armL",
+          "parent": "chest",
+          "origin": [
+            91,
+            129
+          ],
+          "pivot": [
+            37,
+            22
+          ],
+          "rect": [
+            677,
+            573,
+            61,
+            95
+          ]
+        },
+        {
+          "name": "armR",
+          "parent": "chest",
+          "origin": [
+            236,
+            144
+          ],
+          "pivot": [
+            21,
+            8
+          ],
+          "rect": [
+            469,
+            681,
+            38,
+            80
+          ]
+        },
+        {
+          "name": "sleeveL",
+          "parent": "armL",
+          "origin": [
+            81,
+            218
+          ],
+          "pivot": [
+            40,
+            3
+          ],
+          "rect": [
+            1403,
+            681,
+            72,
+            61
+          ]
+        },
+        {
+          "name": "sleeveR",
+          "parent": "armR",
+          "origin": [
+            235,
+            218
+          ],
+          "pivot": [
+            28,
+            3
+          ],
+          "rect": [
+            1483,
+            681,
+            47,
+            61
+          ]
+        },
+        {
+          "name": "handL",
+          "parent": "sleeveL",
+          "origin": [
+            85,
+            273
+          ],
+          "pivot": [
+            25,
+            3
+          ],
+          "rect": [
+            942,
+            777,
+            66,
+            58
+          ]
+        },
+        {
+          "name": "handR",
+          "parent": "sleeveR",
+          "origin": [
+            237,
+            273
+          ],
+          "pivot": [
+            40,
+            3
+          ],
+          "rect": [
+            1016,
+            777,
+            60,
+            58
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -67,8 +67,8 @@ test('Artist queue includes all 64 portrait IDs, 24 opponents and forty location
   const jobs=artList();
   assert.equal(new Set(jobs.map(j=>j.id)).size,144);
   const references=jobs.filter(j=>j.status==='prototype');
-  assert.equal(references.length,13);
+  assert.equal(references.length,69);
   assert.ok(references.every(j=>existsSync(j.path)));
-  assert.deepEqual(references.flatMap(j=>j.tile===null?[]:[j.tile]),Array.from({length:12},(_,i)=>i));
+  assert.deepEqual(references.filter(j=>j.id.startsWith('jap.')).flatMap(j=>j.tile===null?[]:[j.tile]),Array.from({length:12},(_,i)=>i));
   assert.ok(jobs.every(j=>j.label&&j.brief));
 });

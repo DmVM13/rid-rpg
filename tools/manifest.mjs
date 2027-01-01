@@ -7,10 +7,12 @@ export function artList() {
   for(const id of worlds){
     const {story:s}=load(id);
     const add=(part,label,brief,tile=null)=>{
-      const available=id==='jap'&&(tile!==null||part==='panorama');
-      const file=tile===null?'lanterns.webp':'family.webp';
+      const keeper=part.startsWith('keeper.');
+      const available=keeper||(id==='jap'&&(tile!==null||part==='panorama'));
+      const file=keeper&&id!=='jap'?'houses/'+id+'-faces.webp':tile===null?'lanterns.webp':'family.webp';
       out.push({id:id+'.'+part,region:s.area,label,brief,status:available?'prototype':'needed',
-        path:available?'client/art/'+file:null,tile:available?tile:null});
+        path:available?'client/art/'+file:null,tile:available?tile:null,...(keeper?{
+        grid:[4,id==='jap'?3:2],rig:'client/art/houses/'+id+'.json',layers:11}: {})});
     };
     s.cast.forEach((c,i)=>add('keeper.'+(i+1),c.name,c.bio,i));
     s.roster.slice(6).forEach((k,i)=>add('boss.'+k,s.creatures[k],s.bossStories[i][4],8+i));
