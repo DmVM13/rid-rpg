@@ -1,0 +1,223 @@
+{
+  "id": "jap",
+  "area": "Japan",
+  "gate": "The Bridge",
+  "family": "House of the Onmyōji",
+  "title": "Rain on Tuesday",
+  "intro": "On the day the city expects a prophecy of ruin, a calf with a human face predicts rain on Tuesday. The court laughs. You buy paper that will take ink in the wet.",
+  "gift": "Moment of Stillness. Strike immediately after guarding for +70%. Paper Seal. Foxfire, Threshold Salt, Norito.",
+  "witness": "Kudan gets one true prediction per life. Each time it returns with the same ink stain on its cheek.",
+  "town": "A hundred spirits arrive at dusk. Your house must politely refuse each one. Every missed bow lengthens the bridge by a human stride. It used to be six planks long.",
+  "cast": [
+    {
+      "name": "Kenji",
+      "role": 1,
+      "bio": "Knows every angle of a bow. Once mistook his own shadow for a guest."
+    },
+    {
+      "name": "Ayame",
+      "role": 5,
+      "bio": "Paints maps meant to be read underwater."
+    },
+    {
+      "name": "Taro",
+      "role": 3,
+      "bio": "Delivers letters to vanished addresses and takes replies as payment."
+    },
+    {
+      "name": "Yuki",
+      "role": 2,
+      "bio": "Reads brush pressure. Always lays a second sheet underneath."
+    },
+    {
+      "name": "Haruto",
+      "role": 0,
+      "bio": "A carpenter hopes to give back the strides the bridge stole."
+    },
+    {
+      "name": "Sakiko",
+      "role": 4,
+      "bio": "Recognises visitors in steam. Serves cold tea to those in hiding."
+    },
+    {
+      "name": "Ren",
+      "role": 7,
+      "bio": "Forges swords for duels in which neither side strikes first. Impatient by nature."
+    },
+    {
+      "name": "Midori",
+      "role": 6,
+      "bio": "Sells routes, keeping the shortest for a sister beyond the river."
+    }
+  ],
+  "roster": [
+    "hit",
+    "kap",
+    "yur",
+    "ten",
+    "tsu",
+    "oni",
+    "kit",
+    "gas",
+    "oro"
+  ],
+  "tells": [
+    1,
+    2,
+    5,
+    0,
+    3,
+    0
+  ],
+  "cities": [
+    "Lantern Town",
+    "Lower Baths",
+    "Tengu Port",
+    "Seal Court",
+    "Six Planks"
+  ],
+  "travel": "Wet a scroll fold and cross the reflected bridge.",
+  "bossStories": [
+    [
+      "The Fox ruled under three names. She can stand in line for others and hides lost households from inspection.",
+      "She bows for an unseen guest, lengthening the bridge.",
+      "The map alone can prove her foster family lived across the river.",
+      "In I a lost boatman collects a lamp when shown the print.",
+      "The reflection smiles. Cover your eyes and seal the shadow."
+    ],
+    [
+      "The giant is made of people denied individual graves. The bridge counts them as one.",
+      "He cannot pass sideways. Separate the crowd.",
+      "Lost streets bind them together again around a postman.",
+      "Return a tablet in II to deliver mail to a drowned home.",
+      "Teeth chatter. Guard the wave then address each person."
+    ],
+    [
+      "Eight heads can watch eight roads at once. Only the bridge keeper sees the blank strip.",
+      "Eight streams run uphill.",
+      "Each head blames another for losing a traveller. Their tails encircle town.",
+      "A ferry returns in III with a spare oar.",
+      "Seven heads bow. Guard the eighth head and answer with the roll."
+    ]
+  ],
+  "relics": [
+    [
+      "Fox Print",
+      "A decoy takes up to 9 for 1 vigour.",
+      "Recalls a boatman."
+    ],
+    [
+      "Address Slip",
+      "Expose a target. Other enemies deal +2.",
+      "Shows a drowned home."
+    ],
+    [
+      "Eighth Cup",
+      "Double one tonic up to 40 healing. Block the next.",
+      "Ferry ticket."
+    ]
+  ],
+  "wares": [
+    "Crossing Blade",
+    "Laced Scales",
+    "Silk Knot",
+    "Lacquer",
+    "Ren"
+  ],
+  "truth": "There were nine thresholds.",
+  "reveal": "Kudan spent one life per forecast because all other words vanished. Raindrops fell on different lost places each time. Once the family assembled the sheets there was no need to repeat the warning. A day later Kudan gets the weather wrong and is immensely proud.",
+  "memory": "Wait for rain inside a memory. Water reads the reverse of a scroll.",
+  "sources": "Kojiki and [Kokugakuin](https://www2.kokugakuin.ac.jp/ijcc/wp/glossary/def_Y.html) for Orochi. The [night parade](https://www.ndl.go.jp/en/imagebank/theme/100yagyoemaki) and [Kudan](https://www.jstage.jst.go.jp/article/nihonbungaku/54/11/54_KJ00009683185/_article/-char/en) belong to distinct traditions. The bridge and forecast are fictional.",
+  "base": 104,
+  "curse": [
+    "Unreturned Bow",
+    "Taking a heavy turn without guarding costs 3 health.",
+    "Powerful counter",
+    "Casting after guarding forfeits the strike bonus."
+  ],
+  "clans": [
+    {
+      "name": "Swordsmiths",
+      "gift": "+3 strength."
+    },
+    {
+      "name": "House of Tea",
+      "gift": "+2 starting vigour."
+    },
+    {
+      "name": "Fox Blood",
+      "gift": "+2 spirit, +1 vigour, −5 health."
+    }
+  ],
+  "creatures": {
+    "hit": "Soul Light",
+    "kap": "Kappa",
+    "yur": "Ghost",
+    "ten": "Tengu",
+    "tsu": "Earth Spider",
+    "oni": "Oni",
+    "kit": "Nine-Tailed Fox",
+    "gas": "Bone Giant",
+    "oro": "Yamata no Orochi"
+  },
+  "acts": [
+    {
+      "name": "Kenji",
+      "title": "One Extra Light",
+      "ending": "You catch the Fox bowing twice. You die. Your daughter inherits a scroll where raindrops map the city.",
+      "boss": "kit",
+      "city": "Lantern Town",
+      "memory": null,
+      "events": [
+        "jap_9",
+        "jap_10"
+      ]
+    },
+    {
+      "name": "Ayame",
+      "title": "Address",
+      "ending": "You part the giant’s bones by addressing each in turn. You die. Addresses appear on the underside of the paper.",
+      "boss": "gas",
+      "city": "Lower Baths",
+      "memory": 1,
+      "events": [
+        "jap_11",
+        "jap_12"
+      ]
+    },
+    {
+      "name": "Taro",
+      "title": "Ten Vacancies",
+      "ending": "You win the map from the Fox and die pinning it to the rail. Your daughter seals each missing street.",
+      "boss": "kit",
+      "city": "Tengu Port",
+      "memory": 2,
+      "events": [
+        "jap_13",
+        "jap_14"
+      ]
+    },
+    {
+      "name": "Yuki",
+      "title": "The Calf’s Words",
+      "ending": "You defeat the giant by returning each bone to its address. You die drying the sheets. Your son sews them face in.",
+      "boss": "gas",
+      "city": "Seal Court",
+      "memory": 3,
+      "events": [
+        "jap_15"
+      ]
+    },
+    {
+      "name": "Haruto",
+      "title": "Rain Map",
+      "ending": "Seven heads bow in defeat. The eighth asks who you are. You name your predecessors. It bows too. You die. At dawn your daughter leads Kudan across six planks.",
+      "boss": "oro",
+      "city": "Six Planks",
+      "memory": 4,
+      "events": [
+        "jap_16"
+      ]
+    }
+  ]
+}

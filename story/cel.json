@@ -1,0 +1,223 @@
+{
+  "id": "cel",
+  "area": "Ireland",
+  "gate": "The Hill",
+  "family": "Children of the Mistletoe",
+  "title": "A Guest Until Morning",
+  "intro": "A stranger at supper is suing your family. You ask when he was invited. He points to an oak table leg. “When that still grew acorns.”",
+  "gift": "Green Blood. Heal 2 each turn. Blackthorn. Beltane Fire, Hill Salt, Geis.",
+  "witness": "Tuan the Rememberer. Stag, boar, bird of prey, salmon and man again. Hates hearing his story served with fish.",
+  "town": "At Samhain the family must seal the hill and grant shelter to anyone who asks. Your ancestors called the hill a house to satisfy both duties. Everyone locked inside now has a guest’s rights.",
+  "cast": [
+    {
+      "name": "Fintan",
+      "role": 0,
+      "bio": "An innkeeper who prescribes bread first for either hunger or a curse."
+    },
+    {
+      "name": "Niamh",
+      "role": 5,
+      "bio": "Keeps one pantry empty for guests who need a hiding place."
+    },
+    {
+      "name": "Conall",
+      "role": 3,
+      "bio": "Follows weeping. Would know his sister by her hiccups after tears."
+    },
+    {
+      "name": "Shiva",
+      "role": 2,
+      "bio": "Learns insulting verses. Courtiers tell the truth only in those."
+    },
+    {
+      "name": "Oisin",
+      "role": 7,
+      "bio": "Sets one place too many every morning."
+    },
+    {
+      "name": "Deirdre",
+      "role": 1,
+      "bio": "Fights with the shield her parents cut their wedding bread on."
+    },
+    {
+      "name": "Lorcan",
+      "role": 6,
+      "bio": "Cuts final words out of sentences to buy the condemned time."
+    },
+    {
+      "name": "Morna",
+      "role": 4,
+      "bio": "Drives white cattle towards voices under the hill. One answers in human speech."
+    }
+  ],
+  "roster": [
+    "wis",
+    "red",
+    "ban",
+    "cus",
+    "kel",
+    "fom",
+    "dul",
+    "wic",
+    "bal"
+  ],
+  "tells": [
+    1,
+    0,
+    5,
+    0,
+    5,
+    4
+  ],
+  "cities": [
+    "Guest Hall",
+    "Thorn Gate",
+    "Town of Mourners",
+    "Bards’ Village",
+    "High Table"
+  ],
+  "travel": "Turn a chair to the storyteller whose age you want.",
+  "bossStories": [
+    [
+      "Dullahan calls names even kin cannot say. The guests hired him as a court messenger.",
+      "A full reading will eject them before dawn.",
+      "He needs a new hearing to read Ethne’s name among the servers.",
+      "Return a court ribbon in I to seat the cooks in III.",
+      "The horse stops. Guard the cry and ring the buckle."
+    ],
+    [
+      "An elected king whose seven years never began. Each thorn guards a guest.",
+      "He smothers your dawn fire to keep his guests safe.",
+      "Thorns can no longer tell guard from prisoner. Free both.",
+      "Graft a thorn in II. A hedge guards a new inn in IV.",
+      "Buds open. Guard the bind and warm the roots."
+    ],
+    [
+      "Balor can see one wound across all of Tuan’s shapes.",
+      "Four bearers leave deep tracks by the table.",
+      "He must watch the approach and you stand in his gaze.",
+      "A mirrored cup in I reveals Ethne’s clause beneath the table.",
+      "Fourth ring pulls tight. Shield the others and keep looking."
+    ]
+  ],
+  "relics": [
+    [
+      "Court Buckle",
+      "Delay a hit one turn but add 3 to it.",
+      "Summons cooks."
+    ],
+    [
+      "Living Thorn",
+      "Deal 8 and lose 3 health.",
+      "Grows a hedge."
+    ],
+    [
+      "Mirrored Cup",
+      "Block a gaze for 3 vigour.",
+      "Reads the table."
+    ]
+  ],
+  "wares": [
+    "Thorn Staff",
+    "Yew Shield",
+    "Guest Brooch",
+    "Yew",
+    "Deirdre"
+  ],
+  "truth": "Your curse did not come from us. Those are her teeth marks.",
+  "reveal": "The king held back dawn because he would have to surrender the guests when their protection expired. Ethne wrote a clause beneath the table. After breakfast each guest may become a host. The first person invited is the king.",
+  "memory": "Begin where the audience usually interrupts the bard.",
+  "sources": "[Tuan’s story](https://ancienttexts.org/library/celtic/ctexts/tuan.html) gives a hawk in this version. [Second Battle of Mag Tuired](https://celt.ucc.ie/published/T300010.html) gives Balor’s lid. Kelpie, fairy hound and redcaps are overseas visitors from Scottish or Border traditions. The suit and court are fictional.",
+  "base": 98,
+  "curse": [
+    "Guest’s Hunger",
+    "A guest takes each second turn’s healing unless you guard.",
+    "Endurance",
+    "Burst outpaces regeneration."
+  ],
+  "clans": [
+    {
+      "name": "White Herd",
+      "gift": "+10 health."
+    },
+    {
+      "name": "Bards",
+      "gift": "+1 spirit, +1 vigour."
+    },
+    {
+      "name": "Shield Folk",
+      "gift": "+4 defence."
+    }
+  ],
+  "creatures": {
+    "wis": "Wisp",
+    "red": "Redcaps",
+    "ban": "Banshee",
+    "cus": "Fairy Hound",
+    "kel": "Kelpie",
+    "fom": "Fomorian",
+    "dul": "Dullahan",
+    "wic": "Thorn King",
+    "bal": "Balor"
+  },
+  "acts": [
+    {
+      "name": "Fintan",
+      "title": "The Claim",
+      "ending": "You halt the rider and die handing your daughter the pantry key. A plea for shelter hangs on every bundle.",
+      "boss": "dul",
+      "city": "Guest Hall",
+      "memory": null,
+      "events": [
+        "cel_9",
+        "cel_10"
+      ]
+    },
+    {
+      "name": "Niamh",
+      "title": "The King’s Morning",
+      "ending": "You dislodge the crown. His brow bears the curve on your wrist. You die. Your son keeps a thorn for grafting.",
+      "boss": "wic",
+      "city": "Thorn Gate",
+      "memory": 1,
+      "events": [
+        "cel_11",
+        "cel_12"
+      ]
+    },
+    {
+      "name": "Conall",
+      "title": "Unwept",
+      "ending": "You halt the rider when he calls your sister Ethne. Dying, you ask your daughter to keep her place. At night someone draws out the chair.",
+      "boss": "dul",
+      "city": "Town of Mourners",
+      "memory": 2,
+      "events": [
+        "cel_13",
+        "cel_14"
+      ]
+    },
+    {
+      "name": "Shiva",
+      "title": "Borrowed Skin",
+      "ending": "You unseat the king and tell Tuan about a funeral he ruined. He laughs and stands straight. You die. Your son plants the thorn by the table.",
+      "boss": "wic",
+      "city": "Bards’ Village",
+      "memory": 3,
+      "events": [
+        "cel_15"
+      ]
+    },
+    {
+      "name": "Oisin",
+      "title": "Breakfast",
+      "ending": "You hold his gaze until the eye shuts. “At last someone looked back.” You die. The hills close softly. Your daughter brings breakfast. Nobody has asked in nine centuries whether the guests are still hungry.",
+      "boss": "bal",
+      "city": "High Table",
+      "memory": 4,
+      "events": [
+        "cel_16"
+      ]
+    }
+  ]
+}

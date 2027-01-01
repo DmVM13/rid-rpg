@@ -1,0 +1,223 @@
+{
+  "id": "azt",
+  "area": "Mexico",
+  "gate": "The Steps",
+  "family": "Eagles and Jaguars",
+  "title": "The Name on the Sole",
+  "intro": "You find sandals on the top step. Their soles record everyone who carried fire here. The last picture shows you holding these sandals.",
+  "gift": "Sun Blood. Heal 20% of actual damage dealt. Heart Flame. New Fire, Salt of Texcoco, Flower and Song.",
+  "witness": "Xolotl, dusk dog. Guides the sun, yet turns each evening towards the workshop of a sandal maker who fixed his strap.",
+  "town": "The city keeps two records. Above, painters depict those who bring fire. Below, a cobbler draws all who helped them climb. The upper book has room for one more figure.",
+  "cast": [
+    {
+      "name": "Cuauhtli",
+      "role": 3,
+      "bio": "Counts every step aloud for the next carrier."
+    },
+    {
+      "name": "Xochitl",
+      "role": 4,
+      "bio": "A painter who can fold wings into a picture and return them alive."
+    },
+    {
+      "name": "Mixtli",
+      "role": 1,
+      "bio": "Guards an empty stall. Knows customers by the wear on their soles."
+    },
+    {
+      "name": "Citlali",
+      "role": 2,
+      "bio": "Makes sparks by ear. Must now work by touch."
+    },
+    {
+      "name": "Tonau",
+      "role": 7,
+      "bio": "Youngest bearer of the lower book. Records the people who carried it before him."
+    },
+    {
+      "name": "Nenetl",
+      "role": 6,
+      "bio": "Reads the direction of a procession from a scrap of featherwork."
+    },
+    {
+      "name": "Icnoyotl",
+      "role": 0,
+      "bio": "Reinforces the planting beds where night eats at the roots."
+    },
+    {
+      "name": "Yaretzi",
+      "role": 5,
+      "bio": "Releases eagles before dawn. Trusts only news that flies back."
+    }
+  ],
+  "roster": [
+    "cam",
+    "cha",
+    "cih",
+    "ahu",
+    "nah",
+    "tzi",
+    "mic",
+    "iti",
+    "cip"
+  ],
+  "tells": [
+    0,
+    4,
+    3,
+    2,
+    5,
+    0
+  ],
+  "cities": [
+    "Sandal Market",
+    "Water Garden",
+    "House of Paint",
+    "Ember Square",
+    "High Terrace"
+  ],
+  "travel": "Find a sole painting and step barefoot into it.",
+  "bossStories": [
+    [
+      "The lord of Mictlan counts fewer arrivals despite more funerals. The cobbler shod him to seek missing souls.",
+      "He collects all prints below. Recover one for a carrier.",
+      "He wants the awl to prove the missing were erased en route.",
+      "Set a print in I to open the back workshop.",
+      "Feet turn backwards. Guard the snare and reverse the step."
+    ],
+    [
+      "The Butterfly sees black thread against black stone. Her blades alone cut the bond to a footprint.",
+      "She severs straps so the carriers cannot be tracked.",
+      "Her wings can shelter the spark if folded in time.",
+      "Use a shard in II to read the reversed sandal pattern.",
+      "Wings go edge-on. Guard then trap the spark."
+    ],
+    [
+      "Cipactli bears the earth. Only it can feel something with no weight arrive.",
+      "Bowls fall. Their water stays still.",
+      "Rolling over will shake off the intruder and the cities too. Give the steps weight.",
+      "March with the lower book in III to find shoes for the dog.",
+      "Stone lightens. Brace then step with an ancestor."
+    ]
+  ],
+  "relics": [
+    [
+      "Stone Print",
+      "Next strike gains 9, guard disabled that turn.",
+      "Makes a step."
+    ],
+    [
+      "Obsidian Shard",
+      "Bypass 6 armour for 2 health.",
+      "Reads a reversed painting."
+    ],
+    [
+      "Earth Tooth",
+      "Reflect 12 wave damage, no healing this turn.",
+      "Weights the procession."
+    ]
+  ],
+  "wares": [
+    "Macuahuitl",
+    "Quilted Armour",
+    "Feather Badge",
+    "Obsidian",
+    "Nenetl"
+  ],
+  "truth": "Only someone who is remembered can stop it.",
+  "reveal": "The cobbler painted helpers on soles because tools could not enter the temple. Each time a keeper knelt, a helper faced the sun. The lower book is now read first, while its subjects are still in the square.",
+  "memory": "Watch the old procession from the cobbler’s place below.",
+  "sources": "[Florentine Codex VII, 6v](https://florentinecodex.getty.edu/es/book/7/folio/6v) for Xolotl’s transformations. [UNAM](https://e1.portalacademico.cch.unam.mx/alumno/historiademexico1/unidad2/culturamexica/cosmovisionyreligion) for the Fifth Sun. Camazotz is from the K’iche’ Popol Vuh and appears as a picture from a visiting storyteller. Chaneque vary regionally. The books and cobbler are inventions.",
+  "base": 94,
+  "curse": [
+    "Scorched Heart",
+    "Repeated attacks give no healing and cost 4 health. Overkill never counts.",
+    "Recovery through offence",
+    "No recovery on guard."
+  ],
+  "clans": [
+    {
+      "name": "Eagle Catchers",
+      "gift": "+3 strength."
+    },
+    {
+      "name": "Feather Workers",
+      "gift": "+2 vigour."
+    },
+    {
+      "name": "Chinampa Growers",
+      "gift": "Faster healing."
+    }
+  ],
+  "creatures": {
+    "cam": "Camazotz",
+    "cha": "Chaneque",
+    "cih": "Cihuateteo",
+    "ahu": "Ahuizotl",
+    "nah": "Jaguar Nahual",
+    "tzi": "Tzitzimime",
+    "mic": "Lord of Mictlan",
+    "iti": "Obsidian Butterfly",
+    "cip": "Cipactli"
+  },
+  "acts": [
+    {
+      "name": "Cuauhtli",
+      "title": "Burnt Heel",
+      "ending": "You win one extra step from the Lord of Mictlan. You die. Your daughter sees a heel print below the last stair.",
+      "boss": "mic",
+      "city": "Sandal Market",
+      "memory": null,
+      "events": [
+        "azt_9",
+        "azt_10"
+      ]
+    },
+    {
+      "name": "Xochitl",
+      "title": "Workshop",
+      "ending": "The Obsidian Butterfly cuts the straps. A drawing of folded wings stills her. Dying, you ask your son to find the maker.",
+      "boss": "iti",
+      "city": "Water Garden",
+      "memory": 1,
+      "events": [
+        "azt_11",
+        "azt_12"
+      ]
+    },
+    {
+      "name": "Mixtli",
+      "title": "Empty Stall",
+      "ending": "You wrest the awl that bound the lower book from the Lord of Mictlan. You die. Your daughter finds the maker’s mark, a reed over water.",
+      "boss": "mic",
+      "city": "House of Paint",
+      "memory": 2,
+      "events": [
+        "azt_13",
+        "azt_14"
+      ]
+    },
+    {
+      "name": "Citlali",
+      "title": "Smoke",
+      "ending": "You close the wings around a spark and die. Your son takes the upper book down and lays the two together.",
+      "boss": "iti",
+      "city": "Ember Square",
+      "memory": 3,
+      "events": [
+        "azt_15"
+      ]
+    },
+    {
+      "name": "Tonau",
+      "title": "Weight",
+      "ending": "You call the maker by his pet name, Two Threads. A jaguar paw supports your feet. “Heavy,” grumbles Cipactli and sleeps. You die. The fire holds. Four sandals appear at market for the price of two.",
+      "boss": "cip",
+      "city": "High Terrace",
+      "memory": 4,
+      "events": [
+        "azt_16"
+      ]
+    }
+  ]
+}

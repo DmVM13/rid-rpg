@@ -1,0 +1,223 @@
+{
+  "id": "chi",
+  "area": "China",
+  "gate": "The Wall",
+  "family": "Keepers of the Wall",
+  "title": "Room for a Second Brush",
+  "intro": "Easy work. Open the gates in the seventh month, check the names and let the spirits go home. On the first page someone has already marked you as returned.",
+  "gift": "Yin and Yang. Alternating strikes and spells strengthens the next action by 40%. Bagua Mirror. Firecracker Flame, Sticky Rice, Yellow Talisman.",
+  "witness": "Meng Po makes the soup that lets the dead forget before rebirth. She never forgets who asked for no onions.",
+  "town": "The governor bans duplicates. A soul entered twice gets two rations. Your family has already been caught once. You live on rice scraped off the pot.",
+  "cast": [
+    {
+      "name": "Liang",
+      "role": 0,
+      "bio": "Counts rice and quietly lists those left unfed."
+    },
+    {
+      "name": "Meilin",
+      "role": 6,
+      "bio": "Reads a farewell and knows which hand waved."
+    },
+    {
+      "name": "Jian",
+      "role": 1,
+      "bio": "Escorts caravans to villages missing from the register."
+    },
+    {
+      "name": "Xue",
+      "role": 2,
+      "bio": "Teaches both hands to sign. The right forgot first."
+    },
+    {
+      "name": "Wen",
+      "role": 4,
+      "bio": "Keeps two chairs by the gate. Different elbows wear them smooth."
+    },
+    {
+      "name": "Lan",
+      "role": 5,
+      "bio": "Takes recipes as payment and searches for Meng Po’s fifth flavour."
+    },
+    {
+      "name": "Hao",
+      "role": 7,
+      "bio": "Knows ancestors by tapping the wall. One has changed the reply."
+    },
+    {
+      "name": "Yue",
+      "role": 3,
+      "bio": "Delivers her own letters to the past. One came back unopened."
+    }
+  ],
+  "roster": [
+    "egu",
+    "jia",
+    "shu",
+    "hul",
+    "bai",
+    "niu",
+    "nia",
+    "xia",
+    "hun"
+  ],
+  "tells": [
+    0,
+    2,
+    5,
+    5,
+    1,
+    4
+  ],
+  "cities": [
+    "Lantern Gate",
+    "Well Town",
+    "Tea Pass",
+    "Five Flavours",
+    "Upper Wall"
+  ],
+  "travel": "Stamp the duplicate roll for the chosen age.",
+  "bossStories": [
+    [
+      "Nian feels a missed date like a missed stair. It blames the clerk.",
+      "Eating through the calendar endangers every return date.",
+      "It wants a missing month and carries letters from a lost village.",
+      "Restore a date in I and a one-day shop appears in III.",
+      "Year seal blackens. Guard the leap and light firecrackers on the ground."
+    ],
+    [
+      "Nine heads drink from different rivers. Bitterness tells them whether each course remains.",
+      "Mixing saves its springs but spoils drinking water.",
+      "One head claims the water is sweet. Its river is gone.",
+      "Keep a sample in II and compare it in IV to find a tunnel.",
+      "Eight tongues turn blue. Guard the well and reflect the ninth head."
+    ],
+    [
+      "Friends once bored seven openings in Hundun. In this telling he survived. Without a face he shelters others behind him.",
+      "Each early portrait leaves an unpainted patch.",
+      "He takes your brush for a drill. Each stray stroke raises a gust. Write only his name.",
+      "Return to the desk in I and see who helped with the register.",
+      "A blank patch forms an eye. Guard the gust and remove the outlines, keeping the name."
+    ]
+  ],
+  "relics": [
+    [
+      "Red Scrap",
+      "Recover 2 vigour, next spell loses 4.",
+      "Restores market day."
+    ],
+    [
+      "Bitter Shell",
+      "Spend 3 health for two turns of poison immunity.",
+      "Keeps a sample."
+    ],
+    [
+      "Blank Brush",
+      "Remove one debuff and all temporary boons.",
+      "Reveals the second chair."
+    ]
+  ],
+  "wares": [
+    "Guard Sword",
+    "Lamellar Coat",
+    "Jade Toggle",
+    "Bamboo",
+    "Hao"
+  ],
+  "truth": "It cannot bite a name someone else keeps safe.",
+  "reveal": "The fox copied the register in the next village. Meng Po kept a copy as recipes. Her ring belonged to a cook who said the fifth flavour was the taste of a meal saved for you. She recognises it when an unfamiliar hand slides her a warm bowl.",
+  "memory": "Lay a thin sheet over the register and let another hand finish the stroke.",
+  "sources": "[Zhuangzi, chapter 7](https://wuecampus2.uni-wuerzburg.de/moodle/pluginfile.php/2555505/mod_resource/content/1/Zhuangzi%20Excerps.pdf) for Hundun. Classic of Mountains and Seas for Xiangliu. Journey to the West, chapter 27, for White Bone. Meng Po and Nian come from other popular traditions. The second clerk and Meng Po’s marriage are original.",
+  "base": 97,
+  "curse": [
+    "Split Signature",
+    "Empowered actions drain 1 vigour. Guard breaks the chain.",
+    "Strong alternating sequences",
+    "Expensive to sustain."
+  ],
+  "clans": [
+    {
+      "name": "Apothecaries",
+      "gift": "Better healing."
+    },
+    {
+      "name": "Masons",
+      "gift": "+8 health, +2 defence."
+    },
+    {
+      "name": "Calligraphers",
+      "gift": "+2 spirit."
+    }
+  ],
+  "creatures": {
+    "egu": "Hungry Ghost",
+    "jia": "Hopping Corpse",
+    "shu": "Water Ghost",
+    "hul": "Fox",
+    "bai": "White Bone Demon",
+    "niu": "Ox-Head",
+    "nia": "Nian",
+    "xia": "Xiangliu",
+    "hun": "Hundun"
+  },
+  "acts": [
+    {
+      "name": "Liang",
+      "title": "Spare Bowl",
+      "ending": "You turn Nian with a red register. Dying, you see it ate blank lines around each name. Your daughter hides the leaf in her lining.",
+      "boss": "nia",
+      "city": "Lantern Gate",
+      "memory": null,
+      "events": [
+        "chi_9",
+        "chi_10"
+      ]
+    },
+    {
+      "name": "Meilin",
+      "title": "Address",
+      "ending": "You divert Xiangliu’s nine streams into separate moats and die. Your son finds a letter in the dry well in the same hand.",
+      "boss": "xia",
+      "city": "Well Town",
+      "memory": 1,
+      "events": [
+        "chi_11",
+        "chi_12"
+      ]
+    },
+    {
+      "name": "Jian",
+      "title": "Mail over the Hill",
+      "ending": "You beat Nian defending the letters. You die at the desk. Your daughter pulls up a second chair.",
+      "boss": "nia",
+      "city": "Tea Pass",
+      "memory": 2,
+      "events": [
+        "chi_13",
+        "chi_14"
+      ]
+    },
+    {
+      "name": "Xue",
+      "title": "Fourth Taste",
+      "ending": "Your mirror makes each head drink its own poison. Xiangliu yields and you die. Your son finds a tiny brush inside Meng Po’s ring.",
+      "boss": "xia",
+      "city": "Five Flavours",
+      "memory": 3,
+      "events": [
+        "chi_15"
+      ]
+    },
+    {
+      "name": "Wen",
+      "title": "Another Hand",
+      "ending": "You weather seven gusts without adding a single feature. You write his name. Hundun settles behind the wall. You die. A brush from beyond the page completes your name.",
+      "boss": "hun",
+      "city": "Upper Wall",
+      "memory": 4,
+      "events": [
+        "chi_16"
+      ]
+    }
+  ]
+}

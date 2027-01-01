@@ -1,0 +1,223 @@
+{
+  "id": "gre",
+  "area": "Greece",
+  "gate": "The Pass",
+  "family": "Demigods of the Pass",
+  "title": "The Trial of Echo",
+  "intro": "You are called to testify about the open doors of Hades. A mountain stands accused. The plaintiffs want their loved ones’ voices back.",
+  "gift": "Divine Blood. First spell free each battle. Medusa’s Gaze. Prometheus’ Spark, Poseidon’s Tear, Hymn.",
+  "witness": "Tiresias remembers every deposition, even a retracted one.",
+  "town": "The gods argue over the bolt. Your family gets the pass because a god can hardly stake immortality on an oath. Testimony is cut in stone. Someone has carved the end of the first name from inside the rock.",
+  "cast": [
+    {
+      "name": "Lykaon",
+      "role": 0,
+      "bio": "A court guard who stands as long as the accused must."
+    },
+    {
+      "name": "Ariadne",
+      "role": 2,
+      "bio": "Knows every spring by taste. Her lover forgot her after one sip."
+    },
+    {
+      "name": "Nestor",
+      "role": 6,
+      "bio": "An actor with both halves of a wedding scene and no partner."
+    },
+    {
+      "name": "Kleia",
+      "role": 1,
+      "bio": "Keeps the faces of the accused in polished shields."
+    },
+    {
+      "name": "Demophon",
+      "role": 7,
+      "bio": "Maps seven ascents for witnesses who never made it to court."
+    },
+    {
+      "name": "Iona",
+      "role": 5,
+      "bio": "Lodges people the oracles dismissed and compares dreams over breakfast."
+    },
+    {
+      "name": "Ajax",
+      "role": 3,
+      "bio": "A runner carries an unsigned pardon, afraid of arriving too late."
+    },
+    {
+      "name": "Thalia",
+      "role": 4,
+      "bio": "Teaches a satyr laughter and earns a lost note each time it works."
+    }
+  ],
+  "roster": [
+    "ker",
+    "sat",
+    "lam",
+    "har",
+    "cyc",
+    "min",
+    "med",
+    "hyd",
+    "tyf"
+  ],
+  "tells": [
+    3,
+    0,
+    1,
+    0,
+    4,
+    5
+  ],
+  "cities": [
+    "Stone Market",
+    "Nine Wells",
+    "Spring Theatre",
+    "High Court",
+    "Underpeak"
+  ],
+  "travel": "Step into the shield reflection beside a dated stone.",
+  "bossStories": [
+    [
+      "Immortal Euryale keeps Medusa’s last image. The court uses her gaze to preserve witnesses.",
+      "She wants to preserve you for a later hearing. Your family needs you alive.",
+      "She fears losing her sister’s face with Melita’s last dance.",
+      "Return a mirror scale to I. Stone witnesses turn to the guilty judge.",
+      "Snakes shut their eyes. Guard with the shield, then turn it."
+    ],
+    [
+      "Each head holds a conflicting account. Eight judges and one defendant speak at once.",
+      "Their versions poison the spring. Seal it pending trial.",
+      "After Echo fades this is the last defence record. Break your own seal.",
+      "Return the key in II. Question a head and change the price of water.",
+      "All inhale. Guard and sing to the silent one."
+    ],
+    [
+      "Typhon’s many voices locate the encroaching blank where one might sound like Echo.",
+      "A different part of his speech shakes each town.",
+      "He seals the exit with a mountain while your family awaits a witness.",
+      "At retrial Tiresias takes the defendant’s place. You judge.",
+      "The peak falls still. Guard the breath and answer in the pause."
+    ]
+  ],
+  "relics": [
+    [
+      "Mirror Scale",
+      "Reflect 8 gaze damage for 2 vigour.",
+      "Turns witnesses."
+    ],
+    [
+      "Bronze Key",
+      "A second target takes 40% of a spell. First loses 20%.",
+      "Unseals a spring."
+    ],
+    [
+      "Voting Stone",
+      "Cancel one call and lose spells for a turn.",
+      "Grants retrial."
+    ]
+  ],
+  "wares": [
+    "Witness Spear",
+    "Bronze Cuirass",
+    "Echo Pendant",
+    "Bronze Filings",
+    "Xanthe"
+  ],
+  "truth": "The Silence follows us.",
+  "reveal": "Melita climbed to testify before the first watch. Tiresias went back to take her statement. Then came five keepers. Seven returns. Echo lent Melita a voice the gods could hardly dismiss as mortal. They dismissed the evidence as hearsay instead.",
+  "memory": "Replay the duel in reflection. Left and right trade places.",
+  "sources": "[Odyssey XI](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0012.tlg002.pope1726watson1858-eng2/book%3A11/) for Tiresias. [Hesiod’s Theogony](https://www.theoi.com/Text/HesiodTheogony.html) for the Gorgons, Hydra and Typhon. Melita’s case is original.",
+  "base": 108,
+  "curse": [
+    "Court Toll",
+    "First free spell takes 5 health. Choose the spear when near death.",
+    "Immediate free spell",
+    "Free vigour still costs life."
+  ],
+  "clans": [
+    {
+      "name": "Sailors",
+      "gift": "+2 vigour."
+    },
+    {
+      "name": "Bronze House",
+      "gift": "+4 defence."
+    },
+    {
+      "name": "Oracle’s House",
+      "gift": "+3 spirit, −6 health."
+    }
+  ],
+  "creatures": {
+    "ker": "Ker",
+    "sat": "Satyrs",
+    "lam": "Lamia",
+    "har": "Harpy",
+    "cyc": "Cyclops",
+    "min": "Minotaur",
+    "med": "Medusa’s Sister",
+    "hyd": "Hydra",
+    "tyf": "Typhon"
+  },
+  "acts": [
+    {
+      "name": "Lykaon",
+      "title": "First Testimony",
+      "ending": "You turn the polished shield on Medusa’s immortal sister. She yields. You die and your daughter sees a woman reflected behind an empty shoulder.",
+      "boss": "med",
+      "city": "Stone Market",
+      "memory": null,
+      "events": [
+        "gre_9",
+        "gre_10"
+      ]
+    },
+    {
+      "name": "Ariadne",
+      "title": "The Second Head",
+      "ending": "You check the Hydra with a bronze lid over the spring. As you die someone beneath asks you to open it. Your son inherits the key.",
+      "boss": "hyd",
+      "city": "Nine Wells",
+      "memory": 1,
+      "events": [
+        "gre_11",
+        "gre_12"
+      ]
+    },
+    {
+      "name": "Nestor",
+      "title": "No One Laughs",
+      "ending": "You best the Gorgon again. She shows your wedding dance in the shield. You die on the first step. Your daughter records her mother’s name, Melita.",
+      "boss": "med",
+      "city": "Spring Theatre",
+      "memory": 2,
+      "events": [
+        "gre_13",
+        "gre_14"
+      ]
+    },
+    {
+      "name": "Kleia",
+      "title": "Sentence",
+      "ending": "You turn nine voices of the Hydra off nine shields. The last cracks the lid. You die over the open spring. Your son inherits one more question.",
+      "boss": "hyd",
+      "city": "High Court",
+      "memory": 3,
+      "events": [
+        "gre_15"
+      ]
+    },
+    {
+      "name": "Demophon",
+      "title": "First Voice",
+      "ending": "On the seventh ascent you withstand Typhon’s breath. “The gods fled. You came back seven times.” He shuts the door from inside. You die. In the valley Melita speaks her grandson’s name first. The mountain repeats it.",
+      "boss": "tyf",
+      "city": "Underpeak",
+      "memory": 4,
+      "events": [
+        "gre_16"
+      ]
+    }
+  ]
+}

@@ -14,6 +14,8 @@ She smiles. “Well. I’ve had less to worry about.”
 
 ---
 
+[Read the prologue](docs/prologue.md) · [Browse shops and balance](docs/economy.md) · [Read the ending — spoilers](docs/finale.md)
+
 ## Forty lives
 
 In **RID**, a turn-based mobile RPG, you play a family across five generations. In the first act you make a promise. In the second you live with what it cost. By the fifth you may be the only person left who knows what the promise meant.
@@ -26,17 +28,31 @@ Eight families keep different watches. None knows the others exist. Each has a p
 
 | World | Family | Threshold | The first sign |
 | --- | --- | --- | --- |
-| Egypt | Scribes of the Duat | The Gate | Twelve hours to bring the sun home. Tonight the ferryman asks you to count them twice. |
-| Scandinavia | Heirs of the Skald | The Fjord | In the third year of winter, someone bars the burial mound from inside. |
-| Japan | House of the Onmyōji | The Bridge | A hundred spirits bow. A hundred and first lantern stays upright. |
-| Greece | Demigods of the Pass | The Pass | The gods quarrel over who left the Underworld open. A mortal family gets the key. |
-| Ukraine | Cossack Sorcerers | The Ford | As the river climbs the church steps, the priest asks how to spell your name in the burial book. |
-| Ireland | Children of the Mistletoe | The Hill | On Samhain your oath of hospitality brings a headless rider to your door. |
-| Mexico | Eagles and Jaguars | The Steps | The fifth sun weakens. Each time the fire sinks, something climbs another step. |
-| China | Keepers of the Wall | The Wall | A shadow already on the register asks to be written down again. |
+| [Egypt](docs/egy.md) | Scribes of the Duat | The Gate | Twelve hours to bring the sun home. Tonight the ferryman asks you to count them twice. |
+| [Scandinavia](docs/nor.md) | Heirs of the Skald | The Fjord | In the third year of winter, someone bars the burial mound from inside. |
+| [Japan](docs/jap.md) | House of the Onmyōji | The Bridge | A hundred spirits bow. One lantern stays upright. |
+| [Greece](docs/gre.md) | Demigods of the Pass | The Pass | The gods quarrel over who left the Underworld open. A mortal family gets the key. |
+| [Ukraine](docs/sla.md) | Cossack Sorcerers | The Ford | As the river climbs the church steps, the priest asks how to spell your name in the burial book. |
+| [Ireland](docs/cel.md) | Children of the Mistletoe | The Hill | On Samhain your oath of hospitality brings a headless rider to your door. |
+| [Mexico](docs/azt.md) | Eagles and Jaguars | The Steps | The fifth sun weakens. Each time the fire sinks, something climbs another step. |
+| [China](docs/chi.md) | Keepers of the Wall | The Wall | A shadow already on the register asks to be written down again. |
 
 ## Family memory
 
 A carver cuts another line into a doorpost. A scribe tilts a blank sheet towards the sun. A singer leaves a space for a verse that nobody can finish. The record changes with the family. What you find in its margins can change the way you fight.
 
 After the fifth keeper falls, another generation takes the watch. The next cycle is harder. This time you know whom to call.
+
+## The open map
+
+Each world has five towns and five eras. A town is a place. An act is a generation. Walk the roads in both directions and change era in any town. Meeting a future boss lets you study it. Meeting a defeated one can open a different account of the battle. Only the current keeper’s decisive victory passes the watch to an heir.
+
+## Working with the story
+
+- Each world link above opens a campaign book with its towns, cast, five watches, boss histories, relics, marriage alliances, side stories and sources.
+- `lore/` contains the eight gameplay scripts. Supply an empty `LORE_NEW` before loading them. Both text slots currently use English.
+- `story/` contains the cast, room for alternate heirs, towns, boss encounters, travel rules and relics. `balance/` holds the numerical prototype.
+- [Travel and succession](reader/route.mjs) implements the story state transitions. Combat outcomes come from the host game.
+- From the project root run `node --test` with Node 20 or newer. Run `python3 balance/simulate.py` with Python 3.10 or newer to reproduce the 2,880 standard encounters.
+
+This repository contains the story, game data and rule prototypes for the mobile RPG. Its artwork, client and production combat system are outside this edition.

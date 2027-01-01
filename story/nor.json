@@ -1,0 +1,223 @@
+{
+  "id": "nor",
+  "area": "Scandinavia",
+  "gate": "The Fjord",
+  "family": "Heirs of the Skald",
+  "title": "A Ship for Those Who Stayed",
+  "intro": "A dead man’s beard freezes to the window. While you heat water to free him he asks for a berth. The ship won’t be ready for forty years. He says he’ll wait.",
+  "gift": "Fury. Below half health blows deal 50% more damage. Shield Rune. Fire of Muspell, Sea Salt, Galdr.",
+  "witness": "The thrice-buried seeress. Just once she would like to be raised for a wedding.",
+  "town": "Beyond the headland it’s the third winter. Five generations age inside the fjord while a drop works its way down one icicle. Your family builds a ship for the living. Each berth costs one verse about its passenger.",
+  "cast": [
+    {
+      "name": "Einar",
+      "role": 4,
+      "bio": "Carves verses for others. Embarrassed by the only rhyme he knows for his name."
+    },
+    {
+      "name": "Astrid",
+      "role": 0,
+      "bio": "Builds wider benches because her mother once had to stand for a whole crossing."
+    },
+    {
+      "name": "Thorstein",
+      "role": 1,
+      "bio": "A champion rower with two cups from a single race."
+    },
+    {
+      "name": "Freydis",
+      "role": 2,
+      "bio": "Sews last words into sails and leaves her own seam untouched."
+    },
+    {
+      "name": "Leif",
+      "role": 7,
+      "bio": "A helmsman who studied currents in a tub, never at sea."
+    },
+    {
+      "name": "Ingrid",
+      "role": 6,
+      "bio": "Reads half dreams by thread colour. Hers is a knot."
+    },
+    {
+      "name": "Ulf",
+      "role": 3,
+      "bio": "Feeds wolves in winter. Knows what a hungry pack costs at the door."
+    },
+    {
+      "name": "Signe",
+      "role": 5,
+      "bio": "Leaves one nail loose for a dead passenger to tap."
+    }
+  ],
+  "roster": [
+    "drau",
+    "nis",
+    "mar",
+    "var",
+    "tro",
+    "jot",
+    "hau",
+    "hel",
+    "jor"
+  ],
+  "tells": [
+    4,
+    3,
+    5,
+    0,
+    0,
+    2
+  ],
+  "cities": [
+    "Keelhaven",
+    "White Yards",
+    "Prince’s Hall",
+    "Windless Bay",
+    "Ice Edge"
+  ],
+  "travel": "Read the keel marks in either direction.",
+  "bossStories": [
+    [
+      "The prince died with the granary key. His mound was that storehouse. By his own law the last to lock must admit the last caller.",
+      "He slides the bolt at a sound. People fear he will loose the dead.",
+      "He cannot surrender Halfdan’s ribbon without losing his berth.",
+      "Take the ribbon to I. A port appears beside Einar’s name. The dead trade tar.",
+      "The key rises. Guard the swinging door, strike its hinge."
+    ],
+    [
+      "The Wolf hears hunger below ice. First catch buys its knowledge of missing survivors.",
+      "Drags grain overboard for those below. The crew counts every handful.",
+      "It can no longer hear Halfdan. It tears up the deck to find him.",
+      "Replace the bowl in II. In IV it leads you to a store on the ice.",
+      "Ear to deck. Guard a leap and strike the opposite side."
+    ],
+    [
+      "The Serpent encircles the world. It let go to replace a disappearing shore. No other body stretches that far.",
+      "Every cliff rises together beneath the sledges.",
+      "Pass between scale and ice before the ring closes. Its breath snaps masts.",
+      "After the thaw a fish pier appears in I. Race the wave on return.",
+      "Horizon vanishes. Cover the helm, cast between scales."
+    ]
+  ],
+  "relics": [
+    [
+      "Halfdan’s Band",
+      "One call gains 25% for 4 health.",
+      "Restores the roll."
+    ],
+    [
+      "Wolf Bowl",
+      "Spend one ration for 2 vigour.",
+      "Locates a cache."
+    ],
+    [
+      "Horizon Scale",
+      "Survive one lethal hit at 1 health and lose healing this fight.",
+      "Marks a sea lane."
+    ]
+  ],
+  "wares": [
+    "Ship Axe",
+    "Wolf Cloak",
+    "Skald’s Clasp",
+    "Pine Resin",
+    "Signe"
+  ],
+  "truth": "We were running away.",
+  "reveal": "The prince held the same door against cold rising from below. Halfdan offered him a berth and left his name as a deposit. Restoring his verse gives the passengers weight again. The keel reaches water. Their weight was what the launch had lacked.",
+  "memory": "Read the nicks in the doorpost as pauses between names.",
+  "sources": "[Baldr’s Dreams](https://wevikings.com/library/baldrs-draumar/standard/) supplies a dead seeress. Gylfaginning supplies the great winters and encircling serpent. Nisse come from later tradition. The ship, clock and wolf lineage are inventions.",
+  "base": 102,
+  "curse": [
+    "Rime",
+    "Every fourth action costs 2 health unless you guard.",
+    "Strong wounded burst",
+    "Vulnerable before the next action."
+  ],
+  "clans": [
+    {
+      "name": "Shipwrights",
+      "gift": "+10 health."
+    },
+    {
+      "name": "Wolfskins",
+      "gift": "+4 strength, −4 health."
+    },
+    {
+      "name": "Daughters of the Seer",
+      "gift": "+2 spirit."
+    }
+  ],
+  "creatures": {
+    "drau": "Draug",
+    "nis": "Nisse",
+    "mar": "Night Mare",
+    "var": "Warg",
+    "tro": "Troll",
+    "jot": "Frost Giant",
+    "hau": "Prince of the Mound",
+    "hel": "Hunger’s Wolf",
+    "jor": "Midgard Serpent"
+  },
+  "acts": [
+    {
+      "name": "Einar",
+      "title": "Keel",
+      "ending": "You beat the prince and cut the first verse into the doorpost before you die. Your daughter sees you left yourself no berth.",
+      "boss": "hau",
+      "city": "Keelhaven",
+      "memory": null,
+      "events": [
+        "nor_9",
+        "nor_10"
+      ]
+    },
+    {
+      "name": "Astrid",
+      "title": "Bench",
+      "ending": "You drive Hunger’s Wolf from the stores. You die before supper. Your son adds a bench for someone without a ticket.",
+      "boss": "hel",
+      "city": "White Yards",
+      "memory": 1,
+      "events": [
+        "nor_11",
+        "nor_12"
+      ]
+    },
+    {
+      "name": "Thorstein",
+      "title": "The Spare Oar",
+      "ending": "You strike off the prince’s crown. Inside, a ribbon bears your brother’s name, Halfdan. You die saying it. Your daughter puts the missing beat back.",
+      "boss": "hau",
+      "city": "Prince’s Hall",
+      "memory": 2,
+      "events": [
+        "nor_13",
+        "nor_14"
+      ]
+    },
+    {
+      "name": "Freydis",
+      "title": "Sail",
+      "ending": "You beat the wolf. It warms the empty bench as you die. Your son brings the entire doorpost aboard.",
+      "boss": "hel",
+      "city": "Windless Bay",
+      "memory": 3,
+      "events": [
+        "nor_15"
+      ]
+    },
+    {
+      "name": "Leif",
+      "title": "Draught",
+      "ending": "Your shield holds against the last wave. The Serpent touches it with its brow and takes its tail again. You die as the drop falls. Your daughter counts forty living people ashore and forty shadows. Halfdan sits on the spare bench.",
+      "boss": "jor",
+      "city": "Ice Edge",
+      "memory": 4,
+      "events": [
+        "nor_16"
+      ]
+    }
+  ]
+}

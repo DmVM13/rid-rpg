@@ -1,0 +1,223 @@
+{
+  "id": "egy",
+  "area": "Egypt",
+  "gate": "The Gate",
+  "family": "Scribes of the Duat",
+  "title": "The Hour of Birds",
+  "intro": "The sun rises on time. The birds sing an hour late. Only the date seller notices. The first call is his cue to open.",
+  "gift": "Book of the Dead. Weakness hits deal ×2 instead of ×1.6. Ankh. Eye of Ra, Natron, True Name.",
+  "witness": "Herefhaf, the backward-facing ferryman. He knows everyone by the back of their head.",
+  "town": "The sun boat passes through twelve reaches of the Duat. At the last, your family reads the names of those who opened the gate. The first two have no titles. The court orders them scraped away.",
+  "cast": [
+    {
+      "name": "Hori",
+      "role": 6,
+      "bio": "A clerk weighs every royal seal separately."
+    },
+    {
+      "name": "Merit",
+      "role": 2,
+      "bio": "Gives clay servants a day off. In return they work by night."
+    },
+    {
+      "name": "Nebamun",
+      "role": 3,
+      "bio": "Hears the difference between an empty boat and one full of shadows."
+    },
+    {
+      "name": "Tia",
+      "role": 5,
+      "bio": "Restores scraped names. Keeps her own on a slip beneath her tongue."
+    },
+    {
+      "name": "Senmut",
+      "role": 0,
+      "bio": "Counts every stroke and claims berths for the untitled."
+    },
+    {
+      "name": "Ankhesen",
+      "role": 1,
+      "bio": "Files down the weights used against debtors’ hearts."
+    },
+    {
+      "name": "Pepi",
+      "role": 7,
+      "bio": "Catches snakes for hire. Billed Apep for ruined baskets."
+    },
+    {
+      "name": "Nofret",
+      "role": 4,
+      "bio": "Saves pupils’ errors to recognise their hands decades later."
+    }
+  ],
+  "roster": [
+    "sca",
+    "ush",
+    "mum",
+    "cob",
+    "sha",
+    "sob",
+    "amm",
+    "phr",
+    "apo"
+  ],
+  "tells": [
+    0,
+    5,
+    3,
+    2,
+    4,
+    4
+  ],
+  "cities": [
+    "West Quay",
+    "Reed Court",
+    "Potters’ Town",
+    "City of Scales",
+    "East Gate"
+  ],
+  "travel": "Shift a knot on the towrope to moor in another year.",
+  "bossStories": [
+    [
+      "The Devourer weighs guilt. When an empty pan tipped the scale her mouth became the last safe evidence vault.",
+      "Separate the order from its scribe or she swallows both.",
+      "Trade testimony of equal weight for Senu’s board.",
+      "Reweigh an official’s guilt in I and free an innocent.",
+      "She licks the empty pan. Guard and lay proof opposite."
+    ],
+    [
+      "The Pharaoh erased his rescuers. In death he learned they alone knew his private name.",
+      "He wants any rower’s name to board.",
+      "He offers Iset his cartouche. His royal image fights under orders never to yield.",
+      "The seal opens the crew payroll in II.",
+      "The sun sign splits. Guard the double and strike with the true seal."
+    ],
+    [
+      "Apep hunts the sun and first tastes the change in darkness. Without dawn he loses tomorrow’s hunt.",
+      "At the seventh hour he spits out bitter night.",
+      "He hides the sun in his jaws. Prove someone still waits at the gate.",
+      "Restore wages in the first hour and hear the crew sing in the last.",
+      "The boat loses its shadow. Brace against the coils, then recite the seven."
+    ]
+  ],
+  "relics": [
+    [
+      "Scale Feather",
+      "Cleanse poison for 5 health above 5.",
+      "Permits reweighing."
+    ],
+    [
+      "Royal Seal",
+      "Add 7 spell damage for 2 vigour.",
+      "Opens stores."
+    ],
+    [
+      "Shed Skin",
+      "Spend a ward to escape one grasp.",
+      "Waterproofs payroll."
+    ]
+  ],
+  "wares": [
+    "Watch Khopesh",
+    "Linen Vest",
+    "Faience Eye",
+    "Flax",
+    "Bek"
+  ],
+  "truth": "It has no name because it eats names.",
+  "reveal": "When the nameless king was denied passage, Senu drew up the boat and Iset made a rope from royal linen. The court wanted no record of a king saved by labourers. Next morning the king orders their names written at eye level.",
+  "memory": "Hold the papyrus to sunlight to see pressure from the previous sheet.",
+  "sources": "Book of the Dead, spell 125, for judgement. [Brooklyn Museum, Amduat](https://opencollection.brooklynmuseum.org/objects/118223) for the twelve-hour journey. The workers, decree and seven-name rule are original.",
+  "base": 100,
+  "curse": [
+    "Blank Cartouche",
+    "Repeat an attack outside an opening and lose 1 vigour.",
+    "Best weakness reward",
+    "Timing dependent."
+  ],
+  "clans": [
+    {
+      "name": "Embalmers",
+      "gift": "Better healing."
+    },
+    {
+      "name": "Masons",
+      "gift": "+12 health, −1 strength."
+    },
+    {
+      "name": "House of Thoth",
+      "gift": "+2 spirit."
+    }
+  ],
+  "creatures": {
+    "sca": "Scarabs",
+    "ush": "Shabti",
+    "mum": "Restless Mummy",
+    "cob": "Tomb Cobra",
+    "sha": "Jackal",
+    "sob": "Crocodile Guard",
+    "amm": "Devourer of Hearts",
+    "phr": "Nameless Pharaoh",
+    "apo": "Apep"
+  },
+  "acts": [
+    {
+      "name": "Hori",
+      "title": "Two Lines",
+      "ending": "You give the Devourer the royal order to weigh. It’s heavier. You die. Your daughter wraps the forbidden lines around a brush.",
+      "boss": "amm",
+      "city": "West Quay",
+      "memory": null,
+      "events": [
+        "egy_9",
+        "egy_10"
+      ]
+    },
+    {
+      "name": "Merit",
+      "title": "Brush",
+      "ending": "You return the seal and defeat the Pharaoh’s claim to a title. You die leaving your son two humble trades, oarsman and laundress.",
+      "boss": "phr",
+      "city": "Reed Court",
+      "memory": 1,
+      "events": [
+        "egy_11",
+        "egy_12"
+      ]
+    },
+    {
+      "name": "Nebamun",
+      "title": "Seventh Hour",
+      "ending": "You wrest the oarsman Senu’s name board from the Devourer. You die. Your daughter dries it with the wage rolls.",
+      "boss": "amm",
+      "city": "Potters’ Town",
+      "memory": 2,
+      "events": [
+        "egy_13",
+        "egy_14"
+      ]
+    },
+    {
+      "name": "Tia",
+      "title": "Eleven",
+      "ending": "You beat the Pharaoh with his seal. He yields Iset a space in his inscription. You die. Your son inherits six names.",
+      "boss": "phr",
+      "city": "City of Scales",
+      "memory": 3,
+      "events": [
+        "egy_15"
+      ]
+    },
+    {
+      "name": "Senmut",
+      "title": "Seventh Signature",
+      "ending": "You recite all seven. Apep cannot swallow so many words and releases the sun. You die. Your daughter wakes to birdsong. The date seller is late.",
+      "boss": "apo",
+      "city": "East Gate",
+      "memory": 4,
+      "events": [
+        "egy_16"
+      ]
+    }
+  ]
+}

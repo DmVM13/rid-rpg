@@ -1,0 +1,115 @@
+{
+  "profiles": [
+    [
+      "Warden",
+      "+16 health",
+      "−2 to both attacks",
+      "A second consecutive guard restores no vigour."
+    ],
+    [
+      "Duelist",
+      "+4 strike",
+      "−7 health",
+      "Third and later consecutive strikes cost 3 health."
+    ],
+    [
+      "Invoker",
+      "+6 spell",
+      "−10 health",
+      "Casting twice in succession costs 4 health."
+    ],
+    [
+      "Scout",
+      "+17 on the opening attack",
+      "−8 health",
+      "Guarding on turn one forfeits the bonus."
+    ],
+    [
+      "Singer",
+      "+6 attack after guarding",
+      "−1 both attacks",
+      "Two guards in a row lose the bonus."
+    ],
+    [
+      "Healer",
+      "+6 health on the first guard of a sequence",
+      "−2 strike",
+      "No stored healing at full health."
+    ],
+    [
+      "Hunter",
+      "+9 on a weakness hit",
+      "−7 health",
+      "Skipping an opening drains 1 vigour."
+    ],
+    [
+      "Daredevil",
+      "+4 damage below half health",
+      "−7 health",
+      "Start at 3 vigour instead of 4."
+    ]
+  ],
+  "moves": [
+    [
+      "Lunge",
+      "Stops mid-step",
+      "Physical rush",
+      "Guard and strike the flank."
+    ],
+    [
+      "Glamour",
+      "Shadow moves alone",
+      "Decoy blunts strikes",
+      "Guard, then cast."
+    ],
+    [
+      "Grasp",
+      "Gap at your feet closes",
+      "Point-blank hit",
+      "Guard and break free with magic."
+    ],
+    [
+      "Call",
+      "Sudden hush",
+      "Assault on focus",
+      "Keep vigour to cast after guarding."
+    ],
+    [
+      "Shell",
+      "Head drops",
+      "Armoured charge",
+      "Guard, then strike low."
+    ],
+    [
+      "Mimic",
+      "A familiar face",
+      "Copies the last attack",
+      "Guard breaks the copy. Change attack."
+    ],
+    [
+      "Command",
+      "One gesture twice",
+      "Delayed blow",
+      "Guard the second gesture, then strike."
+    ],
+    [
+      "Pack",
+      "A semicircle forms",
+      "Concerted attack",
+      "Guard, then cast at the centre."
+    ],
+    [
+      "Threshold",
+      "The scar pales",
+      "Wave across the arena",
+      "Guard, then use your stronger attack."
+    ]
+  ],
+  "loadout": [
+    "weapon",
+    "armour",
+    "charm",
+    "relic"
+  ],
+  "model": "simulate.py"
+}
