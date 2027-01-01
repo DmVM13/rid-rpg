@@ -1,3 +1,4 @@
+import { mapAction,supplies } from './atlas.mjs';
 import { claimants, keeperPage, personalMove, rememberHome, household, stewardFor } from './house.mjs';
 import { dedicate } from './archive.mjs';
 import { newLine,travel,decide,resolveVictory,nextCycle } from '../reader/route.mjs';
@@ -79,7 +80,7 @@ function conclude(s,book,fight) {
   const deeds=[];
   if(fight.hasMark) deeds.push(SIGNS[story.id][0]);
   if(fight.used.length) deeds.push('Answered call');
-  if(!fight.drinks) deeds.push('Dry flask');
+  if(!fight.drinks&&!fight.boosts) deeds.push('Dry flask');
   if(fight.turn<=8) deeds.push('Within seven turns');
   if(!deeds.length) deeds.push('Kept the watch');
   const page=keeperPage(story,member.id);
@@ -91,6 +92,8 @@ function conclude(s,book,fight) {
   // Take tonics only on an actual victory. A practice visit or defeat never incurs a bill.
   const inventory={...line.inventory};
   if(fight.drinks) inventory.tonic-=fight.drinks;
+  if(fight.boosts) inventory.stimulant-=fight.boosts;
+  if(fight.wardUsed) inventory.ward--;
   const slots={...line.slots};
   if(v.prize&&!slots.relic&&story.id==='jap') slots.relic=v.prize;
   return {...closed,personal:null,claim:null,history:[...s.history,fallen],pending:true,boon:{},
@@ -112,13 +115,13 @@ function withQuest(s,lore,cmd) {
   const entry={id:cmd.id,option:cmd.option,text:decision.result,generation:s.history.length+1};
   return {...s,line:{...decision.state,inventory},boon,journal:[...s.journal,entry],report:entry.text};
 }
-export function trade(line,cmd) {
+export function trade(line,cmd,atlas=false) {
   const key=cmd.key;
   const slots={...line.slots};
   let next;
   switch(cmd.type){
     case 'buy':
-      requireRule(SALE.includes(key),'Not offered in this edition');
+      requireRule(SALE.includes(key)||(atlas&&supplies.includes(key)),'Not offered in this edition');
       next=buy(line,key);
       if(key==='armour'||key==='coat') slots.body=key;
       if(['charm','mirror','commission'].includes(key)) slots.sign=key;
@@ -159,6 +162,8 @@ function reduce(s,book,c) {
     return b.status==='playing'?{...updated,fight:b}:conclude(updated,book,b);
   }
   const clean={...s,result:null,report:''};
+  if(book.atlas&&(s.road||['walk','contract','cancelDelivery','scout','recall'].includes(c.type)))
+    return mapAction(clean,story,c);
   switch(c.type){
     case 'invest': case 'resolve': case 'train': case 'promise': case 'pledge':
       return household(clean,story,c);
@@ -178,7 +183,7 @@ function reduce(s,book,c) {
       return {...clean,line:r.state,report:r.scene};
     }
     case 'dismiss': return clean;
-    default: return {...clean,line:trade(s.line,c)};
+    default: return {...clean,line:trade(s.line,c,book.atlas)};
   }
 }
 export function command(s,book,c) {

@@ -61,7 +61,7 @@ export const SIGNS = {
   azt:['Two steps','Alternate cuts and spells across three turns.','Block 12 damage from the next hit.'],
   chi:['Two hands','Follow an empowered spell with a cut.','Restore 3 vigour.']
 };
-export const MOVES = ['cut','spell','guard','focus','call','tonic','relic'];
+export const MOVES = ['cut','spell','guard','focus','call','tonic','relic','stimulant'];
 export const LIMIT = 26;
 export const MAX_VIGOUR = 6;
 export const SCARS = [

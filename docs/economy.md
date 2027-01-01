@@ -2,6 +2,8 @@
 
 # Shops and workshops
 
+[The playable world map](world-map.md) describes the current road, potion, ink, restoration and combat rules. The table below also includes planned effects.
+
 All prices use silver marks as a common display unit. Merchants handle local currency or barter. Inventories stay in their own worlds.
 
 Town one holds the market, two the equipment shop, three the rare dealer, four the refitter and five the relic restorer. Every shop is reachable from the first act. Stock follows place, regardless of visit order.

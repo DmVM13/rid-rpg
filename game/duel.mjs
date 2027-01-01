@@ -46,7 +46,8 @@ export function startDuel(story,options={}) {
     ancestorBonus:boon.call??0, calls:calls.map(({id,role})=>({id,role})), used:[],
     free:w==='gre', shield:0,guarded:false,usedEdge:false,usedRune:false,usedShell:false,
     signed:false,firstGuard:true,hasMark:false,open:false,last:'',prev:'',chain:0,
-    stock:Math.min(2,inventory.tonic??0), drinks:0,relic,relicUsed:false,cup:false,
+    stock:Math.min(2,inventory.tonic??0), drinks:0,
+    flasks:Math.min(2,inventory.stimulant??0),boosts:0,ward:!!inventory.ward,wardUsed:false,relic,relicUsed:false,cup:false,
     lastEvent:null,status:'playing'
   };
 }
@@ -69,12 +70,13 @@ export function costOfSpell(b) { return b.free?0:b.kit.rune&&!b.usedRune?2:3; }
 export function canAct(b,key,who=null) {
   if(b.status!=='playing'||!MOVES.includes(key)) return false;
   if(key==='spell') return b.energy>=costOfSpell(b);
-  if(key==='tonic') return b.drinks<b.stock && b.hp<b.max && !b.cup;
+  if(key==='stimulant')return b.drinks+b.boosts<2&&b.boosts<b.flasks&&b.energy<MAX_VIGOUR&&!b.cup;
+  if(key==='tonic') return b.drinks+b.boosts<2&&b.drinks<b.stock && b.hp<b.max && !b.cup;
   if(key==='call') return b.used.length<(b.w==='sla'?2:1) && !b.used.includes(who) &&
     b.calls.some(a=>a.id===who);
   if(key==='relic') return !b.relicUsed && (
     (b.relic==='kit'&&b.energy>=1) || b.relic==='gas' ||
-    (b.relic==='oro'&&b.hp<b.max&&b.drinks<b.stock));
+    (b.relic==='oro'&&b.hp<b.max&&b.drinks+b.boosts<2&&b.drinks<b.stock));
   return true;
 }
 function signFor(b,m,k) {
@@ -151,6 +153,7 @@ export function advance(b,k,who=null) {
     n.open=!!echo.expose; n.energy+=echo.vigour??0; heal+=echo.heal??0; loss+=echo.cost??0;
     notes.push(echo.name);
   }
+  if(k==='stimulant'){n.boosts++;n.energy+=2;}
   if(k==='tonic'||(k==='relic'&&b.relic==='oro')){
     n.drinks++; heal+=k==='tonic'?25:40;
     if(k==='relic') n.cup=true;
@@ -185,7 +188,10 @@ export function advance(b,k,who=null) {
     if(m==='V' && k==='cut') hit=Math.floor(hit/3);
     if(m==='V' && k==='spell') {hit+=6;incoming=Math.floor(incoming/2);}
     if(m==='F' && k==='cut') {hit+=4;incoming=0;}
-    if(m==='B' && k!=='focus') n.energy-=2;
+    if(m==='B' && k!=='focus'){
+      if(b.ward&&!b.wardUsed){n.wardUsed=true;notes.push('Ward');}
+      else n.energy-=2;
+    }
     if(m==='B' && k==='focus') {n.open=true;incoming=0;}
     if(m==='E' && repeat) {incoming+=13;hit=Math.floor(hit/2);}
     if(m==='E' && powered(b.last,k)) {incoming=0;hit+=5;}

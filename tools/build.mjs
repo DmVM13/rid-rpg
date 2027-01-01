@@ -5,7 +5,7 @@ import { writeFileSync,mkdirSync,readFileSync } from 'node:fs';
 import { dirname } from 'node:path';
 import { Script } from 'node:vm';
 const out=process.argv[2]||'dist/RID-Playtest.html';
-const list=['reader/route','reader/market','game/rules','game/house','game/duel','game/road','game/archive','game/campaign','game/session','client/rig','client/screen'];
+const list=['reader/route','reader/market','game/rules','game/house','game/duel','game/road','game/atlas','game/archive','game/campaign','game/session','client/rig','client/screen'];
 const parts=list.map(n=>read(n+'.mjs').replace(/^import [^\n]*\n/gm,'').replace(/^export /gm,''));
 const {story}=load('jap');
 const rig=JSON.parse(read('client/art/houses/jap.json'));

@@ -16,7 +16,13 @@ She smiles. “Well. I’ve had less to worry about.”
 
 [Read the prologue](docs/prologue.md) · [Meet all 64 keepers](docs/cast/README.md) · [Meet the 72 opponents](docs/bestiary/README.md) · [Browse shops and balance](docs/economy.md) · [Read the ending — spoilers](docs/finale.md)
 
-![Lantern Town, Japan](client/art/lanterns.webp)
+## Explore all eight worlds
+
+Build with `node tools/travel.mjs` and open `dist/RID-World-Map.html` offline. Each region has five freely accessible towns, five eras, hosts, supplies, equipment, quests, road encounters and a separate family record. Turn on **Hosts** or **Roads** for an overlay. [How to play and use the data](docs/world-map.md)
+
+[![Ukraine](client/art/maps/sla.webp)](docs/sla.md)
+
+[Scandinavia](client/art/maps/nor.webp) · [Greece](client/art/maps/gre.webp) · [Egypt](client/art/maps/egy.webp) · [Japan](client/art/maps/jap.webp) · [Ireland](client/art/maps/cel.webp) · [Mexico](client/art/maps/azt.webp) · [China](client/art/maps/chi.webp)
 
 [Start here for implementation](CLAUDE.md) · [Game design](docs/production.md) · [Engineering and QA](docs/engineering.md) · [Launch and monetisation](docs/launch.md)
 
