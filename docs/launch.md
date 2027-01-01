@@ -18,7 +18,7 @@ Primary audience — people who enjoy turn-based encounters, difficult family de
 
 | Cut | 0–3 seconds | 3–9 seconds | 9–15 seconds | Test |
 | --- | --- | --- | --- | --- |
-| A · The hand | Kenji’s winning cut, his life bar still full | Receipt, Ayame selects Kenji, the parent’s portrait takes its place in the tree | Call. “Your sleeve is caught, Ayame. Let me.” End on both names. | Will the next keeper matter after a win? |
+| A · The hand | Kenji’s winning move with life to spare | Receipt, Ayame selects Kenji, the parent’s portrait takes its place in the tree | Call. “Your sleeve is caught, Ayame. Let me.” End on both names. | Will the next keeper matter after a win? |
 | B · The blade | A seven-owner blade history scrolls to the first hand | The same blade in two fights, two keepers choosing different moves | A seventh name appears. End on the complete history. | Does permanent ownership earn better second-session play? |
 | C · The receipt | Buy a receipt for your own shadow | Use paper in the first age and show the paw mark | Return to the court, +5 becomes +11. End before the payer is revealed. | Does discovery bring players back for a real clue? |
 

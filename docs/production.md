@@ -21,7 +21,7 @@ Use a moving example in usability sessions. Do not read a tutorial to the partic
 
 | Time | Player action | Visible consequence |
 | --- | --- | --- |
-| 0–20 s | See Kenji and four blank places. Read the one sentence about the cost of victory. | The family already has a future. No name form, store or account blocks the fight. |
+| 0–20 s | See Kenji and four blank places. Read the warning about the cost of victory. | The family already has a future. No name form, store or account blocks the fight. |
 | 20–90 s | Face the Fox. Compare a cut with a seal. | Both buttons quote enemy damage, net life change and remaining vigour. The Fox’s next intention changes those values. |
 | 90–180 s | Break the second phase. | On the first visit a guard followed by a seal cuts the Fox’s knot. The third damaging hit frays it anyway. |
 | 180–210 s | See Kenji fall and tap his lesson. | Ayame receives the chest, sword, Fox Print and the right to call him. Kenji’s passive adds two damage to each cut. |

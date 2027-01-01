@@ -189,3 +189,16 @@ test('Three tactics are measured on the actual encounter engine',()=>{
   assert.ok(data.policy.read.wins>data.policy.routine.wins+50);
   assert.ok(data.policy.routine.wins>data.policy.tap.wins+50);
 });
+
+test('New game | six-turn reproducible Fox route ends on the exact receipt',()=>{
+  let s=send(createGame(japan),'seek');
+  for(const key of ['cut','guard','spell','focus','guard','spell'])s=send(s,'play',{key});
+  assert.equal(s.pending,true);
+  assert.equal(s.line.money,130);
+  assert.deepEqual(s.line.relics,['kit']);
+  assert.equal(s.history[0].turns,6);
+  assert.equal(living(s,japan.story).name,'Ayame');
+  s=send(send(s,'inherit',{id:1}),'seek');
+  const call=send(s,'play',{key:'call',who:1});
+  assert.ok(call.firstCall);assert.deepEqual(call.fight.used,[1]);
+});

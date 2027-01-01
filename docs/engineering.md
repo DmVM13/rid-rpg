@@ -20,6 +20,10 @@ Node 20 or later, local file output and no runtime dependencies. Tested with Nod
 | `balance/check.mjs` | Current regression matrix, forecast policy and reproducible inventory progression |
 | `balance/simulate.py` | Prior encounter study. Keep its findings separate from new boss measurements. |
 
+## Six-turn smoke test
+
+From a clean Japanese save with no shopping or alliance, fight the Fox. Use Cut → Guard → Seal → Focus → Guard → Seal. The receipt should name Ayame, contain the Fox Print and show 130 silver. Choose Kenji as teacher, enter the Bone Giant duel and call him. If the numbers differ, compare the exported log with the engine version before changing the expected result. Use `node tools/inspect.mjs path/to/export.json` to inspect a local replay without modifying it. The inspector reads a decision log, not a trusted payment record.
+
 ## State machine
 
 ```mermaid
