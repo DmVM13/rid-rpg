@@ -1,5 +1,6 @@
 // Assembled by tools/build.mjs. The compiler injects the reviewed story and lore as book.
 import { claimants, keeperPage, rememberHome } from '../game/house.mjs';
+import { beginRoad,roadMoves,roadReply,takeRoad } from '../game/road.mjs';
 import { paintLayers } from './rig.mjs';
 import { AFTERMATH, changedTown } from '../game/archive.mjs';
 import { available,roads } from '../reader/route.mjs';
@@ -49,7 +50,7 @@ const currency=x=>'<span class="coin">'+I('coin')+x+'</span>';
 const coins=(s)=>currency(s.line.money);
 const nameOf=id=>storyData.creatures[id];
 const relicInfo=id=>storyData.relics[storyData.roster.indexOf(id)-6];
-const bossPic=id=>storyData.roster.indexOf(id)+2;
+const bossPic=id=>storyData.roster.indexOf(id);
 const names={cut:'Cut',spell:'Seal',guard:'Guard',focus:'Focus',call:'Call',tonic:'Tonic',relic:'Relic'};
 const moveIcon={cut:'sword',spell:'star',guard:'shield',focus:'focus',tonic:'jar',relic:'seal',call:'call'};
 const wareNames={weapon:storyData.wares[0],armour:storyData.wares[1],charm:storyData.wares[2],
@@ -233,6 +234,51 @@ function moveButton(b,key,who=null){
     '<em>'+forecast+'</em></span>'+(ok?'<b aria-label="Vigour after">◆ '+next.energy+'</b>':''),
     'move '+(next?.status==='lost'?'lethal':''),!ok);
 }
+let opponentPlate,roadTry;
+function drawOpponent(){
+  const c=document.querySelector('#opponent-pose');
+  if(!c||typeof Image==='undefined'||!c.getContext('2d'))return;
+  if(!opponentPlate){
+    opponentPlate=new Image();opponentPlate.onload=drawOpponent;opponentPlate.src=foeSheet;
+    return;
+  }
+  if(!opponentPlate.complete||!opponentPlate.naturalWidth)return;
+  const slot=Number(c.dataset.slot),angles={};
+  if(slot<6?roadTry?.step===2:run.state.fight?.phase===2){
+    foeRig.figures[slot].layers.slice(1).forEach((p,i)=>{angles[p.name]=i%2?-1.25:1.25;});
+  }
+  paintLayers(c.getContext('2d'),opponentPlate,foeRig,slot,{angles});
+  c.parentElement.classList.add('ready');
+}
+function faceOf(slot){
+  return '<span aria-hidden="true" class="tile creature" style="background-position:'+slot%3*50+'% '+Math.floor(slot/3)*50+'%"></span>';
+}
+function opponentFrame(slot){
+  return '<div class="paper">'+faceOf(slot)+'<canvas aria-hidden="true" width="480" height="480" id="opponent-pose" data-slot="'+slot+'"></canvas></div>';
+}
+function practiseRoad(id,key=null){
+  const i=storyData.roster.indexOf(id),entry=storyData.house.enemies[i],notePage=foeLines[id];
+  if(!entry||entry.town!==run.state.line.town||run.state.fight)throw Error('Unknown road');
+  if(key!==null&&roadTry?.id!==id)throw Error('Road changed');
+  roadTry=key===null?{...beginRoad(storyData.tells[i]),id}:takeRoad(roadTry,key);
+  const b=roadTry;
+  let html='<div class="roadArt">'+opponentFrame(i)+'</div>'+sub('Rehearsal · '+entry.tell[0]+' · Turn '+Math.min(10,b.turn)+'/10')+
+    line('Life '+b.hp+' · Vigour '+b.energy,'Resolve '+b.foe);
+  if(b.status==='playing'){
+    html+=note(notePage.gesture)+(b.step===2?'<p class="quote">“'+notePage.voice+'”</p>':
+      note((b.step?'Counter now with ':'Guard first, then use ')+names[roadReply(b)]+'.'));
+    if(b.step===2)html+=btn('answer:'+id+':peace',notePage.peace,'primary')+note('Or attack for 12.');
+    html+='<div class="roadActions">'+['guard','cut','spell'].map(k=>
+      btn('answer:'+id+':'+k,names[k],'slim',!roadMoves(b).includes(k))).join('')+'</div>';
+  }else{
+    html+=b.status==='peace'?'<h3>'+notePage.keepsake+'</h3>'+note(entry.returnScene):
+      note(b.status==='won'?'You can pass. Try for a keepsake next time.':'The road closes. You can try again.');
+    html+=btn('rehearse:'+id,'Try again','slim');
+  }
+  showDialog(entry.name,html+note('Practice uses no supplies and changes no campaign records.')+btn('street','Back to the road journal','slim'));
+  drawOpponent();
+}
+
 let plate;
 function showKeeper(){
   const canvas=document.querySelector('#keeper-pose');
@@ -253,7 +299,7 @@ function showKeeper(){
 }
 function actor(tile,name,hp,max,cl){
   const art=tile===null?'<span class="proxy">'+I('leaf')+'</span>':cl==='hero'?
-    '<div class="paper">'+imageTile(tile)+'<canvas aria-hidden="true" width="362" height="543" id="keeper-pose" data-slot="'+tile+'"></canvas></div>':imageTile(tile);
+    '<div class="paper">'+imageTile(tile)+'<canvas aria-hidden="true" width="362" height="543" id="keeper-pose" data-slot="'+tile+'"></canvas></div>':opponentFrame(tile);
   return '<div class="actor '+cl+'">'+art+'<div class="actorname">'+name+'</div>'+
     '<div class="health"><span style="width:'+hp/max*100+'%"></span></div><b>'+hp+' / '+max+'</b></div>';
 }
@@ -262,7 +308,8 @@ function battle(s){
   const info=b.knot?'Knot · '+answer(b).map(v=>names[v]).join(' → ')+' or '+b.knot+' more hits':
     b.open?'Opening · hit now for ×1.6':DUELS[b.boss][0];
   const answerLine=e?.key==='call'?(replies[s.history[e.who-1].portrait]??'You left a light for us. Here I am.'):null;
-  const event=e?[names[e.key]+' dealt '+e.hit,(e.delta>0?'+':'')+e.delta+' life',...e.notes].join(' · '):
+  const phaseLine=s.mode!=='preview'&&e?.notes.includes('Phase II')?(b.act===3||b.act===4?foeLines[b.boss].rematch:foeLines[b.boss].phase):null;
+  const event=phaseLine?'“'+phaseLine+'”':e?[names[e.key]+' dealt '+e.hit,(e.delta>0?'+':'')+e.delta+' life',...e.notes].join(' · '):
     (s.mode==='watch'?lines.boss[b.boss].before[1]:'Visitor duel · No cost or succession');
   let html='<section class="duel"><div class="arena"><div class="fightbar">'+
     btn('exit','Retreat','bare')+sub(s.mode+' · '+rn(b.act)+' · '+b.turn+'/'+LIMIT)+btn('rules','Rules','bare')+'</div>'+
@@ -289,7 +336,7 @@ function succession(s){
   const end=last.act===5,others=claimants(s);
   return '<section class="duel"><div class="arena succession">'+sub(end?'A cycle closes':'Victory · Act '+rn(last.act))+
     '<h1>'+last.name+'’s last watch</h1><div class="passing">'+imageTile(last.portrait,'departed')+I('arrow')+
-    imageTile(next.portrait)+'</div><p>'+last.ending+'</p><p class="quote">'+last.after+'</p></div>'+
+    imageTile(next.portrait)+'</div><p>'+foeLines[last.boss].exit+'</p><p>'+last.ending+'</p><p class="quote">'+last.after+'</p></div>'+
     '<section class="actions">'+sub('Generation '+next.id)+'<h2>'+next.name+(others.length?' or a branch heir':' inherits')+'</h2>'+
     line('Family steel',itemTier(l.inventory.weapon))+line('Silver','+'+s.result.silver+' · '+l.money+' held')+
     (last.prize?line('Relic',relicInfo(last.prize)[0]):line('Record',nameOf(last.boss)))+
@@ -322,7 +369,7 @@ function draw(){
   let main=s.fight?battle(s):s.pending?succession(s):'<div class="home">'+titleScene(s)+
     '<div class="panel">'+({Lineage:lineage,Market:market,Map:board,Journal:journal})[tab](s)+tabs()+'</div></div>';
   app.innerHTML='<main>'+main+'</main>'+(run.warning?'<div class="warning">'+run.warning+'</div>':'');
-  if(s.fight)showKeeper();
+  if(s.fight){showKeeper();drawOpponent();}
   if(!s.pending&&s.result){
     const r=s.result;
     if(r.type==='lost') showDialog('The inn is still lit','<p>'+r.turns+' turns. No heir was lost. All supplies restored.</p>'+
@@ -402,7 +449,8 @@ function streetSheet(s) {
   if(same)h+=note('Your own entry in the guild ledger. The counter is staffed by a deputy.');
   const known=s.history.length>=5?5:Math.min(s.history.length+1,s.line.era);
   for(const e of world.enemies.filter(a=>a.town===t)) {
-    h+='<h3>'+e.name+'</h3><p>'+e.appearance+'</p>'+note(e.tell[1]+' · '+e.tell[3]);
+    h+='<div class="roadEntry">'+faceOf(bossPic(e.id))+'<h3>'+e.name+'</h3></div><p>'+e.appearance+'</p>'+
+      note(e.tell[1]+' · '+e.tell[3])+btn('rehearse:'+e.id,'Practise this encounter','slim');
     if(known>=2)h+='<p>'+e.origin+'</p>';
     if(known>=3)h+=note(e.reason);
     if(known>=4)h+='<details><summary>Return note</summary><p>'+e.returnScene+'</p></details>';
@@ -423,6 +471,7 @@ function openSheet(action,id,s){
   switch(action){
     case 'personal':return familyChapter(s,+id);
     case 'street':return streetSheet(s);
+    case 'rehearse':return practiseRoad(id);
     case 'members':return showDialog('The house',family().reverse().map(p=>btn('member:'+p.id,
       imageTile(p.portrait,'tiny')+p.id+' · '+p.name+' · '+(p.cause?ECHO[p.role].name:'Living'),'slim')).join(''));
     case 'details':{
@@ -512,6 +561,7 @@ function openSheet(action,id,s){
 function respond(code){
   const [op,id,arg]=code.split(':'),s=run.state;
   if(op==='close')return hideDialog();
+  if(op==='answer')return practiseRoad(id,arg);
   if(openSheet(op,id,s)!==false)return;
   hideDialog();
   switch(op){

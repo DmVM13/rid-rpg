@@ -2,14 +2,18 @@
 
 You are continuing an original turn-based mobile RPG. The owner’s priority is a production implementation that preserves the family fantasy. Keep repository content and engineering notes in English. Owner-facing progress can be Ukrainian.
 
-Start with [the 64 keepers](docs/cast/README.md) and [household rules, regional spoilers and art handoff](docs/households.md). The eight primary people per house each have a personal quest and two training branches. Secondary heirs can steward memories and take the main oath from generation nine. Protect the distinction between a keeper’s numeric generation and their content ID.
+Start with [the 64 keepers](docs/cast/README.md), [the 72 opponents](docs/bestiary/README.md) and [household rules, regional spoilers and art handoff](docs/households.md). The eight primary people per house each have a personal quest and two training branches. Secondary heirs can steward memories and take the main oath from generation nine. Protect the distinction between a keeper’s numeric generation and their content ID.
 
 ## First ten minutes
 
 1. Inspect the working tree and recent changes. Preserve owner edits. Read [production design](docs/production.md), [engineering](docs/engineering.md), [fair commerce](docs/launch.md) and the [Japanese chapter](docs/jap.md).
-2. From the root run `npm run check` with Node 20+. No install step, credentials or backend are needed. Keep the baseline output. Open `dist/RID-Playtest.html` locally and `dist/RID-Atlas.html`. Review the generated art worklist in `dist/art-manifest.json`.
+2. From the root run `npm run check` with Node 20+. No install step, credentials or backend are needed. Keep the baseline output. Open `dist/RID-Playtest.html` alongside `dist/RID-Atlas.html` and `dist/RID-Bestiary.html`. Review the generated art worklist in `dist/art-manifest.json`.
 3. Play a first victory, select Kenji’s lesson, call him as Ayame, replay I, leave a lamp and inspect the changed port. Reload once on the inheritance receipt. Repeat on a small touch viewport. The automated markup tests cannot confirm device behaviour.
 4. Start with ticket P0.1 below unless the owner gives another priority. Edit the source under `client/` or `game/`, never just the generated bundle. Finish a working increment, its tests and an evidence note.
+
+## Opponents
+
+Use `tools/foes.mjs` to assemble a world. The [illustrated bestiary](docs/bestiary/README.md) documents the 48 peaceful actions and the 40 boss matches. Each of the 72 records has an independent portrait and a cutout. Keep their 534 parts separate from the 704 keeper parts. Export with `node tools/split-foes.mjs` if you need PNGs. The Japanese road exercises and the standalone bestiary are sandboxed. Adding persistent prizes will require a campaign command, a save migration policy and tests for repeat visits. Load the current region on demand in a native build.
 
 ## Preserve the game
 

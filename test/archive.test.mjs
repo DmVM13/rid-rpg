@@ -63,12 +63,12 @@ test('Restore, refund and duplicate reports never write to combat or family stat
 
 import {artList} from '../tools/manifest.mjs';
 import {existsSync} from 'node:fs';
-test('Artist queue includes all 64 portrait IDs, 24 opponents and forty locations',()=>{
+test('Artist queue includes all 64 portrait IDs, 72 opponents and forty locations',()=>{
   const jobs=artList();
-  assert.equal(new Set(jobs.map(j=>j.id)).size,144);
+  assert.equal(new Set(jobs.map(j=>j.id)).size,192);
   const references=jobs.filter(j=>j.status==='prototype');
-  assert.equal(references.length,69);
+  assert.equal(references.length,138);
   assert.ok(references.every(j=>existsSync(j.path)));
-  assert.deepEqual(references.filter(j=>j.id.startsWith('jap.')).flatMap(j=>j.tile===null?[]:[j.tile]),Array.from({length:12},(_,i)=>i));
+  assert.deepEqual(references.filter(j=>j.path==='client/art/family.webp').flatMap(j=>j.tile===null?[]:[j.tile]),[0,1,2,3,4,5,6,7,11]);
   assert.ok(jobs.every(j=>j.label&&j.brief));
 });

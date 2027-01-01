@@ -1,0 +1,1434 @@
+{
+  "file": "client/art/foes/cel-parts.webp",
+  "size": [
+    1792,
+    2091
+  ],
+  "cell": [
+    480,
+    480
+  ],
+  "figures": [
+    {
+      "id": "cel.enemy.wis",
+      "key": "wis",
+      "name": "Wisp",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "layers": [
+        {
+          "name": "bulb",
+          "file": "00-bulb.png",
+          "parent": null,
+          "origin": [
+            31,
+            14
+          ],
+          "pivot": [
+            209,
+            246
+          ],
+          "rect": [
+            1265,
+            464,
+            418,
+            443
+          ]
+        },
+        {
+          "name": "branchL",
+          "file": "01-branchL.png",
+          "parent": "bulb",
+          "origin": [
+            65,
+            38
+          ],
+          "pivot": [
+            175,
+            144
+          ],
+          "rect": [
+            1266,
+            1369,
+            191,
+            164
+          ]
+        },
+        {
+          "name": "branchR",
+          "file": "02-branchR.png",
+          "parent": "bulb",
+          "origin": [
+            241,
+            23
+          ],
+          "pivot": [
+            37,
+            145
+          ],
+          "rect": [
+            941,
+            1369,
+            198,
+            169
+          ]
+        },
+        {
+          "name": "handL",
+          "file": "03-handL.png",
+          "parent": "bulb",
+          "origin": [
+            33,
+            236
+          ],
+          "pivot": [
+            149,
+            33
+          ],
+          "rect": [
+            490,
+            1369,
+            165,
+            173
+          ]
+        },
+        {
+          "name": "handR",
+          "file": "04-handR.png",
+          "parent": "bulb",
+          "origin": [
+            312,
+            273
+          ],
+          "pivot": [
+            19,
+            -4
+          ],
+          "rect": [
+            598,
+            1733,
+            123,
+            130
+          ]
+        },
+        {
+          "name": "root",
+          "file": "05-root.png",
+          "parent": "bulb",
+          "origin": [
+            160,
+            312
+          ],
+          "pivot": [
+            94,
+            0
+          ],
+          "rect": [
+            434,
+            1561,
+            134,
+            154
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.enemy.red",
+      "key": "red",
+      "name": "Redcaps",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "coat",
+          "file": "00-coat.png",
+          "parent": null,
+          "origin": [
+            27,
+            14
+          ],
+          "pivot": [
+            213,
+            246
+          ],
+          "rect": [
+            4,
+            4,
+            425,
+            452
+          ]
+        },
+        {
+          "name": "cap",
+          "file": "01-cap.png",
+          "parent": "coat",
+          "origin": [
+            88,
+            24
+          ],
+          "pivot": [
+            162,
+            96
+          ],
+          "rect": [
+            985,
+            1733,
+            214,
+            125
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "coat",
+          "origin": [
+            211,
+            109
+          ],
+          "pivot": [
+            58,
+            93
+          ],
+          "rect": [
+            1296,
+            1561,
+            134,
+            132
+          ]
+        },
+        {
+          "name": "point",
+          "file": "03-point.png",
+          "parent": "coat",
+          "origin": [
+            334,
+            133
+          ],
+          "pivot": [
+            -27,
+            88
+          ],
+          "rect": [
+            140,
+            1998,
+            116,
+            87
+          ]
+        },
+        {
+          "name": "fist",
+          "file": "04-fist.png",
+          "parent": "coat",
+          "origin": [
+            129,
+            240
+          ],
+          "pivot": [
+            20,
+            -19
+          ],
+          "rect": [
+            1272,
+            1873,
+            107,
+            97
+          ]
+        },
+        {
+          "name": "blade",
+          "file": "05-blade.png",
+          "parent": "coat",
+          "origin": [
+            35,
+            293
+          ],
+          "pivot": [
+            152,
+            -10
+          ],
+          "rect": [
+            760,
+            1873,
+            144,
+            107
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "06-legL.png",
+          "parent": "coat",
+          "origin": [
+            64,
+            358
+          ],
+          "pivot": [
+            114,
+            -32
+          ],
+          "rect": [
+            606,
+            1873,
+            146,
+            108
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "07-legR.png",
+          "parent": "coat",
+          "origin": [
+            261,
+            317
+          ],
+          "pivot": [
+            27,
+            -10
+          ],
+          "rect": [
+            210,
+            1733,
+            126,
+            131
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.enemy.ban",
+      "key": "ban",
+      "name": "Banshee",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "dress",
+          "file": "00-dress.png",
+          "parent": null,
+          "origin": [
+            24,
+            14
+          ],
+          "pivot": [
+            216,
+            246
+          ],
+          "rect": [
+            437,
+            4,
+            402,
+            452
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "dress",
+          "origin": [
+            307,
+            15
+          ],
+          "pivot": [
+            29,
+            91
+          ],
+          "rect": [
+            505,
+            1873,
+            93,
+            111
+          ]
+        },
+        {
+          "name": "hair",
+          "file": "02-hair.png",
+          "parent": "dress",
+          "origin": [
+            72,
+            15
+          ],
+          "pivot": [
+            278,
+            62
+          ],
+          "rect": [
+            1465,
+            1369,
+            257,
+            164
+          ]
+        },
+        {
+          "name": "comb",
+          "file": "03-comb.png",
+          "parent": "dress",
+          "origin": [
+            385,
+            84
+          ],
+          "pivot": [
+            -11,
+            89
+          ],
+          "rect": [
+            328,
+            1873,
+            72,
+            116
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "04-hand.png",
+          "parent": "dress",
+          "origin": [
+            370,
+            212
+          ],
+          "pivot": [
+            -20,
+            -10
+          ],
+          "rect": [
+            549,
+            1998,
+            83,
+            73
+          ]
+        },
+        {
+          "name": "train",
+          "file": "05-train.png",
+          "parent": "dress",
+          "origin": [
+            23,
+            142
+          ],
+          "pivot": [
+            212,
+            64
+          ],
+          "rect": [
+            724,
+            923,
+            161,
+            252
+          ]
+        },
+        {
+          "name": "hem",
+          "file": "06-hem.png",
+          "parent": "dress",
+          "origin": [
+            101,
+            345
+          ],
+          "pivot": [
+            173,
+            -38
+          ],
+          "rect": [
+            4,
+            1873,
+            316,
+            117
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.enemy.cus",
+      "key": "cus",
+      "name": "Fairy Hound",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            25,
+            14
+          ],
+          "pivot": [
+            215,
+            246
+          ],
+          "rect": [
+            847,
+            4,
+            428,
+            452
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "body",
+          "origin": [
+            37,
+            20
+          ],
+          "pivot": [
+            121,
+            162
+          ],
+          "rect": [
+            1299,
+            923,
+            196,
+            197
+          ]
+        },
+        {
+          "name": "bells",
+          "file": "02-bells.png",
+          "parent": "body",
+          "origin": [
+            38,
+            209
+          ],
+          "pivot": [
+            101,
+            -17
+          ],
+          "rect": [
+            264,
+            1998,
+            155,
+            85
+          ]
+        },
+        {
+          "name": "tail",
+          "file": "03-tail.png",
+          "parent": "body",
+          "origin": [
+            288,
+            117
+          ],
+          "pivot": [
+            62,
+            147
+          ],
+          "rect": [
+            1503,
+            923,
+            167,
+            196
+          ]
+        },
+        {
+          "name": "footL",
+          "file": "04-footL.png",
+          "parent": "body",
+          "origin": [
+            39,
+            318
+          ],
+          "pivot": [
+            91,
+            -25
+          ],
+          "rect": [
+            811,
+            1561,
+            92,
+            143
+          ]
+        },
+        {
+          "name": "footR",
+          "file": "05-footR.png",
+          "parent": "body",
+          "origin": [
+            112,
+            321
+          ],
+          "pivot": [
+            85,
+            -19
+          ],
+          "rect": [
+            718,
+            1561,
+            85,
+            144
+          ]
+        },
+        {
+          "name": "rear",
+          "file": "06-rear.png",
+          "parent": "body",
+          "origin": [
+            309,
+            298
+          ],
+          "pivot": [
+            32,
+            -5
+          ],
+          "rect": [
+            911,
+            1561,
+            128,
+            142
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.enemy.kel",
+      "key": "kel",
+      "name": "Kelpie",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            54,
+            15
+          ],
+          "pivot": [
+            186,
+            245
+          ],
+          "rect": [
+            425,
+            464,
+            372,
+            450
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "body",
+          "origin": [
+            226,
+            14
+          ],
+          "pivot": [
+            4,
+            106
+          ],
+          "rect": [
+            576,
+            1561,
+            134,
+            150
+          ]
+        },
+        {
+          "name": "mane",
+          "file": "02-mane.png",
+          "parent": "body",
+          "origin": [
+            81,
+            25
+          ],
+          "pivot": [
+            159,
+            66
+          ],
+          "rect": [
+            328,
+            1369,
+            154,
+            177
+          ]
+        },
+        {
+          "name": "hoofL",
+          "file": "03-hoofL.png",
+          "parent": "body",
+          "origin": [
+            307,
+            129
+          ],
+          "pivot": [
+            -9,
+            82
+          ],
+          "rect": [
+            344,
+            1733,
+            116,
+            131
+          ]
+        },
+        {
+          "name": "hoofR",
+          "file": "04-hoofR.png",
+          "parent": "body",
+          "origin": [
+            300,
+            222
+          ],
+          "pivot": [
+            -12,
+            23
+          ],
+          "rect": [
+            1512,
+            1873,
+            81,
+            96
+          ]
+        },
+        {
+          "name": "tail",
+          "file": "05-tail.png",
+          "parent": "body",
+          "origin": [
+            53,
+            226
+          ],
+          "pivot": [
+            96,
+            43
+          ],
+          "rect": [
+            1180,
+            923,
+            111,
+            202
+          ]
+        },
+        {
+          "name": "back",
+          "file": "06-back.png",
+          "parent": "body",
+          "origin": [
+            131,
+            346
+          ],
+          "pivot": [
+            80,
+            0
+          ],
+          "rect": [
+            1332,
+            1733,
+            267,
+            120
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.enemy.fom",
+      "key": "fom",
+      "name": "Fomorian",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "tunic",
+          "file": "00-tunic.png",
+          "parent": null,
+          "origin": [
+            19,
+            14
+          ],
+          "pivot": [
+            221,
+            246
+          ],
+          "rect": [
+            1283,
+            4,
+            442,
+            452
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "tunic",
+          "origin": [
+            221,
+            14
+          ],
+          "pivot": [
+            38,
+            101
+          ],
+          "rect": [
+            468,
+            1733,
+            122,
+            131
+          ]
+        },
+        {
+          "name": "spear",
+          "file": "02-spear.png",
+          "parent": "tunic",
+          "origin": [
+            317,
+            51
+          ],
+          "pivot": [
+            19,
+            122
+          ],
+          "rect": [
+            4,
+            1369,
+            135,
+            184
+          ]
+        },
+        {
+          "name": "cape",
+          "file": "03-cape.png",
+          "parent": "tunic",
+          "origin": [
+            25,
+            80
+          ],
+          "pivot": [
+            177,
+            35
+          ],
+          "rect": [
+            1018,
+            923,
+            154,
+            238
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "04-hand.png",
+          "parent": "tunic",
+          "origin": [
+            173,
+            216
+          ],
+          "pivot": [
+            0,
+            -10
+          ],
+          "rect": [
+            912,
+            1873,
+            97,
+            107
+          ]
+        },
+        {
+          "name": "bootL",
+          "file": "05-bootL.png",
+          "parent": "tunic",
+          "origin": [
+            38,
+            304
+          ],
+          "pivot": [
+            125,
+            -21
+          ],
+          "rect": [
+            144,
+            1561,
+            145,
+            162
+          ]
+        },
+        {
+          "name": "bootR",
+          "file": "06-bootR.png",
+          "parent": "tunic",
+          "origin": [
+            299,
+            297
+          ],
+          "pivot": [
+            23,
+            -9
+          ],
+          "rect": [
+            297,
+            1561,
+            129,
+            156
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.boss.dul",
+      "key": "dul",
+      "name": "Dullahan",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "saddle",
+          "file": "00-saddle.png",
+          "parent": null,
+          "origin": [
+            32,
+            15
+          ],
+          "pivot": [
+            208,
+            245
+          ],
+          "rect": [
+            4,
+            464,
+            413,
+            451
+          ]
+        },
+        {
+          "name": "writ",
+          "file": "01-writ.png",
+          "parent": "saddle",
+          "origin": [
+            61,
+            14
+          ],
+          "pivot": [
+            59,
+            87
+          ],
+          "rect": [
+            408,
+            1873,
+            89,
+            112
+          ]
+        },
+        {
+          "name": "face",
+          "file": "02-face.png",
+          "parent": "saddle",
+          "origin": [
+            230,
+            77
+          ],
+          "pivot": [
+            72,
+            77
+          ],
+          "rect": [
+            1387,
+            1873,
+            117,
+            97
+          ]
+        },
+        {
+          "name": "mane",
+          "file": "03-mane.png",
+          "parent": "saddle",
+          "origin": [
+            32,
+            125
+          ],
+          "pivot": [
+            141,
+            53
+          ],
+          "rect": [
+            4,
+            1561,
+            132,
+            164
+          ]
+        },
+        {
+          "name": "cape",
+          "file": "04-cape.png",
+          "parent": "saddle",
+          "origin": [
+            327,
+            84
+          ],
+          "pivot": [
+            -34,
+            36
+          ],
+          "rect": [
+            595,
+            923,
+            121,
+            260
+          ]
+        },
+        {
+          "name": "rider",
+          "file": "05-rider.png",
+          "parent": "saddle",
+          "origin": [
+            211,
+            202
+          ],
+          "pivot": [
+            48,
+            19
+          ],
+          "rect": [
+            663,
+            1369,
+            97,
+            172
+          ]
+        },
+        {
+          "name": "fore",
+          "file": "06-fore.png",
+          "parent": "saddle",
+          "origin": [
+            65,
+            298
+          ],
+          "pivot": [
+            84,
+            0
+          ],
+          "rect": [
+            1147,
+            1369,
+            111,
+            168
+          ]
+        },
+        {
+          "name": "hind",
+          "file": "07-hind.png",
+          "parent": "saddle",
+          "origin": [
+            221,
+            331
+          ],
+          "pivot": [
+            67,
+            -19
+          ],
+          "rect": [
+            1438,
+            1561,
+            181,
+            132
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.boss.wic",
+      "key": "wic",
+      "name": "Thorn King",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "skirt",
+          "file": "00-skirt.png",
+          "parent": null,
+          "origin": [
+            14,
+            18
+          ],
+          "pivot": [
+            226,
+            242
+          ],
+          "rect": [
+            805,
+            464,
+            452,
+            446
+          ]
+        },
+        {
+          "name": "crown",
+          "file": "01-crown.png",
+          "parent": "skirt",
+          "origin": [
+            169,
+            16
+          ],
+          "pivot": [
+            71,
+            85
+          ],
+          "rect": [
+            1132,
+            1873,
+            132,
+            105
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "skirt",
+          "origin": [
+            201,
+            82
+          ],
+          "pivot": [
+            44,
+            67
+          ],
+          "rect": [
+            427,
+            1998,
+            114,
+            82
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "03-hand.png",
+          "parent": "skirt",
+          "origin": [
+            134,
+            168
+          ],
+          "pivot": [
+            5,
+            14
+          ],
+          "rect": [
+            1017,
+            1873,
+            107,
+            107
+          ]
+        },
+        {
+          "name": "thorns",
+          "file": "04-thorns.png",
+          "parent": "skirt",
+          "origin": [
+            30,
+            110
+          ],
+          "pivot": [
+            133,
+            68
+          ],
+          "rect": [
+            464,
+            923,
+            123,
+            289
+          ]
+        },
+        {
+          "name": "bramble",
+          "file": "05-bramble.png",
+          "parent": "skirt",
+          "origin": [
+            317,
+            93
+          ],
+          "pivot": [
+            -15,
+            109
+          ],
+          "rect": [
+            893,
+            923,
+            117,
+            239
+          ]
+        },
+        {
+          "name": "root",
+          "file": "06-root.png",
+          "parent": "skirt",
+          "origin": [
+            17,
+            337
+          ],
+          "pivot": [
+            161,
+            -44
+          ],
+          "rect": [
+            729,
+            1733,
+            248,
+            127
+          ]
+        },
+        {
+          "name": "hem",
+          "file": "07-hem.png",
+          "parent": "skirt",
+          "origin": [
+            240,
+            331
+          ],
+          "pivot": [
+            53,
+            -14
+          ],
+          "rect": [
+            4,
+            1733,
+            198,
+            132
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.boss.bal",
+      "key": "bal",
+      "name": "Balor",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "layers": [
+        {
+          "name": "torso",
+          "file": "00-torso.png",
+          "parent": null,
+          "origin": [
+            14,
+            19
+          ],
+          "pivot": [
+            226,
+            241
+          ],
+          "rect": [
+            4,
+            923,
+            452,
+            438
+          ]
+        },
+        {
+          "name": "eye",
+          "file": "01-eye.png",
+          "parent": "torso",
+          "origin": [
+            240,
+            43
+          ],
+          "pivot": [
+            29,
+            24
+          ],
+          "rect": [
+            640,
+            1998,
+            69,
+            39
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "torso",
+          "origin": [
+            177,
+            18
+          ],
+          "pivot": [
+            58,
+            136
+          ],
+          "rect": [
+            768,
+            1369,
+            165,
+            170
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "03-hand.png",
+          "parent": "torso",
+          "origin": [
+            48,
+            202
+          ],
+          "pivot": [
+            96,
+            -24
+          ],
+          "rect": [
+            1207,
+            1733,
+            117,
+            125
+          ]
+        },
+        {
+          "name": "hammer",
+          "file": "04-hammer.png",
+          "parent": "torso",
+          "origin": [
+            116,
+            269
+          ],
+          "pivot": [
+            -6,
+            9
+          ],
+          "rect": [
+            147,
+            1369,
+            173,
+            183
+          ]
+        },
+        {
+          "name": "fist",
+          "file": "05-fist.png",
+          "parent": "torso",
+          "origin": [
+            355,
+            231
+          ],
+          "pivot": [
+            10,
+            -20
+          ],
+          "rect": [
+            1047,
+            1561,
+            96,
+            135
+          ]
+        },
+        {
+          "name": "cape",
+          "file": "06-cape.png",
+          "parent": "torso",
+          "origin": [
+            307,
+            88
+          ],
+          "pivot": [
+            -5,
+            70
+          ],
+          "rect": [
+            1151,
+            1561,
+            137,
+            134
+          ]
+        },
+        {
+          "name": "footL",
+          "file": "07-footL.png",
+          "parent": "torso",
+          "origin": [
+            52,
+            370
+          ],
+          "pivot": [
+            140,
+            -29
+          ],
+          "rect": [
+            1601,
+            1873,
+            122,
+            91
+          ]
+        },
+        {
+          "name": "footR",
+          "file": "08-footR.png",
+          "parent": "torso",
+          "origin": [
+            312,
+            365
+          ],
+          "pivot": [
+            10,
+            -43
+          ],
+          "rect": [
+            4,
+            1998,
+            128,
+            89
+          ]
+        }
+      ]
+    }
+  ]
+}

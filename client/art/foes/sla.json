@@ -1,0 +1,1174 @@
+{
+  "file": "client/art/foes/sla-parts.webp",
+  "size": [
+    1792,
+    2048
+  ],
+  "cell": [
+    480,
+    480
+  ],
+  "figures": [
+    {
+      "id": "sla.enemy.blud",
+      "key": "blud",
+      "name": "The Wandering Light",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "layers": [
+        {
+          "name": "trunk",
+          "file": "00-trunk.png",
+          "parent": null,
+          "origin": [
+            38,
+            15
+          ],
+          "pivot": [
+            202,
+            245
+          ],
+          "rect": [
+            761,
+            456,
+            404,
+            392
+          ]
+        },
+        {
+          "name": "flame",
+          "file": "01-flame.png",
+          "parent": "trunk",
+          "origin": [
+            182,
+            30
+          ],
+          "pivot": [
+            63,
+            340
+          ],
+          "rect": [
+            464,
+            894,
+            155,
+            364
+          ]
+        },
+        {
+          "name": "bough",
+          "file": "02-bough.png",
+          "parent": "trunk",
+          "origin": [
+            38,
+            38
+          ],
+          "pivot": [
+            168,
+            82
+          ],
+          "rect": [
+            627,
+            894,
+            183,
+            319
+          ]
+        },
+        {
+          "name": "mist",
+          "file": "03-mist.png",
+          "parent": "trunk",
+          "origin": [
+            266,
+            14
+          ],
+          "pivot": [
+            22,
+            164
+          ],
+          "rect": [
+            1593,
+            1285,
+            160,
+            184
+          ]
+        },
+        {
+          "name": "roots",
+          "file": "04-roots.png",
+          "parent": "trunk",
+          "origin": [
+            90,
+            380
+          ],
+          "pivot": [
+            160,
+            -1
+          ],
+          "rect": [
+            863,
+            1862,
+            309,
+            86
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.enemy.zly",
+      "key": "zly",
+      "name": "The Three Paupers",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "layers": [
+        {
+          "name": "jar",
+          "file": "00-jar.png",
+          "parent": null,
+          "origin": [
+            14,
+            21
+          ],
+          "pivot": [
+            226,
+            239
+          ],
+          "rect": [
+            1173,
+            456,
+            440,
+            389
+          ]
+        },
+        {
+          "name": "near",
+          "file": "01-near.png",
+          "parent": "jar",
+          "origin": [
+            149,
+            110
+          ],
+          "pivot": [
+            91,
+            202
+          ],
+          "rect": [
+            1325,
+            894,
+            221,
+            251
+          ]
+        },
+        {
+          "name": "left",
+          "file": "02-left.png",
+          "parent": "jar",
+          "origin": [
+            25,
+            21
+          ],
+          "pivot": [
+            129,
+            248
+          ],
+          "rect": [
+            818,
+            894,
+            207,
+            302
+          ]
+        },
+        {
+          "name": "right",
+          "file": "03-right.png",
+          "parent": "jar",
+          "origin": [
+            270,
+            54
+          ],
+          "pivot": [
+            71,
+            200
+          ],
+          "rect": [
+            4,
+            1285,
+            196,
+            240
+          ]
+        },
+        {
+          "name": "feet",
+          "file": "04-feet.png",
+          "parent": "jar",
+          "origin": [
+            45,
+            388
+          ],
+          "pivot": [
+            205,
+            -38
+          ],
+          "rect": [
+            1309,
+            1862,
+            399,
+            70
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.enemy.pot",
+      "key": "pot",
+      "name": "The Drowned Man",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            46,
+            38
+          ],
+          "pivot": [
+            194,
+            222
+          ],
+          "rect": [
+            453,
+            456,
+            300,
+            422
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "body",
+          "origin": [
+            211,
+            14
+          ],
+          "pivot": [
+            58,
+            120
+          ],
+          "rect": [
+            1527,
+            1533,
+            145,
+            136
+          ]
+        },
+        {
+          "name": "rag",
+          "file": "02-rag.png",
+          "parent": "body",
+          "origin": [
+            331,
+            133
+          ],
+          "pivot": [
+            48,
+            49
+          ],
+          "rect": [
+            911,
+            1285,
+            102,
+            211
+          ]
+        },
+        {
+          "name": "grip",
+          "file": "03-grip.png",
+          "parent": "body",
+          "origin": [
+            188,
+            148
+          ],
+          "pivot": [
+            18,
+            25
+          ],
+          "rect": [
+            698,
+            1862,
+            157,
+            87
+          ]
+        },
+        {
+          "name": "bootL",
+          "file": "04-bootL.png",
+          "parent": "body",
+          "origin": [
+            47,
+            259
+          ],
+          "pivot": [
+            116,
+            48
+          ],
+          "rect": [
+            1021,
+            1285,
+            179,
+            207
+          ]
+        },
+        {
+          "name": "bootR",
+          "file": "05-bootR.png",
+          "parent": "body",
+          "origin": [
+            254,
+            298
+          ],
+          "pivot": [
+            53,
+            9
+          ],
+          "rect": [
+            679,
+            1533,
+            126,
+            156
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.enemy.mav",
+      "key": "mav",
+      "name": "The Forest Maiden",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "layers": [
+        {
+          "name": "dress",
+          "file": "00-dress.png",
+          "parent": null,
+          "origin": [
+            71,
+            21
+          ],
+          "pivot": [
+            169,
+            239
+          ],
+          "rect": [
+            781,
+            4,
+            361,
+            441
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "dress",
+          "origin": [
+            240,
+            14
+          ],
+          "pivot": [
+            67,
+            96
+          ],
+          "rect": [
+            1108,
+            1719,
+            139,
+            116
+          ]
+        },
+        {
+          "name": "braid",
+          "file": "02-braid.png",
+          "parent": "dress",
+          "origin": [
+            91,
+            26
+          ],
+          "pivot": [
+            183,
+            41
+          ],
+          "rect": [
+            1033,
+            894,
+            173,
+            292
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "03-hand.png",
+          "parent": "dress",
+          "origin": [
+            247,
+            139
+          ],
+          "pivot": [
+            65,
+            24
+          ],
+          "rect": [
+            1680,
+            1533,
+            95,
+            135
+          ]
+        },
+        {
+          "name": "hem",
+          "file": "04-hem.png",
+          "parent": "dress",
+          "origin": [
+            44,
+            303
+          ],
+          "pivot": [
+            234,
+            -15
+          ],
+          "rect": [
+            349,
+            1533,
+            322,
+            163
+          ]
+        },
+        {
+          "name": "ribbon",
+          "file": "05-ribbon.png",
+          "parent": "dress",
+          "origin": [
+            332,
+            117
+          ],
+          "pivot": [
+            18,
+            51
+          ],
+          "rect": [
+            1214,
+            894,
+            103,
+            253
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.enemy.bol",
+      "key": "bol",
+      "name": "The Bog Spirit",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "layers": [
+        {
+          "name": "moss",
+          "file": "00-moss.png",
+          "parent": null,
+          "origin": [
+            19,
+            14
+          ],
+          "pivot": [
+            221,
+            246
+          ],
+          "rect": [
+            4,
+            4,
+            441,
+            444
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "moss",
+          "origin": [
+            35,
+            15
+          ],
+          "pivot": [
+            200,
+            191
+          ],
+          "rect": [
+            208,
+            1285,
+            363,
+            240
+          ]
+        },
+        {
+          "name": "handL",
+          "file": "02-handL.png",
+          "parent": "moss",
+          "origin": [
+            67,
+            215
+          ],
+          "pivot": [
+            53,
+            1
+          ],
+          "rect": [
+            1383,
+            1719,
+            145,
+            107
+          ]
+        },
+        {
+          "name": "handR",
+          "file": "03-handR.png",
+          "parent": "moss",
+          "origin": [
+            259,
+            199
+          ],
+          "pivot": [
+            101,
+            17
+          ],
+          "rect": [
+            331,
+            1719,
+            135,
+            128
+          ]
+        },
+        {
+          "name": "bootL",
+          "file": "04-bootL.png",
+          "parent": "moss",
+          "origin": [
+            21,
+            286
+          ],
+          "pivot": [
+            113,
+            26
+          ],
+          "rect": [
+            4,
+            1533,
+            190,
+            178
+          ]
+        },
+        {
+          "name": "bootR",
+          "file": "05-bootR.png",
+          "parent": "moss",
+          "origin": [
+            283,
+            275
+          ],
+          "pivot": [
+            82,
+            27
+          ],
+          "rect": [
+            1416,
+            1285,
+            169,
+            191
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.enemy.vov",
+      "key": "vov",
+      "name": "The Wolf Changer",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "layers": [
+        {
+          "name": "coat",
+          "file": "00-coat.png",
+          "parent": null,
+          "origin": [
+            14,
+            22
+          ],
+          "pivot": [
+            226,
+            238
+          ],
+          "rect": [
+            1150,
+            4,
+            440,
+            436
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "coat",
+          "origin": [
+            56,
+            23
+          ],
+          "pivot": [
+            155,
+            116
+          ],
+          "rect": [
+            1208,
+            1285,
+            200,
+            199
+          ]
+        },
+        {
+          "name": "pawL",
+          "file": "02-pawL.png",
+          "parent": "coat",
+          "origin": [
+            16,
+            192
+          ],
+          "pivot": [
+            114,
+            29
+          ],
+          "rect": [
+            202,
+            1533,
+            139,
+            164
+          ]
+        },
+        {
+          "name": "pawR",
+          "file": "03-pawR.png",
+          "parent": "coat",
+          "origin": [
+            160,
+            225
+          ],
+          "pivot": [
+            109,
+            25
+          ],
+          "rect": [
+            579,
+            1285,
+            134,
+            230
+          ]
+        },
+        {
+          "name": "tail",
+          "file": "04-tail.png",
+          "parent": "coat",
+          "origin": [
+            360,
+            129
+          ],
+          "pivot": [
+            -5,
+            106
+          ],
+          "rect": [
+            1554,
+            894,
+            106,
+            247
+          ]
+        },
+        {
+          "name": "leg",
+          "file": "05-leg.png",
+          "parent": "coat",
+          "origin": [
+            308,
+            327
+          ],
+          "pivot": [
+            42,
+            4
+          ],
+          "rect": [
+            181,
+            1719,
+            142,
+            129
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.boss.upy",
+      "key": "upy",
+      "name": "Karpo Ocheret, the Undead Captain",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "coat",
+          "file": "00-coat.png",
+          "parent": null,
+          "origin": [
+            66,
+            23
+          ],
+          "pivot": [
+            174,
+            237
+          ],
+          "rect": [
+            4,
+            456,
+            348,
+            430
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "coat",
+          "origin": [
+            173,
+            14
+          ],
+          "pivot": [
+            81,
+            111
+          ],
+          "rect": [
+            1271,
+            1533,
+            150,
+            141
+          ]
+        },
+        {
+          "name": "blade",
+          "file": "02-blade.png",
+          "parent": "coat",
+          "origin": [
+            115,
+            259
+          ],
+          "pivot": [
+            48,
+            19
+          ],
+          "rect": [
+            849,
+            1719,
+            251,
+            117
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "03-hand.png",
+          "parent": "coat",
+          "origin": [
+            99,
+            158
+          ],
+          "pivot": [
+            88,
+            24
+          ],
+          "rect": [
+            1042,
+            1533,
+            99,
+            149
+          ]
+        },
+        {
+          "name": "fist",
+          "file": "04-fist.png",
+          "parent": "coat",
+          "origin": [
+            321,
+            204
+          ],
+          "pivot": [
+            20,
+            -17
+          ],
+          "rect": [
+            1429,
+            1533,
+            90,
+            138
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "05-legL.png",
+          "parent": "coat",
+          "origin": [
+            107,
+            374
+          ],
+          "pivot": [
+            85,
+            -4
+          ],
+          "rect": [
+            581,
+            1862,
+            109,
+            92
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "06-legR.png",
+          "parent": "coat",
+          "origin": [
+            265,
+            374
+          ],
+          "pivot": [
+            42,
+            -9
+          ],
+          "rect": [
+            1180,
+            1862,
+            121,
+            86
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.boss.lis",
+      "key": "lis",
+      "name": "The Forest Herdsman",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "cloak",
+          "file": "00-cloak.png",
+          "parent": null,
+          "origin": [
+            120,
+            15
+          ],
+          "pivot": [
+            120,
+            245
+          ],
+          "rect": [
+            453,
+            4,
+            320,
+            443
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "cloak",
+          "origin": [
+            120,
+            14
+          ],
+          "pivot": [
+            115,
+            120
+          ],
+          "rect": [
+            813,
+            1533,
+            221,
+            151
+          ]
+        },
+        {
+          "name": "fawn",
+          "file": "02-fawn.png",
+          "parent": "cloak",
+          "origin": [
+            255,
+            245
+          ],
+          "pivot": [
+            86,
+            43
+          ],
+          "rect": [
+            721,
+            1285,
+            182,
+            218
+          ]
+        },
+        {
+          "name": "staff",
+          "file": "03-staff.png",
+          "parent": "cloak",
+          "origin": [
+            41,
+            39
+          ],
+          "pivot": [
+            50,
+            148
+          ],
+          "rect": [
+            360,
+            456,
+            85,
+            425
+          ]
+        },
+        {
+          "name": "twigs",
+          "file": "04-twigs.png",
+          "parent": "staff",
+          "origin": [
+            39,
+            18
+          ],
+          "pivot": [
+            57,
+            131
+          ],
+          "rect": [
+            1149,
+            1533,
+            114,
+            142
+          ]
+        },
+        {
+          "name": "arm",
+          "file": "05-arm.png",
+          "parent": "cloak",
+          "origin": [
+            255,
+            139
+          ],
+          "pivot": [
+            43,
+            29
+          ],
+          "rect": [
+            4,
+            1719,
+            169,
+            135
+          ]
+        },
+        {
+          "name": "foot",
+          "file": "06-foot.png",
+          "parent": "cloak",
+          "origin": [
+            112,
+            360
+          ],
+          "pivot": [
+            70,
+            0
+          ],
+          "rect": [
+            1536,
+            1719,
+            134,
+            106
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.boss.pid",
+      "key": "pid",
+      "name": "The One Beneath the Ford",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "layers": [
+        {
+          "name": "rock",
+          "file": "00-rock.png",
+          "parent": null,
+          "origin": [
+            14,
+            19
+          ],
+          "pivot": [
+            226,
+            241
+          ],
+          "rect": [
+            4,
+            894,
+            452,
+            383
+          ]
+        },
+        {
+          "name": "stone",
+          "file": "01-stone.png",
+          "parent": "rock",
+          "origin": [
+            63,
+            23
+          ],
+          "pivot": [
+            177,
+            116
+          ],
+          "rect": [
+            474,
+            1719,
+            367,
+            126
+          ]
+        },
+        {
+          "name": "fingersL",
+          "file": "02-fingersL.png",
+          "parent": "rock",
+          "origin": [
+            49,
+            125
+          ],
+          "pivot": [
+            52,
+            91
+          ],
+          "rect": [
+            1255,
+            1719,
+            120,
+            111
+          ]
+        },
+        {
+          "name": "fingersR",
+          "file": "03-fingersR.png",
+          "parent": "rock",
+          "origin": [
+            303,
+            131
+          ],
+          "pivot": [
+            71,
+            85
+          ],
+          "rect": [
+            4,
+            1862,
+            111,
+            105
+          ]
+        },
+        {
+          "name": "iris",
+          "file": "04-iris.png",
+          "parent": "rock",
+          "origin": [
+            177,
+            220
+          ],
+          "pivot": [
+            53,
+            34
+          ],
+          "rect": [
+            4,
+            1975,
+            107,
+            69
+          ]
+        },
+        {
+          "name": "foam",
+          "file": "05-foam.png",
+          "parent": "rock",
+          "origin": [
+            15,
+            360
+          ],
+          "pivot": [
+            215,
+            5
+          ],
+          "rect": [
+            123,
+            1862,
+            450,
+            100
+          ]
+        }
+      ]
+    }
+  ]
+}

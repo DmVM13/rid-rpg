@@ -1,0 +1,56 @@
+{
+  "sca": {
+    "gesture": "The beetles stop the ball on the same thumbprint.",
+    "voice": "One grain left. The wages started here.",
+    "peace": "Score a groove with the tablet’s edge.",
+    "keepsake": "Thumbprint"
+  },
+  "ush": {
+    "gesture": "One hoe drops. His head copies your tilt.",
+    "voice": "I learnt to stand. What word comes next?",
+    "peace": "Show him how to sit after work.",
+    "keepsake": "Hoe handle"
+  },
+  "mum": {
+    "gesture": "She frees a strip of linen. It seeks a mast in the air.",
+    "voice": "That seam has two sides. I signed the other.",
+    "peace": "Turn the hem of the sail towards the sun.",
+    "keepsake": "Corner patch"
+  },
+  "cob": {
+    "gesture": "Her hood folds. She coils around a handprint.",
+    "voice": "He slept here after lunch. Mind your foot.",
+    "peace": "Cover the scribe’s shadow with your palm.",
+    "keepsake": "Sunray scale"
+  },
+  "sha": {
+    "gesture": "He lifts his nose. Seven sniffs, then his chin touches sand.",
+    "voice": "Let one trail smell of him alone.",
+    "peace": "Wash the perfumes from your sleeves.",
+    "keepsake": "Collar tuft"
+  },
+  "sob": {
+    "gesture": "His jaws part. An empty pan rings inside.",
+    "voice": "Put the shortfall by my name. Feed the rowers.",
+    "peace": "Sign for the shortage beside him.",
+    "keepsake": "Fish scale"
+  },
+  "amm": {
+    "gesture": "She licks the empty pan. A seal settles in the other by itself.",
+    "phase": "Open his hand. The papyrus is still in it.",
+    "rematch": "Who weighs you now if you’re a witness?",
+    "exit": "A crumpled order drops from her jaws. The bite misses the signature."
+  },
+  "phr": {
+    "gesture": "The crown’s sun splits in two. The second shadow will not bow.",
+    "phase": "Call me anything you like. Just call me aboard.",
+    "rematch": "I gave her my cartouche. Why does it still obey me?",
+    "exit": "At last the two shadows leave one barefoot print."
+  },
+  "apo": {
+    "gesture": "The boat loses its shadow. His scales glow from within.",
+    "phase": "If I open my mouth, who will catch it?",
+    "climax": "The ferryman holds up seven fingers. On the eighth breath the gates open.",
+    "exit": "A streak of dawn stays on one tooth. Even night cannot wash it off."
+  }
+}

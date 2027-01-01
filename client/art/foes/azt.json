@@ -1,0 +1,1494 @@
+{
+  "file": "client/art/foes/azt-parts.webp",
+  "size": [
+    1792,
+    2038
+  ],
+  "cell": [
+    480,
+    480
+  ],
+  "figures": [
+    {
+      "id": "azt.enemy.cam",
+      "key": "cam",
+      "name": "Camazotz",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            17,
+            14
+          ],
+          "pivot": [
+            223,
+            246
+          ],
+          "rect": [
+            4,
+            464,
+            445,
+            451
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "body",
+          "origin": [
+            240,
+            33
+          ],
+          "pivot": [
+            53,
+            135
+          ],
+          "rect": [
+            1559,
+            923,
+            190,
+            194
+          ]
+        },
+        {
+          "name": "page",
+          "file": "02-page.png",
+          "parent": "body",
+          "origin": [
+            344,
+            216
+          ],
+          "pivot": [
+            78,
+            19
+          ],
+          "rect": [
+            1434,
+            923,
+            117,
+            202
+          ]
+        },
+        {
+          "name": "claw",
+          "file": "03-claw.png",
+          "parent": "body",
+          "origin": [
+            360,
+            193
+          ],
+          "pivot": [
+            0,
+            28
+          ],
+          "rect": [
+            597,
+            1949,
+            102,
+            71
+          ]
+        },
+        {
+          "name": "wing",
+          "file": "04-wing.png",
+          "parent": "body",
+          "origin": [
+            20,
+            39
+          ],
+          "pivot": [
+            182,
+            115
+          ],
+          "rect": [
+            464,
+            923,
+            164,
+            385
+          ]
+        },
+        {
+          "name": "footL",
+          "file": "05-footL.png",
+          "parent": "body",
+          "origin": [
+            60,
+            323
+          ],
+          "pivot": [
+            127,
+            -45
+          ],
+          "rect": [
+            301,
+            1548,
+            171,
+            143
+          ]
+        },
+        {
+          "name": "footR",
+          "file": "06-footR.png",
+          "parent": "body",
+          "origin": [
+            235,
+            288
+          ],
+          "pivot": [
+            53,
+            -19
+          ],
+          "rect": [
+            947,
+            1548,
+            131,
+            132
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.enemy.cha",
+      "key": "cha",
+      "name": "Chaneque",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "tunic",
+          "file": "00-tunic.png",
+          "parent": null,
+          "origin": [
+            57,
+            14
+          ],
+          "pivot": [
+            183,
+            246
+          ],
+          "rect": [
+            4,
+            4,
+            364,
+            452
+          ]
+        },
+        {
+          "name": "leaf",
+          "file": "01-leaf.png",
+          "parent": "tunic",
+          "origin": [
+            130,
+            21
+          ],
+          "pivot": [
+            163,
+            85
+          ],
+          "rect": [
+            4,
+            1700,
+            273,
+            124
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "tunic",
+          "origin": [
+            250,
+            128
+          ],
+          "pivot": [
+            14,
+            35
+          ],
+          "rect": [
+            4,
+            1949,
+            125,
+            85
+          ]
+        },
+        {
+          "name": "jar",
+          "file": "03-jar.png",
+          "parent": "tunic",
+          "origin": [
+            307,
+            216
+          ],
+          "pivot": [
+            39,
+            72
+          ],
+          "rect": [
+            386,
+            1700,
+            115,
+            123
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "04-hand.png",
+          "parent": "tunic",
+          "origin": [
+            221,
+            245
+          ],
+          "pivot": [
+            -15,
+            33
+          ],
+          "rect": [
+            623,
+            1832,
+            113,
+            97
+          ]
+        },
+        {
+          "name": "basket",
+          "file": "05-basket.png",
+          "parent": "tunic",
+          "origin": [
+            73,
+            98
+          ],
+          "pivot": [
+            114,
+            108
+          ],
+          "rect": [
+            708,
+            1700,
+            115,
+            119
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "06-legL.png",
+          "parent": "tunic",
+          "origin": [
+            85,
+            298
+          ],
+          "pivot": [
+            102,
+            4
+          ],
+          "rect": [
+            304,
+            1352,
+            130,
+            168
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "07-legR.png",
+          "parent": "tunic",
+          "origin": [
+            259,
+            328
+          ],
+          "pivot": [
+            34,
+            -16
+          ],
+          "rect": [
+            1561,
+            1700,
+            124,
+            113
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.enemy.cih",
+      "key": "cih",
+      "name": "Cihuateteo",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "dress",
+          "file": "00-dress.png",
+          "parent": null,
+          "origin": [
+            24,
+            14
+          ],
+          "pivot": [
+            216,
+            246
+          ],
+          "rect": [
+            1344,
+            464,
+            431,
+            441
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "dress",
+          "origin": [
+            273,
+            34
+          ],
+          "pivot": [
+            20,
+            115
+          ],
+          "rect": [
+            649,
+            1548,
+            117,
+            135
+          ]
+        },
+        {
+          "name": "plume",
+          "file": "02-plume.png",
+          "parent": "dress",
+          "origin": [
+            114,
+            15
+          ],
+          "pivot": [
+            184,
+            81
+          ],
+          "rect": [
+            1225,
+            1700,
+            203,
+            116
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "03-hand.png",
+          "parent": "dress",
+          "origin": [
+            331,
+            214
+          ],
+          "pivot": [
+            -5,
+            21
+          ],
+          "rect": [
+            137,
+            1949,
+            123,
+            84
+          ]
+        },
+        {
+          "name": "hair",
+          "file": "04-hair.png",
+          "parent": "dress",
+          "origin": [
+            50,
+            109
+          ],
+          "pivot": [
+            209,
+            30
+          ],
+          "rect": [
+            509,
+            1700,
+            191,
+            122
+          ]
+        },
+        {
+          "name": "cape",
+          "file": "05-cape.png",
+          "parent": "dress",
+          "origin": [
+            29,
+            212
+          ],
+          "pivot": [
+            201,
+            -20
+          ],
+          "rect": [
+            1371,
+            1352,
+            173,
+            154
+          ]
+        },
+        {
+          "name": "foot",
+          "file": "06-foot.png",
+          "parent": "dress",
+          "origin": [
+            288,
+            351
+          ],
+          "pivot": [
+            0,
+            -20
+          ],
+          "rect": [
+            1436,
+            1700,
+            117,
+            115
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.enemy.ahu",
+      "key": "ahu",
+      "name": "Ahuizotl",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            17,
+            14
+          ],
+          "pivot": [
+            223,
+            246
+          ],
+          "rect": [
+            457,
+            464,
+            419,
+            451
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "01-hand.png",
+          "parent": "body",
+          "origin": [
+            336,
+            39
+          ],
+          "pivot": [
+            5,
+            19
+          ],
+          "rect": [
+            978,
+            1700,
+            123,
+            118
+          ]
+        },
+        {
+          "name": "tail",
+          "file": "02-tail.png",
+          "parent": "body",
+          "origin": [
+            122,
+            14
+          ],
+          "pivot": [
+            41,
+            207
+          ],
+          "rect": [
+            1139,
+            1352,
+            224,
+            160
+          ]
+        },
+        {
+          "name": "head",
+          "file": "03-head.png",
+          "parent": "body",
+          "origin": [
+            250,
+            187
+          ],
+          "pivot": [
+            57,
+            77
+          ],
+          "rect": [
+            442,
+            1352,
+            212,
+            165
+          ]
+        },
+        {
+          "name": "footL",
+          "file": "04-footL.png",
+          "parent": "body",
+          "origin": [
+            19,
+            283
+          ],
+          "pivot": [
+            120,
+            5
+          ],
+          "rect": [
+            1086,
+            1548,
+            109,
+            129
+          ]
+        },
+        {
+          "name": "footR",
+          "file": "05-footR.png",
+          "parent": "body",
+          "origin": [
+            242,
+            347
+          ],
+          "pivot": [
+            8,
+            -16
+          ],
+          "rect": [
+            831,
+            1700,
+            139,
+            119
+          ]
+        },
+        {
+          "name": "rear",
+          "file": "06-rear.png",
+          "parent": "body",
+          "origin": [
+            332,
+            337
+          ],
+          "pivot": [
+            -15,
+            -25
+          ],
+          "rect": [
+            268,
+            1949,
+            104,
+            82
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.enemy.nah",
+      "key": "nah",
+      "name": "Jaguar Nahual",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "chest",
+          "file": "00-chest.png",
+          "parent": null,
+          "origin": [
+            25,
+            14
+          ],
+          "pivot": [
+            215,
+            246
+          ],
+          "rect": [
+            376,
+            4,
+            430,
+            452
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "chest",
+          "origin": [
+            254,
+            16
+          ],
+          "pivot": [
+            29,
+            128
+          ],
+          "rect": [
+            137,
+            1352,
+            159,
+            172
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "02-hand.png",
+          "parent": "chest",
+          "origin": [
+            178,
+            149
+          ],
+          "pivot": [
+            -29,
+            38
+          ],
+          "rect": [
+            744,
+            1832,
+            97,
+            97
+          ]
+        },
+        {
+          "name": "arm",
+          "file": "03-arm.png",
+          "parent": "chest",
+          "origin": [
+            48,
+            63
+          ],
+          "pivot": [
+            158,
+            43
+          ],
+          "rect": [
+            774,
+            1548,
+            165,
+            134
+          ]
+        },
+        {
+          "name": "palm",
+          "file": "04-palm.png",
+          "parent": "chest",
+          "origin": [
+            221,
+            240
+          ],
+          "pivot": [
+            129,
+            5
+          ],
+          "rect": [
+            270,
+            1832,
+            135,
+            107
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "05-legL.png",
+          "parent": "chest",
+          "origin": [
+            53,
+            278
+          ],
+          "pivot": [
+            115,
+            -9
+          ],
+          "rect": [
+            4,
+            1352,
+            125,
+            188
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "06-legR.png",
+          "parent": "chest",
+          "origin": [
+            289,
+            236
+          ],
+          "pivot": [
+            76,
+            33
+          ],
+          "rect": [
+            1052,
+            923,
+            153,
+            216
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.enemy.tzi",
+      "key": "tzi",
+      "name": "Tzitzimime",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "dress",
+          "file": "00-dress.png",
+          "parent": null,
+          "origin": [
+            14,
+            16
+          ],
+          "pivot": [
+            226,
+            244
+          ],
+          "rect": [
+            884,
+            464,
+            452,
+            447
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "dress",
+          "origin": [
+            274,
+            17
+          ],
+          "pivot": [
+            24,
+            103
+          ],
+          "rect": [
+            1109,
+            1700,
+            108,
+            118
+          ]
+        },
+        {
+          "name": "hair",
+          "file": "02-hair.png",
+          "parent": "dress",
+          "origin": [
+            67,
+            19
+          ],
+          "pivot": [
+            216,
+            63
+          ],
+          "rect": [
+            1213,
+            923,
+            213,
+            214
+          ]
+        },
+        {
+          "name": "arm",
+          "file": "03-arm.png",
+          "parent": "dress",
+          "origin": [
+            110,
+            214
+          ],
+          "pivot": [
+            135,
+            -65
+          ],
+          "rect": [
+            707,
+            1949,
+            107,
+            71
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "04-hand.png",
+          "parent": "dress",
+          "origin": [
+            336,
+            132
+          ],
+          "pivot": [
+            10,
+            84
+          ],
+          "rect": [
+            380,
+            1949,
+            122,
+            77
+          ]
+        },
+        {
+          "name": "footL",
+          "file": "05-footL.png",
+          "parent": "dress",
+          "origin": [
+            120,
+            336
+          ],
+          "pivot": [
+            115,
+            -38
+          ],
+          "rect": [
+            1356,
+            1548,
+            125,
+            128
+          ]
+        },
+        {
+          "name": "footR",
+          "file": "06-footR.png",
+          "parent": "dress",
+          "origin": [
+            345,
+            341
+          ],
+          "pivot": [
+            -9,
+            -34
+          ],
+          "rect": [
+            1093,
+            1832,
+            106,
+            95
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.boss.mic",
+      "key": "mic",
+      "name": "Lord of Mictlan",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "layers": [
+        {
+          "name": "tunic",
+          "file": "00-tunic.png",
+          "parent": null,
+          "origin": [
+            24,
+            14
+          ],
+          "pivot": [
+            216,
+            246
+          ],
+          "rect": [
+            814,
+            4,
+            431,
+            452
+          ]
+        },
+        {
+          "name": "skull",
+          "file": "01-skull.png",
+          "parent": "tunic",
+          "origin": [
+            230,
+            101
+          ],
+          "pivot": [
+            29,
+            86
+          ],
+          "rect": [
+            413,
+            1832,
+            107,
+            107
+          ]
+        },
+        {
+          "name": "plume",
+          "file": "02-plume.png",
+          "parent": "tunic",
+          "origin": [
+            72,
+            15
+          ],
+          "pivot": [
+            192,
+            100
+          ],
+          "rect": [
+            4,
+            1548,
+            289,
+            144
+          ]
+        },
+        {
+          "name": "staff",
+          "file": "03-staff.png",
+          "parent": "tunic",
+          "origin": [
+            54,
+            187
+          ],
+          "pivot": [
+            66,
+            82
+          ],
+          "rect": [
+            771,
+            923,
+            106,
+            251
+          ]
+        },
+        {
+          "name": "wrist",
+          "file": "04-wrist.png",
+          "parent": "tunic",
+          "origin": [
+            355,
+            112
+          ],
+          "pivot": [
+            -14,
+            70
+          ],
+          "rect": [
+            285,
+            1700,
+            93,
+            124
+          ]
+        },
+        {
+          "name": "belt",
+          "file": "05-belt.png",
+          "parent": "tunic",
+          "origin": [
+            197,
+            221
+          ],
+          "pivot": [
+            48,
+            24
+          ],
+          "rect": [
+            528,
+            1832,
+            87,
+            107
+          ]
+        },
+        {
+          "name": "hem",
+          "file": "06-hem.png",
+          "parent": "tunic",
+          "origin": [
+            48,
+            306
+          ],
+          "pivot": [
+            125,
+            -71
+          ],
+          "rect": [
+            4,
+            1832,
+            125,
+            109
+          ]
+        },
+        {
+          "name": "footL",
+          "file": "07-footL.png",
+          "parent": "tunic",
+          "origin": [
+            69,
+            390
+          ],
+          "pivot": [
+            104,
+            -35
+          ],
+          "rect": [
+            822,
+            1949,
+            134,
+            71
+          ]
+        },
+        {
+          "name": "footR",
+          "file": "08-footR.png",
+          "parent": "tunic",
+          "origin": [
+            310,
+            379
+          ],
+          "pivot": [
+            16,
+            -38
+          ],
+          "rect": [
+            1403,
+            1832,
+            120,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.boss.iti",
+      "key": "iti",
+      "name": "Obsidian Butterfly",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "dress",
+          "file": "00-dress.png",
+          "parent": null,
+          "origin": [
+            39,
+            14
+          ],
+          "pivot": [
+            201,
+            246
+          ],
+          "rect": [
+            1253,
+            4,
+            401,
+            452
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "dress",
+          "origin": [
+            182,
+            16
+          ],
+          "pivot": [
+            82,
+            114
+          ],
+          "rect": [
+            1203,
+            1548,
+            145,
+            129
+          ]
+        },
+        {
+          "name": "blade",
+          "file": "02-blade.png",
+          "parent": "dress",
+          "origin": [
+            53,
+            273
+          ],
+          "pivot": [
+            86,
+            1
+          ],
+          "rect": [
+            662,
+            1352,
+            116,
+            164
+          ]
+        },
+        {
+          "name": "wingL",
+          "file": "03-wingL.png",
+          "parent": "dress",
+          "origin": [
+            44,
+            41
+          ],
+          "pivot": [
+            182,
+            146
+          ],
+          "rect": [
+            885,
+            923,
+            159,
+            244
+          ]
+        },
+        {
+          "name": "wingR",
+          "file": "04-wingR.png",
+          "parent": "dress",
+          "origin": [
+            307,
+            29
+          ],
+          "pivot": [
+            -9,
+            158
+          ],
+          "rect": [
+            636,
+            923,
+            127,
+            260
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "05-hand.png",
+          "parent": "dress",
+          "origin": [
+            155,
+            193
+          ],
+          "pivot": [
+            75,
+            -30
+          ],
+          "rect": [
+            1323,
+            1832,
+            72,
+            91
+          ]
+        },
+        {
+          "name": "train",
+          "file": "06-train.png",
+          "parent": "dress",
+          "origin": [
+            250,
+            293
+          ],
+          "pivot": [
+            38,
+            -19
+          ],
+          "rect": [
+            786,
+            1352,
+            175,
+            162
+          ]
+        },
+        {
+          "name": "foot",
+          "file": "07-foot.png",
+          "parent": "dress",
+          "origin": [
+            119,
+            374
+          ],
+          "pivot": [
+            92,
+            -62
+          ],
+          "rect": [
+            1207,
+            1832,
+            108,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.boss.cip",
+      "key": "cip",
+      "name": "Cipactli",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            14,
+            35
+          ],
+          "pivot": [
+            226,
+            225
+          ],
+          "rect": [
+            4,
+            923,
+            452,
+            421
+          ]
+        },
+        {
+          "name": "jaw",
+          "file": "01-jaw.png",
+          "parent": "body",
+          "origin": [
+            24,
+            168
+          ],
+          "pivot": [
+            163,
+            24
+          ],
+          "rect": [
+            1531,
+            1832,
+            222,
+            87
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "body",
+          "origin": [
+            19,
+            77
+          ],
+          "pivot": [
+            187,
+            101
+          ],
+          "rect": [
+            849,
+            1832,
+            236,
+            97
+          ]
+        },
+        {
+          "name": "ridge",
+          "file": "03-ridge.png",
+          "parent": "body",
+          "origin": [
+            245,
+            21
+          ],
+          "pivot": [
+            91,
+            137
+          ],
+          "rect": [
+            969,
+            1352,
+            162,
+            162
+          ]
+        },
+        {
+          "name": "mouth1",
+          "file": "04-mouth1.png",
+          "parent": "body",
+          "origin": [
+            224,
+            178
+          ],
+          "pivot": [
+            6,
+            43
+          ],
+          "rect": [
+            510,
+            1949,
+            79,
+            77
+          ]
+        },
+        {
+          "name": "mouth2",
+          "file": "05-mouth2.png",
+          "parent": "body",
+          "origin": [
+            297,
+            187
+          ],
+          "pivot": [
+            10,
+            34
+          ],
+          "rect": [
+            964,
+            1949,
+            73,
+            69
+          ]
+        },
+        {
+          "name": "mouth3",
+          "file": "06-mouth3.png",
+          "parent": "body",
+          "origin": [
+            361,
+            206
+          ],
+          "pivot": [
+            18,
+            24
+          ],
+          "rect": [
+            1045,
+            1949,
+            76,
+            69
+          ]
+        },
+        {
+          "name": "pawL",
+          "file": "07-pawL.png",
+          "parent": "body",
+          "origin": [
+            15,
+            316
+          ],
+          "pivot": [
+            110,
+            -33
+          ],
+          "rect": [
+            137,
+            1832,
+            125,
+            109
+          ]
+        },
+        {
+          "name": "pawR",
+          "file": "08-pawR.png",
+          "parent": "body",
+          "origin": [
+            174,
+            317
+          ],
+          "pivot": [
+            95,
+            -29
+          ],
+          "rect": [
+            480,
+            1548,
+            161,
+            142
+          ]
+        },
+        {
+          "name": "rear",
+          "file": "09-rear.png",
+          "parent": "body",
+          "origin": [
+            345,
+            288
+          ],
+          "pivot": [
+            29,
+            -14
+          ],
+          "rect": [
+            1489,
+            1548,
+            116,
+            125
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1334 @@
+{
+  "file": "client/art/foes/nor-parts.webp",
+  "size": [
+    1792,
+    2069
+  ],
+  "cell": [
+    480,
+    480
+  ],
+  "figures": [
+    {
+      "id": "nor.enemy.drau",
+      "key": "drau",
+      "name": "Draug",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "coat",
+          "file": "00-coat.png",
+          "parent": null,
+          "origin": [
+            72,
+            15
+          ],
+          "pivot": [
+            168,
+            245
+          ],
+          "rect": [
+            4,
+            464,
+            363,
+            422
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "coat",
+          "origin": [
+            235,
+            14
+          ],
+          "pivot": [
+            53,
+            106
+          ],
+          "rect": [
+            1464,
+            1686,
+            155,
+            126
+          ]
+        },
+        {
+          "name": "chest",
+          "file": "02-chest.png",
+          "parent": "coat",
+          "origin": [
+            288,
+            101
+          ],
+          "pivot": [
+            58,
+            105
+          ],
+          "rect": [
+            698,
+            1686,
+            148,
+            140
+          ]
+        },
+        {
+          "name": "arm",
+          "file": "03-arm.png",
+          "parent": "coat",
+          "origin": [
+            168,
+            158
+          ],
+          "pivot": [
+            53,
+            24
+          ],
+          "rect": [
+            835,
+            1854,
+            160,
+            97
+          ]
+        },
+        {
+          "name": "cape",
+          "file": "04-cape.png",
+          "parent": "coat",
+          "origin": [
+            44,
+            80
+          ],
+          "pivot": [
+            162,
+            54
+          ],
+          "rect": [
+            423,
+            894,
+            158,
+            363
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "05-legL.png",
+          "parent": "coat",
+          "origin": [
+            130,
+            296
+          ],
+          "pivot": [
+            105,
+            -8
+          ],
+          "rect": [
+            992,
+            1500,
+            116,
+            170
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "06-legR.png",
+          "parent": "coat",
+          "origin": [
+            307,
+            265
+          ],
+          "pivot": [
+            19,
+            9
+          ],
+          "rect": [
+            304,
+            1500,
+            118,
+            177
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.enemy.nis",
+      "key": "nis",
+      "name": "Nisse",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            35,
+            14
+          ],
+          "pivot": [
+            205,
+            246
+          ],
+          "rect": [
+            1241,
+            464,
+            410,
+            395
+          ]
+        },
+        {
+          "name": "spoon",
+          "file": "01-spoon.png",
+          "parent": "body",
+          "origin": [
+            58,
+            15
+          ],
+          "pivot": [
+            52,
+            191
+          ],
+          "rect": [
+            707,
+            894,
+            117,
+            283
+          ]
+        },
+        {
+          "name": "cap",
+          "file": "02-cap.png",
+          "parent": "body",
+          "origin": [
+            183,
+            64
+          ],
+          "pivot": [
+            71,
+            61
+          ],
+          "rect": [
+            930,
+            1686,
+            222,
+            139
+          ]
+        },
+        {
+          "name": "head",
+          "file": "03-head.png",
+          "parent": "body",
+          "origin": [
+            182,
+            165
+          ],
+          "pivot": [
+            68,
+            89
+          ],
+          "rect": [
+            353,
+            1281,
+            145,
+            191
+          ]
+        },
+        {
+          "name": "bowl",
+          "file": "04-bowl.png",
+          "parent": "body",
+          "origin": [
+            299,
+            235
+          ],
+          "pivot": [
+            42,
+            87
+          ],
+          "rect": [
+            159,
+            1854,
+            114,
+            117
+          ]
+        },
+        {
+          "name": "footL",
+          "file": "05-footL.png",
+          "parent": "body",
+          "origin": [
+            74,
+            346
+          ],
+          "pivot": [
+            89,
+            0
+          ],
+          "rect": [
+            1627,
+            1686,
+            137,
+            120
+          ]
+        },
+        {
+          "name": "footR",
+          "file": "06-footR.png",
+          "parent": "body",
+          "origin": [
+            275,
+            343
+          ],
+          "pivot": [
+            37,
+            -21
+          ],
+          "rect": [
+            539,
+            1854,
+            136,
+            105
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.enemy.mar",
+      "key": "mar",
+      "name": "Night Mare",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "layers": [
+        {
+          "name": "cloak",
+          "file": "00-cloak.png",
+          "parent": null,
+          "origin": [
+            28,
+            15
+          ],
+          "pivot": [
+            212,
+            245
+          ],
+          "rect": [
+            4,
+            894,
+            411,
+            379
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "cloak",
+          "origin": [
+            273,
+            14
+          ],
+          "pivot": [
+            44,
+            106
+          ],
+          "rect": [
+            385,
+            1854,
+            146,
+            116
+          ]
+        },
+        {
+          "name": "hair",
+          "file": "02-hair.png",
+          "parent": "cloak",
+          "origin": [
+            31,
+            15
+          ],
+          "pivot": [
+            276,
+            67
+          ],
+          "rect": [
+            559,
+            1500,
+            272,
+            173
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "03-hand.png",
+          "parent": "cloak",
+          "origin": [
+            322,
+            134
+          ],
+          "pivot": [
+            -15,
+            44
+          ],
+          "rect": [
+            281,
+            1854,
+            96,
+            117
+          ]
+        },
+        {
+          "name": "far",
+          "file": "04-far.png",
+          "parent": "cloak",
+          "origin": [
+            384,
+            198
+          ],
+          "pivot": [
+            19,
+            18
+          ],
+          "rect": [
+            854,
+            1686,
+            68,
+            140
+          ]
+        },
+        {
+          "name": "train",
+          "file": "05-train.png",
+          "parent": "cloak",
+          "origin": [
+            34,
+            288
+          ],
+          "pivot": [
+            216,
+            -14
+          ],
+          "rect": [
+            4,
+            1500,
+            292,
+            178
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.enemy.var",
+      "key": "var",
+      "name": "Warg",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            14,
+            37
+          ],
+          "pivot": [
+            226,
+            223
+          ],
+          "rect": [
+            789,
+            464,
+            444,
+            405
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "body",
+          "origin": [
+            15,
+            72
+          ],
+          "pivot": [
+            163,
+            120
+          ],
+          "rect": [
+            1031,
+            894,
+            202,
+            241
+          ]
+        },
+        {
+          "name": "saddle",
+          "file": "02-saddle.png",
+          "parent": "body",
+          "origin": [
+            211,
+            49
+          ],
+          "pivot": [
+            91,
+            129
+          ],
+          "rect": [
+            116,
+            1281,
+            229,
+            192
+          ]
+        },
+        {
+          "name": "tail",
+          "file": "03-tail.png",
+          "parent": "body",
+          "origin": [
+            351,
+            162
+          ],
+          "pivot": [
+            23,
+            64
+          ],
+          "rect": [
+            608,
+            1281,
+            115,
+            184
+          ]
+        },
+        {
+          "name": "pawL",
+          "file": "04-pawL.png",
+          "parent": "body",
+          "origin": [
+            14,
+            291
+          ],
+          "pivot": [
+            140,
+            -32
+          ],
+          "rect": [
+            1160,
+            1686,
+            128,
+            138
+          ]
+        },
+        {
+          "name": "pawR",
+          "file": "05-pawR.png",
+          "parent": "body",
+          "origin": [
+            121,
+            265
+          ],
+          "pivot": [
+            109,
+            -1
+          ],
+          "rect": [
+            430,
+            1500,
+            121,
+            177
+          ]
+        },
+        {
+          "name": "leg",
+          "file": "06-leg.png",
+          "parent": "body",
+          "origin": [
+            322,
+            296
+          ],
+          "pivot": [
+            52,
+            -3
+          ],
+          "rect": [
+            683,
+            1854,
+            144,
+            104
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.enemy.tro",
+      "key": "tro",
+      "name": "Troll",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            28,
+            14
+          ],
+          "pivot": [
+            212,
+            246
+          ],
+          "rect": [
+            4,
+            4,
+            425,
+            452
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "body",
+          "origin": [
+            30,
+            43
+          ],
+          "pivot": [
+            157,
+            111
+          ],
+          "rect": [
+            938,
+            1281,
+            192,
+            183
+          ]
+        },
+        {
+          "name": "basket",
+          "file": "02-basket.png",
+          "parent": "body",
+          "origin": [
+            236,
+            14
+          ],
+          "pivot": [
+            76,
+            149
+          ],
+          "rect": [
+            731,
+            1281,
+            199,
+            184
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "03-hand.png",
+          "parent": "body",
+          "origin": [
+            202,
+            221
+          ],
+          "pivot": [
+            115,
+            -5
+          ],
+          "rect": [
+            839,
+            1500,
+            145,
+            173
+          ]
+        },
+        {
+          "name": "far",
+          "file": "04-far.png",
+          "parent": "body",
+          "origin": [
+            27,
+            211
+          ],
+          "pivot": [
+            64,
+            15
+          ],
+          "rect": [
+            506,
+            1281,
+            94,
+            189
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "05-legL.png",
+          "parent": "body",
+          "origin": [
+            72,
+            365
+          ],
+          "pivot": [
+            115,
+            -24
+          ],
+          "rect": [
+            4,
+            1982,
+            155,
+            83
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "06-legR.png",
+          "parent": "body",
+          "origin": [
+            308,
+            321
+          ],
+          "pivot": [
+            38,
+            15
+          ],
+          "rect": [
+            555,
+            1686,
+            135,
+            145
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.enemy.jot",
+      "key": "jot",
+      "name": "Frost Giant",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "coat",
+          "file": "00-coat.png",
+          "parent": null,
+          "origin": [
+            52,
+            14
+          ],
+          "pivot": [
+            188,
+            246
+          ],
+          "rect": [
+            437,
+            4,
+            397,
+            452
+          ]
+        },
+        {
+          "name": "breath",
+          "file": "01-breath.png",
+          "parent": "coat",
+          "origin": [
+            30,
+            29
+          ],
+          "pivot": [
+            119,
+            33
+          ],
+          "rect": [
+            167,
+            1982,
+            129,
+            76
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "coat",
+          "origin": [
+            134,
+            19
+          ],
+          "pivot": [
+            111,
+            120
+          ],
+          "rect": [
+            1242,
+            1500,
+            165,
+            165
+          ]
+        },
+        {
+          "name": "fistL",
+          "file": "03-fistL.png",
+          "parent": "coat",
+          "origin": [
+            31,
+            197
+          ],
+          "pivot": [
+            89,
+            19
+          ],
+          "rect": [
+            1116,
+            1500,
+            118,
+            170
+          ]
+        },
+        {
+          "name": "fistR",
+          "file": "04-fistR.png",
+          "parent": "coat",
+          "origin": [
+            322,
+            192
+          ],
+          "pivot": [
+            72,
+            10
+          ],
+          "rect": [
+            1415,
+            1500,
+            119,
+            164
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "05-legL.png",
+          "parent": "coat",
+          "origin": [
+            64,
+            331
+          ],
+          "pivot": [
+            114,
+            -9
+          ],
+          "rect": [
+            1296,
+            1686,
+            160,
+            135
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "06-legR.png",
+          "parent": "coat",
+          "origin": [
+            270,
+            332
+          ],
+          "pivot": [
+            42,
+            -15
+          ],
+          "rect": [
+            4,
+            1854,
+            147,
+            120
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.boss.hau",
+      "key": "hau",
+      "name": "Prince of the Mound",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "coat",
+          "file": "00-coat.png",
+          "parent": null,
+          "origin": [
+            29,
+            46
+          ],
+          "pivot": [
+            211,
+            214
+          ],
+          "rect": [
+            375,
+            464,
+            406,
+            415
+          ]
+        },
+        {
+          "name": "key",
+          "file": "01-key.png",
+          "parent": "coat",
+          "origin": [
+            40,
+            46
+          ],
+          "pivot": [
+            51,
+            132
+          ],
+          "rect": [
+            589,
+            894,
+            110,
+            310
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "coat",
+          "origin": [
+            175,
+            14
+          ],
+          "pivot": [
+            75,
+            106
+          ],
+          "rect": [
+            410,
+            1686,
+            137,
+            151
+          ]
+        },
+        {
+          "name": "arm",
+          "file": "03-arm.png",
+          "parent": "coat",
+          "origin": [
+            307,
+            144
+          ],
+          "pivot": [
+            15,
+            0
+          ],
+          "rect": [
+            1138,
+            1281,
+            143,
+            183
+          ]
+        },
+        {
+          "name": "cape",
+          "file": "04-cape.png",
+          "parent": "coat",
+          "origin": [
+            302,
+            302
+          ],
+          "pivot": [
+            20,
+            -62
+          ],
+          "rect": [
+            1542,
+            1500,
+            148,
+            163
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "05-legL.png",
+          "parent": "coat",
+          "origin": [
+            83,
+            379
+          ],
+          "pivot": [
+            123,
+            -29
+          ],
+          "rect": [
+            1504,
+            1854,
+            144,
+            87
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "06-legR.png",
+          "parent": "coat",
+          "origin": [
+            240,
+            380
+          ],
+          "pivot": [
+            53,
+            -39
+          ],
+          "rect": [
+            1656,
+            1854,
+            100,
+            86
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.boss.hel",
+      "key": "hel",
+      "name": "Hunger’s Wolf",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            34,
+            25
+          ],
+          "pivot": [
+            206,
+            235
+          ],
+          "rect": [
+            1299,
+            4,
+            407,
+            441
+          ]
+        },
+        {
+          "name": "mist",
+          "file": "01-mist.png",
+          "parent": "body",
+          "origin": [
+            101,
+            14
+          ],
+          "pivot": [
+            48,
+            68
+          ],
+          "rect": [
+            1359,
+            1854,
+            137,
+            93
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "body",
+          "origin": [
+            35,
+            25
+          ],
+          "pivot": [
+            157,
+            119
+          ],
+          "rect": [
+            187,
+            1686,
+            215,
+            158
+          ]
+        },
+        {
+          "name": "tail",
+          "file": "03-tail.png",
+          "parent": "body",
+          "origin": [
+            341,
+            180
+          ],
+          "pivot": [
+            5,
+            26
+          ],
+          "rect": [
+            4,
+            1281,
+            104,
+            211
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "04-legL.png",
+          "parent": "body",
+          "origin": [
+            51,
+            231
+          ],
+          "pivot": [
+            88,
+            9
+          ],
+          "rect": [
+            1619,
+            894,
+            118,
+            221
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "05-legR.png",
+          "parent": "body",
+          "origin": [
+            141,
+            230
+          ],
+          "pivot": [
+            70,
+            20
+          ],
+          "rect": [
+            1241,
+            894,
+            102,
+            232
+          ]
+        },
+        {
+          "name": "rear",
+          "file": "06-rear.png",
+          "parent": "body",
+          "origin": [
+            238,
+            264
+          ],
+          "pivot": [
+            88,
+            -5
+          ],
+          "rect": [
+            1289,
+            1281,
+            202,
+            179
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.boss.jor",
+      "key": "jor",
+      "name": "Midgard Serpent",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "coil",
+          "file": "00-coil.png",
+          "parent": null,
+          "origin": [
+            14,
+            17
+          ],
+          "pivot": [
+            226,
+            243
+          ],
+          "rect": [
+            842,
+            4,
+            449,
+            449
+          ]
+        },
+        {
+          "name": "jaw",
+          "file": "01-jaw.png",
+          "parent": "coil",
+          "origin": [
+            58,
+            125
+          ],
+          "pivot": [
+            67,
+            0
+          ],
+          "rect": [
+            1003,
+            1854,
+            117,
+            96
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "coil",
+          "origin": [
+            37,
+            44
+          ],
+          "pivot": [
+            193,
+            71
+          ],
+          "rect": [
+            1128,
+            1854,
+            223,
+            95
+          ]
+        },
+        {
+          "name": "tongue",
+          "file": "03-tongue.png",
+          "parent": "coil",
+          "origin": [
+            40,
+            178
+          ],
+          "pivot": [
+            66,
+            4
+          ],
+          "rect": [
+            304,
+            1982,
+            56,
+            67
+          ]
+        },
+        {
+          "name": "crest",
+          "file": "04-crest.png",
+          "parent": "coil",
+          "origin": [
+            229,
+            14
+          ],
+          "pivot": [
+            64,
+            116
+          ],
+          "rect": [
+            4,
+            1686,
+            175,
+            160
+          ]
+        },
+        {
+          "name": "bend",
+          "file": "05-bend.png",
+          "parent": "coil",
+          "origin": [
+            275,
+            128
+          ],
+          "pivot": [
+            80,
+            222
+          ],
+          "rect": [
+            832,
+            894,
+            191,
+            266
+          ]
+        },
+        {
+          "name": "ring",
+          "file": "06-ring.png",
+          "parent": "coil",
+          "origin": [
+            15,
+            221
+          ],
+          "pivot": [
+            220,
+            163
+          ],
+          "rect": [
+            1351,
+            894,
+            260,
+            231
+          ]
+        }
+      ]
+    }
+  ]
+}

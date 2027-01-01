@@ -43,7 +43,7 @@ test('Canonical eight-person timelines, unique quests, scenes, trees and 48 comp
   }
 });
 test('704 placed layers, valid parent chains, no overlaps in storage, 64 bind poses',()=>{
-  const list=artList().filter(a=>a.rig);assert.equal(list.length,64);
+  const list=artList().filter(a=>a.rig&&a.id.includes('.keeper.'));assert.equal(list.length,64);
   for(const {story} of books) {
     const rig=JSON.parse(read('client/art/houses/'+story.id+'.json'));
     assert.ok(statSync(rig.file).size>100000);

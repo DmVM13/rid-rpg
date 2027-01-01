@@ -1,0 +1,56 @@
+{
+  "drau": {
+    "gesture": "The coin’s glint spreads as ice across his fist.",
+    "voice": "How much to sit with my back to the fire?",
+    "peace": "Give him a log for his change.",
+    "keepsake": "Warm penny"
+  },
+  "nis": {
+    "gesture": "One last stir against the sun.",
+    "voice": "Hear that? The old gate still calls the cows.",
+    "peace": "Rub butter on the gate hinge.",
+    "keepsake": "Pewter spoon"
+  },
+  "mar": {
+    "gesture": "She holds her breath one heartbeat longer than you.",
+    "voice": "That was your breath going out. Who drew one in with me?",
+    "peace": "Make room on the bench and tap the other rhythm with an oar.",
+    "keepsake": "Knot under the bench"
+  },
+  "var": {
+    "gesture": "Snow falls from the empty stirrup in the shape of a foot.",
+    "voice": "I remember the weight of the man who pulled me out.",
+    "peace": "Ease the girth one hole.",
+    "keepsake": "Whalebone buckle"
+  },
+  "tro": {
+    "gesture": "He shifts his sack to free his right hand.",
+    "voice": "The sun sets behind that rock. Is the rest mine?",
+    "peace": "Lend him your shadow until dawn.",
+    "keepsake": "Chip of a boundary stone"
+  },
+  "jot": {
+    "gesture": "He cups his mouth. A crack races towards your feet.",
+    "voice": "First to the other side calls the others over.",
+    "peace": "Start a race between two chips of ice.",
+    "keepsake": "Polished ice"
+  },
+  "hau": {
+    "gesture": "The key bit emerges. The frozen door jumps its hinges.",
+    "phase": "You can hear the little one knocking from inside!",
+    "rematch": "Take the ribbon. How will my heart keep count then?",
+    "exit": "The prince wedges his own crown beneath the door."
+  },
+  "hel": {
+    "gesture": "Ear on the boards, one fang hooks the sack’s lacing.",
+    "phase": "That’s your storeroom underfoot. It’s their ceiling.",
+    "rematch": "Here, between these boards. There was always a rumble.",
+    "exit": "One last grain stays under the tongue until the next shore."
+  },
+  "jor": {
+    "gesture": "The horizon grows a seam of scales. Snow stands on end.",
+    "phase": "I have one breath left. Get everyone on deck!",
+    "climax": "The smallest boat comes to rest on the serpent’s back.",
+    "exit": "A piece of shore lies between two scales, bare footprints frozen into it."
+  }
+}

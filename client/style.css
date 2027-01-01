@@ -236,3 +236,11 @@ dialog:focus{outline:none}
 .proxy svg{width:40%;height:auto}
 dialog details{border-block:1px solid var(--line);margin-block:10px}
 dialog summary{min-height:44px;padding:10px 0;cursor:pointer;color:var(--gold)}
+
+.tile.creature{background-image:url('__foes_art__');background-size:300% 300%;aspect-ratio:1}
+.roadEntry,.roadActions{display:flex;gap:12px;align-items:center;margin:16px 0 10px}
+.roadEntry .creature{width:78px;height:78px;flex:none;border-radius:6px}
+.roadActions button{flex:1;padding-inline:4px}
+.roadArt{width:min(180px,24svh);margin:auto}
+.roadArt .creature{width:100%;display:block}
+.roadArt .paper.ready .creature{display:none}

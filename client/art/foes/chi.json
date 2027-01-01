@@ -1,0 +1,1654 @@
+{
+  "file": "client/art/foes/chi-parts.webp",
+  "size": [
+    1792,
+    1925
+  ],
+  "cell": [
+    480,
+    480
+  ],
+  "figures": [
+    {
+      "id": "chi.enemy.egu",
+      "key": "egu",
+      "name": "Hungry Ghost",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "wraps",
+          "file": "00-wraps.png",
+          "parent": null,
+          "origin": [
+            71,
+            45
+          ],
+          "pivot": [
+            169,
+            215
+          ],
+          "rect": [
+            862,
+            464,
+            337,
+            407
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "wraps",
+          "origin": [
+            168,
+            14
+          ],
+          "pivot": [
+            72,
+            101
+          ],
+          "rect": [
+            527,
+            1492,
+            159,
+            116
+          ]
+        },
+        {
+          "name": "bowl",
+          "file": "02-bowl.png",
+          "parent": "wraps",
+          "origin": [
+            302,
+            119
+          ],
+          "pivot": [
+            10,
+            63
+          ],
+          "rect": [
+            302,
+            1745,
+            82,
+            89
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "03-hand.png",
+          "parent": "wraps",
+          "origin": [
+            225,
+            159
+          ],
+          "pivot": [
+            10,
+            43
+          ],
+          "rect": [
+            635,
+            1745,
+            99,
+            87
+          ]
+        },
+        {
+          "name": "belly",
+          "file": "04-belly.png",
+          "parent": "wraps",
+          "origin": [
+            221,
+            226
+          ],
+          "pivot": [
+            38,
+            38
+          ],
+          "rect": [
+            949,
+            1630,
+            97,
+            97
+          ]
+        },
+        {
+          "name": "jar",
+          "file": "05-jar.png",
+          "parent": "wraps",
+          "origin": [
+            148,
+            259
+          ],
+          "pivot": [
+            39,
+            -9
+          ],
+          "rect": [
+            742,
+            1745,
+            69,
+            87
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "06-legL.png",
+          "parent": "wraps",
+          "origin": [
+            140,
+            360
+          ],
+          "pivot": [
+            71,
+            -24
+          ],
+          "rect": [
+            161,
+            1630,
+            134,
+            106
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "07-legR.png",
+          "parent": "wraps",
+          "origin": [
+            246,
+            336
+          ],
+          "pivot": [
+            37,
+            -10
+          ],
+          "rect": [
+            694,
+            1492,
+            101,
+            116
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.enemy.jia",
+      "key": "jia",
+      "name": "Hopping Corpse",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "coat",
+          "file": "00-coat.png",
+          "parent": null,
+          "origin": [
+            37,
+            14
+          ],
+          "pivot": [
+            203,
+            246
+          ],
+          "rect": [
+            4,
+            892,
+            404,
+            400
+          ]
+        },
+        {
+          "name": "paper",
+          "file": "01-paper.png",
+          "parent": "coat",
+          "origin": [
+            179,
+            28
+          ],
+          "pivot": [
+            37,
+            25
+          ],
+          "rect": [
+            485,
+            1745,
+            57,
+            88
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "coat",
+          "origin": [
+            201,
+            14
+          ],
+          "pivot": [
+            39,
+            101
+          ],
+          "rect": [
+            275,
+            1492,
+            130,
+            117
+          ]
+        },
+        {
+          "name": "armL",
+          "file": "03-armL.png",
+          "parent": "coat",
+          "origin": [
+            40,
+            103
+          ],
+          "pivot": [
+            171,
+            36
+          ],
+          "rect": [
+            1203,
+            1492,
+            153,
+            109
+          ]
+        },
+        {
+          "name": "armR",
+          "file": "04-armR.png",
+          "parent": "coat",
+          "origin": [
+            154,
+            134
+          ],
+          "pivot": [
+            129,
+            15
+          ],
+          "rect": [
+            1364,
+            1492,
+            116,
+            107
+          ]
+        },
+        {
+          "name": "cape",
+          "file": "05-cape.png",
+          "parent": "coat",
+          "origin": [
+            317,
+            145
+          ],
+          "pivot": [
+            5,
+            37
+          ],
+          "rect": [
+            544,
+            1300,
+            126,
+            168
+          ]
+        },
+        {
+          "name": "boots",
+          "file": "06-boots.png",
+          "parent": "coat",
+          "origin": [
+            160,
+            326
+          ],
+          "pivot": [
+            75,
+            -4
+          ],
+          "rect": [
+            1099,
+            1300,
+            129,
+            140
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.enemy.shu",
+      "key": "shu",
+      "name": "Water Ghost",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "robe",
+          "file": "00-robe.png",
+          "parent": null,
+          "origin": [
+            45,
+            45
+          ],
+          "pivot": [
+            195,
+            215
+          ],
+          "rect": [
+            4,
+            464,
+            390,
+            420
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "robe",
+          "origin": [
+            163,
+            14
+          ],
+          "pivot": [
+            39,
+            92
+          ],
+          "rect": [
+            1078,
+            1492,
+            117,
+            112
+          ]
+        },
+        {
+          "name": "hair",
+          "file": "02-hair.png",
+          "parent": "robe",
+          "origin": [
+            64,
+            68
+          ],
+          "pivot": [
+            138,
+            28
+          ],
+          "rect": [
+            1448,
+            892,
+            115,
+            188
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "03-hand.png",
+          "parent": "robe",
+          "origin": [
+            326,
+            109
+          ],
+          "pivot": [
+            -14,
+            64
+          ],
+          "rect": [
+            392,
+            1745,
+            85,
+            89
+          ]
+        },
+        {
+          "name": "moon",
+          "file": "04-moon.png",
+          "parent": "robe",
+          "origin": [
+            312,
+            206
+          ],
+          "pivot": [
+            34,
+            34
+          ],
+          "rect": [
+            577,
+            1845,
+            69,
+            69
+          ]
+        },
+        {
+          "name": "sleeve",
+          "file": "05-sleeve.png",
+          "parent": "robe",
+          "origin": [
+            250,
+            158
+          ],
+          "pivot": [
+            19,
+            29
+          ],
+          "rect": [
+            851,
+            892,
+            154,
+            203
+          ]
+        },
+        {
+          "name": "hem",
+          "file": "06-hem.png",
+          "parent": "robe",
+          "origin": [
+            61,
+            374
+          ],
+          "pivot": [
+            136,
+            -48
+          ],
+          "rect": [
+            1391,
+            1630,
+            366,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.enemy.hul",
+      "key": "hul",
+      "name": "Fox",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "layers": [
+        {
+          "name": "dress",
+          "file": "00-dress.png",
+          "parent": null,
+          "origin": [
+            55,
+            23
+          ],
+          "pivot": [
+            185,
+            237
+          ],
+          "rect": [
+            864,
+            4,
+            391,
+            443
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "dress",
+          "origin": [
+            187,
+            14
+          ],
+          "pivot": [
+            53,
+            111
+          ],
+          "rect": [
+            1595,
+            1300,
+            113,
+            131
+          ]
+        },
+        {
+          "name": "paper",
+          "file": "02-paper.png",
+          "parent": "dress",
+          "origin": [
+            101,
+            178
+          ],
+          "pivot": [
+            33,
+            67
+          ],
+          "rect": [
+            819,
+            1745,
+            87,
+            87
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "03-hand.png",
+          "parent": "dress",
+          "origin": [
+            216,
+            197
+          ],
+          "pivot": [
+            91,
+            33
+          ],
+          "rect": [
+            914,
+            1745,
+            87,
+            87
+          ]
+        },
+        {
+          "name": "tail1",
+          "file": "04-tail1.png",
+          "parent": "dress",
+          "origin": [
+            32,
+            148
+          ],
+          "pivot": [
+            141,
+            82
+          ],
+          "rect": [
+            1352,
+            892,
+            88,
+            194
+          ]
+        },
+        {
+          "name": "tail2",
+          "file": "05-tail2.png",
+          "parent": "dress",
+          "origin": [
+            83,
+            82
+          ],
+          "pivot": [
+            119,
+            105
+          ],
+          "rect": [
+            803,
+            1492,
+            115,
+            115
+          ]
+        },
+        {
+          "name": "tail3",
+          "file": "06-tail3.png",
+          "parent": "dress",
+          "origin": [
+            288,
+            65
+          ],
+          "pivot": [
+            -5,
+            117
+          ],
+          "rect": [
+            420,
+            1300,
+            116,
+            171
+          ]
+        },
+        {
+          "name": "tail4",
+          "file": "07-tail4.png",
+          "parent": "dress",
+          "origin": [
+            345,
+            178
+          ],
+          "pivot": [
+            -23,
+            100
+          ],
+          "rect": [
+            741,
+            892,
+            102,
+            204
+          ]
+        },
+        {
+          "name": "hem",
+          "file": "08-hem.png",
+          "parent": "dress",
+          "origin": [
+            168,
+            374
+          ],
+          "pivot": [
+            77,
+            -24
+          ],
+          "rect": [
+            4,
+            1745,
+            221,
+            92
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.enemy.bai",
+      "key": "bai",
+      "name": "White Bone Demon",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "dress",
+          "file": "00-dress.png",
+          "parent": null,
+          "origin": [
+            44,
+            14
+          ],
+          "pivot": [
+            196,
+            246
+          ],
+          "rect": [
+            4,
+            4,
+            392,
+            452
+          ]
+        },
+        {
+          "name": "mask",
+          "file": "01-mask.png",
+          "parent": "dress",
+          "origin": [
+            268,
+            42
+          ],
+          "pivot": [
+            20,
+            78
+          ],
+          "rect": [
+            233,
+            1745,
+            61,
+            91
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "dress",
+          "origin": [
+            163,
+            19
+          ],
+          "pivot": [
+            53,
+            101
+          ],
+          "rect": [
+            413,
+            1492,
+            106,
+            117
+          ]
+        },
+        {
+          "name": "hair",
+          "file": "03-hair.png",
+          "parent": "dress",
+          "origin": [
+            97,
+            34
+          ],
+          "pivot": [
+            119,
+            67
+          ],
+          "rect": [
+            1013,
+            892,
+            110,
+            203
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "04-hand.png",
+          "parent": "dress",
+          "origin": [
+            288,
+            162
+          ],
+          "pivot": [
+            5,
+            54
+          ],
+          "rect": [
+            928,
+            1845,
+            84,
+            55
+          ]
+        },
+        {
+          "name": "faceL",
+          "file": "05-faceL.png",
+          "parent": "dress",
+          "origin": [
+            308,
+            231
+          ],
+          "pivot": [
+            38,
+            -5
+          ],
+          "rect": [
+            335,
+            1300,
+            77,
+            173
+          ]
+        },
+        {
+          "name": "faceR",
+          "file": "06-faceR.png",
+          "parent": "dress",
+          "origin": [
+            352,
+            213
+          ],
+          "pivot": [
+            3,
+            3
+          ],
+          "rect": [
+            782,
+            1300,
+            50,
+            150
+          ]
+        },
+        {
+          "name": "train",
+          "file": "07-train.png",
+          "parent": "dress",
+          "origin": [
+            66,
+            274
+          ],
+          "pivot": [
+            164,
+            -20
+          ],
+          "rect": [
+            157,
+            1300,
+            170,
+            183
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.enemy.niu",
+      "key": "niu",
+      "name": "Ox-Head",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "coat",
+          "file": "00-coat.png",
+          "parent": null,
+          "origin": [
+            42,
+            14
+          ],
+          "pivot": [
+            198,
+            246
+          ],
+          "rect": [
+            1263,
+            4,
+            363,
+            431
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "coat",
+          "origin": [
+            118,
+            19
+          ],
+          "pivot": [
+            122,
+            111
+          ],
+          "rect": [
+            1236,
+            1300,
+            223,
+            135
+          ]
+        },
+        {
+          "name": "pass",
+          "file": "02-pass.png",
+          "parent": "coat",
+          "origin": [
+            125,
+            136
+          ],
+          "pivot": [
+            33,
+            70
+          ],
+          "rect": [
+            1131,
+            892,
+            59,
+            201
+          ]
+        },
+        {
+          "name": "scroll",
+          "file": "03-scroll.png",
+          "parent": "coat",
+          "origin": [
+            298,
+            85
+          ],
+          "pivot": [
+            24,
+            141
+          ],
+          "rect": [
+            656,
+            892,
+            77,
+            209
+          ]
+        },
+        {
+          "name": "sleeveL",
+          "file": "04-sleeveL.png",
+          "parent": "coat",
+          "origin": [
+            49,
+            135
+          ],
+          "pivot": [
+            109,
+            43
+          ],
+          "rect": [
+            563,
+            892,
+            85,
+            212
+          ]
+        },
+        {
+          "name": "sleeveR",
+          "file": "05-sleeveR.png",
+          "parent": "coat",
+          "origin": [
+            332,
+            192
+          ],
+          "pivot": [
+            -20,
+            24
+          ],
+          "rect": [
+            1571,
+            892,
+            105,
+            185
+          ]
+        },
+        {
+          "name": "bootL",
+          "file": "06-bootL.png",
+          "parent": "coat",
+          "origin": [
+            70,
+            394
+          ],
+          "pivot": [
+            108,
+            -34
+          ],
+          "rect": [
+            432,
+            1845,
+            137,
+            72
+          ]
+        },
+        {
+          "name": "bootR",
+          "file": "07-bootR.png",
+          "parent": "coat",
+          "origin": [
+            255,
+            394
+          ],
+          "pivot": [
+            38,
+            -39
+          ],
+          "rect": [
+            811,
+            1845,
+            109,
+            67
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.boss.nia",
+      "key": "nia",
+      "name": "Nian",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            14,
+            26
+          ],
+          "pivot": [
+            226,
+            234
+          ],
+          "rect": [
+            402,
+            464,
+            452,
+            419
+          ]
+        },
+        {
+          "name": "horn",
+          "file": "01-horn.png",
+          "parent": "body",
+          "origin": [
+            92,
+            52
+          ],
+          "pivot": [
+            66,
+            126
+          ],
+          "rect": [
+            678,
+            1300,
+            96,
+            156
+          ]
+        },
+        {
+          "name": "jaw",
+          "file": "02-jaw.png",
+          "parent": "body",
+          "origin": [
+            82,
+            264
+          ],
+          "pivot": [
+            96,
+            10
+          ],
+          "rect": [
+            1488,
+            1492,
+            145,
+            107
+          ]
+        },
+        {
+          "name": "head",
+          "file": "03-head.png",
+          "parent": "body",
+          "origin": [
+            24,
+            153
+          ],
+          "pivot": [
+            206,
+            58
+          ],
+          "rect": [
+            840,
+            1300,
+            251,
+            141
+          ]
+        },
+        {
+          "name": "mane",
+          "file": "04-mane.png",
+          "parent": "body",
+          "origin": [
+            182,
+            33
+          ],
+          "pivot": [
+            48,
+            164
+          ],
+          "rect": [
+            1198,
+            892,
+            146,
+            197
+          ]
+        },
+        {
+          "name": "tail",
+          "file": "05-tail.png",
+          "parent": "body",
+          "origin": [
+            320,
+            28
+          ],
+          "pivot": [
+            54,
+            188
+          ],
+          "rect": [
+            4,
+            1300,
+            145,
+            184
+          ]
+        },
+        {
+          "name": "rope",
+          "file": "06-rope.png",
+          "parent": "body",
+          "origin": [
+            322,
+            210
+          ],
+          "pivot": [
+            52,
+            30
+          ],
+          "rect": [
+            416,
+            892,
+            139,
+            221
+          ]
+        },
+        {
+          "name": "pawL",
+          "file": "07-pawL.png",
+          "parent": "body",
+          "origin": [
+            14,
+            336
+          ],
+          "pivot": [
+            135,
+            -19
+          ],
+          "rect": [
+            1111,
+            1745,
+            112,
+            85
+          ]
+        },
+        {
+          "name": "pawR",
+          "file": "08-pawR.png",
+          "parent": "body",
+          "origin": [
+            151,
+            346
+          ],
+          "pivot": [
+            108,
+            -39
+          ],
+          "rect": [
+            4,
+            1630,
+            149,
+            107
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.boss.xia",
+      "key": "xia",
+      "name": "Xiangliu",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "layers": [
+        {
+          "name": "coil",
+          "file": "00-coil.png",
+          "parent": null,
+          "origin": [
+            14,
+            14
+          ],
+          "pivot": [
+            226,
+            246
+          ],
+          "rect": [
+            404,
+            4,
+            452,
+            450
+          ]
+        },
+        {
+          "name": "crown",
+          "file": "01-crown.png",
+          "parent": "coil",
+          "origin": [
+            178,
+            19
+          ],
+          "pivot": [
+            62,
+            173
+          ],
+          "rect": [
+            1054,
+            1630,
+            139,
+            97
+          ]
+        },
+        {
+          "name": "left1",
+          "file": "02-left1.png",
+          "parent": "coil",
+          "origin": [
+            43,
+            82
+          ],
+          "pivot": [
+            144,
+            124
+          ],
+          "rect": [
+            1231,
+            1745,
+            150,
+            77
+          ]
+        },
+        {
+          "name": "left2",
+          "file": "03-left2.png",
+          "parent": "coil",
+          "origin": [
+            95,
+            137
+          ],
+          "pivot": [
+            126,
+            93
+          ],
+          "rect": [
+            283,
+            1845,
+            141,
+            74
+          ]
+        },
+        {
+          "name": "left3",
+          "file": "04-left3.png",
+          "parent": "coil",
+          "origin": [
+            19,
+            192
+          ],
+          "pivot": [
+            149,
+            62
+          ],
+          "rect": [
+            4,
+            1845,
+            126,
+            76
+          ]
+        },
+        {
+          "name": "left4",
+          "file": "05-left4.png",
+          "parent": "coil",
+          "origin": [
+            54,
+            259
+          ],
+          "pivot": [
+            152,
+            39
+          ],
+          "rect": [
+            654,
+            1845,
+            149,
+            69
+          ]
+        },
+        {
+          "name": "right1",
+          "file": "06-right1.png",
+          "parent": "coil",
+          "origin": [
+            302,
+            82
+          ],
+          "pivot": [
+            15,
+            115
+          ],
+          "rect": [
+            1389,
+            1745,
+            143,
+            77
+          ]
+        },
+        {
+          "name": "right2",
+          "file": "07-right2.png",
+          "parent": "coil",
+          "origin": [
+            250,
+            116
+          ],
+          "pivot": [
+            28,
+            95
+          ],
+          "rect": [
+            1540,
+            1745,
+            96,
+            77
+          ]
+        },
+        {
+          "name": "right3",
+          "file": "08-right3.png",
+          "parent": "coil",
+          "origin": [
+            336,
+            178
+          ],
+          "pivot": [
+            -5,
+            72
+          ],
+          "rect": [
+            1644,
+            1745,
+            127,
+            77
+          ]
+        },
+        {
+          "name": "right4",
+          "file": "09-right4.png",
+          "parent": "coil",
+          "origin": [
+            298,
+            250
+          ],
+          "pivot": [
+            9,
+            52
+          ],
+          "rect": [
+            138,
+            1845,
+            137,
+            76
+          ]
+        },
+        {
+          "name": "foam",
+          "file": "10-foam.png",
+          "parent": "coil",
+          "origin": [
+            21,
+            360
+          ],
+          "pivot": [
+            229,
+            -5
+          ],
+          "rect": [
+            303,
+            1630,
+            442,
+            106
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.boss.hun",
+      "key": "hun",
+      "name": "Hundun",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            14,
+            36
+          ],
+          "pivot": [
+            226,
+            224
+          ],
+          "rect": [
+            1207,
+            464,
+            452,
+            405
+          ]
+        },
+        {
+          "name": "wingL1",
+          "file": "01-wingL1.png",
+          "parent": "body",
+          "origin": [
+            78,
+            38
+          ],
+          "pivot": [
+            114,
+            106
+          ],
+          "rect": [
+            156,
+            1492,
+            111,
+            126
+          ]
+        },
+        {
+          "name": "wingR1",
+          "file": "02-wingR1.png",
+          "parent": "body",
+          "origin": [
+            282,
+            49
+          ],
+          "pivot": [
+            16,
+            105
+          ],
+          "rect": [
+            926,
+            1492,
+            144,
+            115
+          ]
+        },
+        {
+          "name": "wingL2",
+          "file": "03-wingL2.png",
+          "parent": "body",
+          "origin": [
+            20,
+            149
+          ],
+          "pivot": [
+            134,
+            53
+          ],
+          "rect": [
+            1467,
+            1300,
+            120,
+            135
+          ]
+        },
+        {
+          "name": "wingR2",
+          "file": "04-wingR2.png",
+          "parent": "body",
+          "origin": [
+            322,
+            144
+          ],
+          "pivot": [
+            -24,
+            72
+          ],
+          "rect": [
+            4,
+            1492,
+            144,
+            130
+          ]
+        },
+        {
+          "name": "wingL3",
+          "file": "05-wingL3.png",
+          "parent": "body",
+          "origin": [
+            32,
+            268
+          ],
+          "pivot": [
+            117,
+            6
+          ],
+          "rect": [
+            1009,
+            1745,
+            94,
+            87
+          ]
+        },
+        {
+          "name": "wingR3",
+          "file": "06-wingR3.png",
+          "parent": "body",
+          "origin": [
+            355,
+            267
+          ],
+          "pivot": [
+            -38,
+            2
+          ],
+          "rect": [
+            1201,
+            1630,
+            88,
+            97
+          ]
+        },
+        {
+          "name": "leg1",
+          "file": "07-leg1.png",
+          "parent": "body",
+          "origin": [
+            70,
+            332
+          ],
+          "pivot": [
+            84,
+            -10
+          ],
+          "rect": [
+            753,
+            1630,
+            95,
+            101
+          ]
+        },
+        {
+          "name": "leg2",
+          "file": "08-leg2.png",
+          "parent": "body",
+          "origin": [
+            156,
+            345
+          ],
+          "pivot": [
+            55,
+            -9
+          ],
+          "rect": [
+            856,
+            1630,
+            85,
+            98
+          ]
+        },
+        {
+          "name": "leg3",
+          "file": "09-leg3.png",
+          "parent": "body",
+          "origin": [
+            245,
+            350
+          ],
+          "pivot": [
+            33,
+            -19
+          ],
+          "rect": [
+            1297,
+            1630,
+            86,
+            93
+          ]
+        },
+        {
+          "name": "leg4",
+          "file": "10-leg4.png",
+          "parent": "body",
+          "origin": [
+            335,
+            338
+          ],
+          "pivot": [
+            -4,
+            -21
+          ],
+          "rect": [
+            550,
+            1745,
+            77,
+            88
+          ]
+        }
+      ]
+    }
+  ]
+}

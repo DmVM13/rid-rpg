@@ -57,6 +57,8 @@ Live. Life, vigour, enemy life, next intention, current phase and break conditio
 | False retreat | Guard fails | Cut to cancel the hit |
 | Imitation | Repeated attack is halved and takes 13 extra incoming | Alternate attacks for +5 and no incoming hit, or guard |
 
+**On the road.** In the Japanese town journal, choose a rehearsal and guard the first gesture. Answer with the indicated attack and choose whether to make peace. The standalone [bestiary](bestiary/README.md) runs all 48 exercises and 40 boss fights. Keep encounters isolated from succession and the economy until a persistent road design has been tested.
+
 **At half enemy life** the next phase starts. A knot halves damage for up to three damaging hits. Finish the indicated pair to bypass the knot, add eight and regain one vigour. The first step can be the move that changed phase. III and IV change both the rhythm and the answer. The full per-boss source is [rules](../game/rules.mjs). The first version’s general advice to guard is superseded when the action forecast or knot asks for a different response.
 
 ## A family you can use

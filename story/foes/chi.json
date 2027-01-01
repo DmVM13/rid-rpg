@@ -1,0 +1,56 @@
+{
+  "egu": {
+    "gesture": "He counts the grains. The empty bowl goes flying first.",
+    "voice": "They used to praise me for making them all the same.",
+    "peace": "Grind a grain to flour on the rim.",
+    "keepsake": "Copper sieve"
+  },
+  "jia": {
+    "gesture": "The paper strip rises. Both heels leave the ground.",
+    "voice": "There should be two more yards here. I couldn’t have jumped both.",
+    "peace": "Put down two planks to stand for the lost thresholds.",
+    "keepsake": "Folded address"
+  },
+  "shu": {
+    "gesture": "The moon in her sleeve copies your hand.",
+    "voice": "Let me wear your sky until morning.",
+    "peace": "Hold a bowl under the shining fold.",
+    "keepsake": "Silver stitch"
+  },
+  "hul": {
+    "gesture": "Her tail traces your signature in the air.",
+    "voice": "Is there one letter I haven’t written yet?",
+    "peace": "Ask for a letter from her.",
+    "keepsake": "Ink paw print"
+  },
+  "bai": {
+    "gesture": "The mask in her hand smiles before her face does.",
+    "voice": "I took three measures of rice for this smile. How do I give it back?",
+    "peace": "Turn the mirror and catch her off guard with a joke.",
+    "keepsake": "Porcelain dimple"
+  },
+  "niu": {
+    "gesture": "He wedges the pass under the short leg and lowers his horns.",
+    "voice": "One more minute. They’ve only just got to goodbye.",
+    "peace": "Join the queue and count slowly.",
+    "keepsake": "Brass shaving"
+  },
+  "nia": {
+    "gesture": "The year seal blackens. The beast crouches to leap.",
+    "phase": "I was afraid of fire on this day already. Why is it here again?",
+    "rematch": "Take the letters while there’s still a street in my mouth.",
+    "exit": "A scrap of calendar bearing an arrival date catches between the fangs."
+  },
+  "xia": {
+    "gesture": "Eight tongues turn blue. One mouth turns away from the well.",
+    "phase": "You covered the spring. We remember the taste.",
+    "rematch": "Ask the ninth when she last had a drink.",
+    "exit": "Once the water stills only one head asks for a cup."
+  },
+  "hun": {
+    "gesture": "A dot appears on blank paper. Wings cover the empty space.",
+    "phase": "If you recognise me, put the brush down.",
+    "climax": "The page breathes beneath a palm. The clerk leaves room for another hand.",
+    "exit": "Someone blows softly on the wet ink. The blank space is warm."
+  }
+}

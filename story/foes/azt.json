@@ -1,0 +1,56 @@
+{
+  "cam": {
+    "gesture": "One wing folds along a tear in the painting.",
+    "voice": "Where is the fire that makes me whole?",
+    "peace": "Align both shadows by torchlight.",
+    "keepsake": "Painted bark scrap"
+  },
+  "cha": {
+    "gesture": "The stones draw water in together as you start counting.",
+    "voice": "Let us be together while you still don’t know how many we are.",
+    "peace": "Look away as water runs through your fingers.",
+    "keepsake": "Spring seed"
+  },
+  "cih": {
+    "gesture": "She falls silent as her shadow crosses the noon mark.",
+    "voice": "This morning I still knew whom I was relieving.",
+    "peace": "Offer to walk one stretch together.",
+    "keepsake": "Sunset feather"
+  },
+  "ahu": {
+    "gesture": "Five rings appear just before the hand at the end of its tail opens.",
+    "voice": "Pull your end. I’ve forgotten how resistance feels.",
+    "peace": "Tie a loop and let the tail pull.",
+    "keepsake": "Wet palm print"
+  },
+  "nah": {
+    "gesture": "He fits your steps to the scars in his palms.",
+    "voice": "Your sole knows my stitch. Why did my hand forget?",
+    "peace": "Pierce the first hole and trust him with the second.",
+    "keepsake": "Leather finger guard"
+  },
+  "tzi": {
+    "gesture": "The gleam on the stair moves a pace ahead of her foot.",
+    "voice": "Leave one stair rough. I need something to push off from.",
+    "peace": "Scatter grit beneath just one heel.",
+    "keepsake": "Star grain"
+  },
+  "mic": {
+    "gesture": "Both feet turn backwards. His feathers still stream ahead.",
+    "phase": "This print is warm. How long ago did you bury its owner?",
+    "rematch": "The awl bears the print of a hand that never reached this place.",
+    "exit": "The lord steps aside. A child’s footprint has survived under his sandal."
+  },
+  "iti": {
+    "gesture": "Her wings fold edge-on. A black thread appears under the strap.",
+    "phase": "You’ll feel a chill. I’m cutting off what’s running after you.",
+    "rematch": "Hold the spark between your palms. Keep your fists open!",
+    "exit": "Two whole hands are reflected in the glass of her wing."
+  },
+  "cip": {
+    "gesture": "Stone turns light. Bowls fall, leaving the water hanging.",
+    "phase": "Someone else is walking on my back. I can’t hear a single step.",
+    "climax": "The weight of the summoned ancestor briefly steadies the stairs.",
+    "exit": "Small claws click against a new sole in the market."
+  }
+}

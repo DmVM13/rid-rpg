@@ -1,0 +1,56 @@
+{
+  "blud": {
+    "gesture": "One willow casts three shadows.",
+    "voice": "Your land ends here. Where am I meant to stand?",
+    "peace": "Drive the stake where the light first stopped.",
+    "keepsake": "Flint with three nicks"
+  },
+  "zly": {
+    "gesture": "The smallest taps the bottom of an empty pot.",
+    "voice": "Gran, we’ve cooked for four again.",
+    "peace": "Slide a fourth bowl towards the stove.",
+    "keepsake": "Wooden quarter"
+  },
+  "pot": {
+    "gesture": "A wet sleeve winds round the wheel.",
+    "voice": "Lower. The filly’s mouth is in the water.",
+    "peace": "Lead the filly away. Give him the empty cart to test the depth.",
+    "keepsake": "Horsehair tuft"
+  },
+  "mav": {
+    "gesture": "Her braid ties itself into a knot.",
+    "voice": "Lend me your back. I can hear mine on the far bank.",
+    "peace": "Sit back to back and whisper what you see.",
+    "keepsake": "Hollow hairpin"
+  },
+  "bol": {
+    "gesture": "The water in a boot begins to boil.",
+    "voice": "Mind your step. My passenger’s asleep.",
+    "peace": "Pour water on the mud and make room for the ferry.",
+    "keepsake": "Tiny paddle"
+  },
+  "vov": {
+    "gesture": "He shakes threads from his paws. Your shadow follows.",
+    "voice": "She still has my teeth marks on her cuff. I used to bite the thread.",
+    "peace": "Lay your torn shirtsleeve across his knees.",
+    "keepsake": "Scratched thimble"
+  },
+  "upy": {
+    "gesture": "He pulls his cuff up. On the second tug the shields close.",
+    "phase": "Wait. The last man only just learnt to march.",
+    "rematch": "Who lives at this address? Read it for me. There’s water in my eyes.",
+    "exit": "The point dips. Karpo offers the grip to his relief."
+  },
+  "lis": {
+    "gesture": "He taps the earth with hazel. Wolves clear a semicircle.",
+    "phase": "Look at me. She can tell if you’re frightened.",
+    "rematch": "She’s following your notches. Why does the wood go smooth here?",
+    "exit": "He drops the switch. The doe tests the path first."
+  },
+  "pid": {
+    "gesture": "A pebble rolls from under the lid. The current stops.",
+    "phase": "Lift on three. Please don’t let go on two.",
+    "climax": "Two hands below. Two above. For the first time the stone is level.",
+    "exit": "The finger that held the handle finds the keeper’s palm and squeezes it."
+  }
+}

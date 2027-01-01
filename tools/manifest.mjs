@@ -1,4 +1,4 @@
-import {worlds,load} from './load.mjs';
+import {worlds,load,read} from './load.mjs';
 import {pathToFileURL} from 'node:url';
 import {mkdirSync,writeFileSync} from 'node:fs';
 
@@ -15,7 +15,12 @@ export function artList() {
         grid:[4,id==='jap'?3:2],rig:'client/art/houses/'+id+'.json',layers:11}: {})});
     };
     s.cast.forEach((c,i)=>add('keeper.'+(i+1),c.name,c.bio,i));
-    s.roster.slice(6).forEach((k,i)=>add('boss.'+k,s.creatures[k],s.bossStories[i][4],8+i));
+    const rig='client/art/foes/'+id+'.json',figures=JSON.parse(read(rig)).figures;
+    s.roster.forEach((k,tile)=>{
+      const brief=tile<6?s.house.enemies[tile].appearance:s.bossStories[tile-6][4];
+      out.push({id:figures[tile].id,region:s.area,label:s.creatures[k],brief,status:'prototype',
+        path:'client/art/foes/'+id+'-faces.webp',tile,grid:[3,3],rig,layers:figures[tile].layers.length});
+    });
     add('weapon',s.wares[0],'Keep the hilt recognisable after every reforge.',11);
     add('panorama',s.gate,s.town);
     s.cities.forEach((n,i)=>add('town.'+(i+1),n,s.landmarks[i]));

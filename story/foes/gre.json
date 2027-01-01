@@ -1,0 +1,56 @@
+{
+  "ker": {
+    "gesture": "A feather falls upwind and bars the spear point.",
+    "voice": "Move the shadow. He hasn’t done anything yet.",
+    "peace": "Break the pole whose shadow points to the accused.",
+    "keepsake": "Black court feather"
+  },
+  "sat": {
+    "gesture": "Everyone falls still as a drop runs off the rim.",
+    "voice": "Your turn. Last to drink makes up the ending.",
+    "peace": "Send the cup back and begin at the ending.",
+    "keepsake": "Dent in bronze"
+  },
+  "lam": {
+    "gesture": "A crown appears in the water after she takes hers off.",
+    "voice": "They always told me the water was safe. He drank first.",
+    "peace": "Let her fill both cups.",
+    "keepsake": "Traveller’s seal"
+  },
+  "har": {
+    "gesture": "She lowers a wing to keep rain off the bread.",
+    "voice": "There was a child on a stool. Had to be. That window’s high.",
+    "peace": "Hold a stool up above your head.",
+    "keepsake": "Poppy crust"
+  },
+  "cyc": {
+    "gesture": "His eye closes. A thumb passes over knots.",
+    "voice": "If you find the red one, she answers to a cough.",
+    "peace": "Cough into a sleeve and offer the wool.",
+    "keepsake": "Knot of red fleece"
+  },
+  "min": {
+    "gesture": "He traces a rectangle in the air, then a door handle.",
+    "voice": "Do you have a door at home you can lock from inside?",
+    "peace": "Step aside and knock on air.",
+    "keepsake": "Chalk stub"
+  },
+  "med": {
+    "gesture": "The snakes close their eyes one by one. The last looks into the shield.",
+    "phase": "Stay a moment. I once asked my sister that very badly.",
+    "rematch": "Watch the dancer. You have to leave me her smile.",
+    "exit": "A palm print remains on the far side of the bronze."
+  },
+  "hyd": {
+    "gesture": "All inhale. Water holds still beside one mouth.",
+    "phase": "Write that we were all there. Write that none of us were.",
+    "rematch": "Your mother set that seal. Do you recognise the thumbprint?",
+    "exit": "A voice under the stone belongs to the one who never spoke."
+  },
+  "tyf": {
+    "gesture": "The summit fires die together. His hand disappears into cloud.",
+    "phase": "One question. I can’t hold a long one.",
+    "climax": "Typhon tilts the mountain so those outside can hear the answer.",
+    "exit": "Air slips under the door, warm from a human breath."
+  }
+}

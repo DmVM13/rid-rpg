@@ -1,0 +1,56 @@
+{
+  "wis": {
+    "gesture": "His coal-black hands part. A window opens behind you.",
+    "voice": "Got a key? I always went out through the kitchen.",
+    "peace": "Cover the coal with a cup and invite Jack inside.",
+    "keepsake": "Sooty handle"
+  },
+  "red": {
+    "gesture": "He pulls the cap over his brow to peer through a hole.",
+    "voice": "Everyone knows who took the gate. Who put it back together?",
+    "peace": "Name the carpenter instead of the victor.",
+    "keepsake": "Green thread"
+  },
+  "ban": {
+    "gesture": "You hear your own laugh. She hiccups before the last note.",
+    "voice": "Don’t laugh. Please, once more. I need to hear the difference.",
+    "peace": "Repeat only the hiccup.",
+    "keepsake": "Comb tooth"
+  },
+  "cus": {
+    "gesture": "The third bark is silent. It springs at your hem.",
+    "voice": "Your boots are here. Where are you?",
+    "peace": "Take off your boots and put them by the dog’s bowl.",
+    "keepsake": "Third bell"
+  },
+  "kel": {
+    "gesture": "Its neck twists like a washerwoman wringing linen.",
+    "voice": "She turned the shirt twice. This was the second bend.",
+    "peace": "Spread the wet shirt along the old channel.",
+    "keepsake": "Sedge bridle"
+  },
+  "fom": {
+    "gesture": "He covers his eye with a knot and reels in the horizon.",
+    "voice": "All of you come closer. That boat stays the size of a seed.",
+    "peace": "Measure the passage by tying knots together.",
+    "keepsake": "Sea measure"
+  },
+  "dul": {
+    "gesture": "The horse stops mid-step. The lips under his arm shape a syllable.",
+    "phase": "Who will take the minutes if nobody’s here at dawn?",
+    "rematch": "She brought the bread. Guests rarely ask a name.",
+    "exit": "The head rereads the last line and addresses the cooks for the first time."
+  },
+  "wic": {
+    "gesture": "Buds open on the insides of his wrists.",
+    "phase": "Seven years. If only one morning counted.",
+    "rematch": "Free my left hand. My right is still holding the bolt.",
+    "exit": "The king reaches his first free hand towards the fire."
+  },
+  "bal": {
+    "gesture": "The fourth ring pulls tight. Three bearers look away.",
+    "phase": "See the chair? Sit down. I need to see who’s behind you.",
+    "climax": "A still-warm handprint appears on the chair back.",
+    "exit": "At the end he closes his eye and asks you to describe the room."
+  }
+}

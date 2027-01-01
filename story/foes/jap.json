@@ -1,0 +1,56 @@
+{
+  "hit": {
+    "gesture": "A kitchen window glows in the husk.",
+    "voice": "They left water on the sill. For anyone coming off shift.",
+    "peace": "Cup the light and carry it to the kitchen.",
+    "keepsake": "Gold wick"
+  },
+  "kap": {
+    "gesture": "Water heaps itself against the rim.",
+    "voice": "If I bow back, the fish go another summer without rain.",
+    "peace": "Return the bow on his behalf.",
+    "keepsake": "Pocket cloud"
+  },
+  "yur": {
+    "gesture": "She folds the paper at every pause in your last sentence.",
+    "voice": "They all begin with Mother. Where do I take them now?",
+    "peace": "Write your own home as the return address.",
+    "keepsake": "Rice-scented envelope"
+  },
+  "ten": {
+    "gesture": "A wingtip sweeps two of four prints behind your heels.",
+    "voice": "Your foot leaves one track. What sets the other beside it?",
+    "peace": "Ask him to teach you to walk backwards.",
+    "keepsake": "Worn flight feather"
+  },
+  "tsu": {
+    "gesture": "Eight legs stop plucking. You hear yourself snore.",
+    "voice": "Just once, sleep through to the end. Did the door open?",
+    "peace": "Finish the dream of the empty house aloud.",
+    "keepsake": "Last dream knot"
+  },
+  "oni": {
+    "gesture": "Beans jump as his pouch strikes the belt.",
+    "voice": "They used to laugh when I ran. Try to hit me just once.",
+    "peace": "Act out the festival and leave the gate ajar.",
+    "keepsake": "One roasted bean"
+  },
+  "kit": {
+    "gesture": "Only the reflection smiles. The real fox counts the planks.",
+    "phase": "No one across the water can bow for me now.",
+    "rematch": "Our yard is on your map. Let me see the fence at least.",
+    "exit": "She folds the wet chart to the width of the old doorstep."
+  },
+  "gas": {
+    "gesture": "The jaw chatters. One rib keeps a different beat.",
+    "phase": "Let the ones at the edges through first. We were two fewer yesterday.",
+    "rematch": "Easy with the hand. The postman’s in there.",
+    "exit": "The fingers open in turn. A figure with a full mailbag steps off the palm."
+  },
+  "oro": {
+    "gesture": "Seven heads bow. Water splashes on the dry eighth road.",
+    "phase": "Which of us blinked? Don’t look back. Watch the bridge!",
+    "climax": "Behind the last head an oar is still rowing.",
+    "exit": "For one instant all the heads look where another road once fitted between two."
+  }
+}

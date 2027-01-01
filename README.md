@@ -14,7 +14,7 @@ She smiles. “Well. I’ve had less to worry about.”
 
 ---
 
-[Read the prologue](docs/prologue.md) · [Meet all 64 keepers](docs/cast/README.md) · [Browse shops and balance](docs/economy.md) · [Read the ending — spoilers](docs/finale.md)
+[Read the prologue](docs/prologue.md) · [Meet all 64 keepers](docs/cast/README.md) · [Meet the 72 opponents](docs/bestiary/README.md) · [Browse shops and balance](docs/economy.md) · [Read the ending — spoilers](docs/finale.md)
 
 ![Lantern Town, Japan](client/art/lanterns.webp)
 
@@ -27,6 +27,8 @@ With Node 20 or newer, run `npm run check` at the repository root. No dependency
 Choose **Face Nine-Tailed Fox**. Watch the forecast under each move. Guard the heavy strike, then decide whether to cut or cast a seal. After victory choose a teacher. Call the keeper you just lost into the next fight. To return to the first fight, select Kenji’s portrait and **Return to the last fight**.
 
 Open `dist/RID-Atlas.html` for the separate, spoiler-rich art and story viewer. Browse all eight families, inspect the eleven layers of a figure, switch to town records or read a creature’s story. Rebuild with `node tools/gallery.mjs`. For the state model and PNG export see [Households and figures](docs/households.md).
+
+Open `dist/RID-Bestiary.html` for 48 road encounters, 24 guardians and 40 boss rehearsals. Try to end a road encounter peacefully. Look inside a layered figure or switch between the first fight and the rematch. In Japan, go to **Map → People and road journal** to practise the encounters in the current town. [Read the illustrated bestiary and art guide](docs/bestiary/README.md).
 
 The illustrated chapter is the Japanese campaign, including all five watches, two rematches, the first succession into another cycle, family calls, shop purchases and memories. The shared headless rules cover all eight houses. [Balance checks](balance/check.mjs) run the same turn resolver. The art worklist builds to `dist/art-manifest.json`.
 

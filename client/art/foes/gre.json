@@ -1,0 +1,1394 @@
+{
+  "file": "client/art/foes/gre-parts.webp",
+  "size": [
+    1792,
+    2004
+  ],
+  "cell": [
+    480,
+    480
+  ],
+  "figures": [
+    {
+      "id": "gre.enemy.ker",
+      "key": "ker",
+      "name": "Ker",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "dress",
+          "file": "00-dress.png",
+          "parent": null,
+          "origin": [
+            28,
+            50
+          ],
+          "pivot": [
+            212,
+            210
+          ],
+          "rect": [
+            743,
+            464,
+            424,
+            410
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "dress",
+          "origin": [
+            185,
+            14
+          ],
+          "pivot": [
+            65,
+            106
+          ],
+          "rect": [
+            953,
+            1673,
+            133,
+            121
+          ]
+        },
+        {
+          "name": "spear",
+          "file": "02-spear.png",
+          "parent": "dress",
+          "origin": [
+            38,
+            250
+          ],
+          "pivot": [
+            207,
+            14
+          ],
+          "rect": [
+            140,
+            1924,
+            383,
+            49
+          ]
+        },
+        {
+          "name": "wingL",
+          "file": "03-wingL.png",
+          "parent": "dress",
+          "origin": [
+            34,
+            62
+          ],
+          "pivot": [
+            148,
+            82
+          ],
+          "rect": [
+            1492,
+            464,
+            140,
+            364
+          ]
+        },
+        {
+          "name": "wingR",
+          "file": "04-wingR.png",
+          "parent": "dress",
+          "origin": [
+            303,
+            79
+          ],
+          "pivot": [
+            -5,
+            65
+          ],
+          "rect": [
+            389,
+            910,
+            130,
+            329
+          ]
+        },
+        {
+          "name": "bootL",
+          "file": "05-bootL.png",
+          "parent": "dress",
+          "origin": [
+            107,
+            340
+          ],
+          "pivot": [
+            99,
+            -33
+          ],
+          "rect": [
+            165,
+            1673,
+            110,
+            126
+          ]
+        },
+        {
+          "name": "bootR",
+          "file": "06-bootR.png",
+          "parent": "dress",
+          "origin": [
+            269,
+            349
+          ],
+          "pivot": [
+            33,
+            -27
+          ],
+          "rect": [
+            1520,
+            1673,
+            145,
+            111
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.enemy.sat",
+      "key": "sat",
+      "name": "Satyrs",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            78,
+            28
+          ],
+          "pivot": [
+            162,
+            232
+          ],
+          "rect": [
+            4,
+            464,
+            271,
+            438
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "body",
+          "origin": [
+            106,
+            14
+          ],
+          "pivot": [
+            115,
+            106
+          ],
+          "rect": [
+            1493,
+            1502,
+            154,
+            131
+          ]
+        },
+        {
+          "name": "cup",
+          "file": "02-cup.png",
+          "parent": "body",
+          "origin": [
+            258,
+            30
+          ],
+          "pivot": [
+            44,
+            95
+          ],
+          "rect": [
+            659,
+            1673,
+            143,
+            124
+          ]
+        },
+        {
+          "name": "arms",
+          "file": "03-arms.png",
+          "parent": "body",
+          "origin": [
+            158,
+            109
+          ],
+          "pivot": [
+            34,
+            54
+          ],
+          "rect": [
+            1602,
+            1809,
+            182,
+            79
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "04-legL.png",
+          "parent": "body",
+          "origin": [
+            84,
+            245
+          ],
+          "pivot": [
+            137,
+            24
+          ],
+          "rect": [
+            1535,
+            910,
+            147,
+            221
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "05-legR.png",
+          "parent": "body",
+          "origin": [
+            242,
+            255
+          ],
+          "pivot": [
+            41,
+            28
+          ],
+          "rect": [
+            703,
+            1273,
+            125,
+            202
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.enemy.lam",
+      "key": "lam",
+      "name": "Lamia",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "coil",
+          "file": "00-coil.png",
+          "parent": null,
+          "origin": [
+            26,
+            27
+          ],
+          "pivot": [
+            214,
+            233
+          ],
+          "rect": [
+            1315,
+            4,
+            400,
+            439
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "coil",
+          "origin": [
+            188,
+            14
+          ],
+          "pivot": [
+            62,
+            101
+          ],
+          "rect": [
+            1218,
+            1673,
+            124,
+            116
+          ]
+        },
+        {
+          "name": "cup",
+          "file": "02-cup.png",
+          "parent": "coil",
+          "origin": [
+            288,
+            69
+          ],
+          "pivot": [
+            62,
+            118
+          ],
+          "rect": [
+            1655,
+            1502,
+            79,
+            129
+          ]
+        },
+        {
+          "name": "hair",
+          "file": "03-hair.png",
+          "parent": "coil",
+          "origin": [
+            92,
+            39
+          ],
+          "pivot": [
+            138,
+            52
+          ],
+          "rect": [
+            1257,
+            910,
+            125,
+            232
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "04-hand.png",
+          "parent": "coil",
+          "origin": [
+            68,
+            223
+          ],
+          "pivot": [
+            105,
+            -26
+          ],
+          "rect": [
+            408,
+            1502,
+            96,
+            158
+          ]
+        },
+        {
+          "name": "tail",
+          "file": "05-tail.png",
+          "parent": "coil",
+          "origin": [
+            230,
+            259
+          ],
+          "pivot": [
+            48,
+            125
+          ],
+          "rect": [
+            353,
+            1273,
+            223,
+            207
+          ]
+        },
+        {
+          "name": "drape",
+          "file": "06-drape.png",
+          "parent": "coil",
+          "origin": [
+            26,
+            303
+          ],
+          "pivot": [
+            166,
+            -34
+          ],
+          "rect": [
+            4,
+            1502,
+            162,
+            163
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.enemy.har",
+      "key": "har",
+      "name": "Harpy",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            28,
+            14
+          ],
+          "pivot": [
+            212,
+            246
+          ],
+          "rect": [
+            832,
+            4,
+            393,
+            448
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "body",
+          "origin": [
+            263,
+            27
+          ],
+          "pivot": [
+            63,
+            165
+          ],
+          "rect": [
+            836,
+            1273,
+            164,
+            195
+          ]
+        },
+        {
+          "name": "orb",
+          "file": "02-orb.png",
+          "parent": "body",
+          "origin": [
+            359,
+            197
+          ],
+          "pivot": [
+            20,
+            72
+          ],
+          "rect": [
+            1294,
+            1809,
+            93,
+            87
+          ]
+        },
+        {
+          "name": "wing",
+          "file": "03-wing.png",
+          "parent": "body",
+          "origin": [
+            31,
+            21
+          ],
+          "pivot": [
+            233,
+            137
+          ],
+          "rect": [
+            828,
+            910,
+            250,
+            239
+          ]
+        },
+        {
+          "name": "tail",
+          "file": "04-tail.png",
+          "parent": "body",
+          "origin": [
+            28,
+            223
+          ],
+          "pivot": [
+            198,
+            22
+          ],
+          "rect": [
+            1390,
+            910,
+            137,
+            232
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "05-legL.png",
+          "parent": "body",
+          "origin": [
+            145,
+            317
+          ],
+          "pivot": [
+            61,
+            0
+          ],
+          "rect": [
+            512,
+            1502,
+            134,
+            149
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "06-legR.png",
+          "parent": "body",
+          "origin": [
+            265,
+            332
+          ],
+          "pivot": [
+            13,
+            -15
+          ],
+          "rect": [
+            4,
+            1673,
+            153,
+            128
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.enemy.cyc",
+      "key": "cyc",
+      "name": "Cyclops",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "tunic",
+          "file": "00-tunic.png",
+          "parent": null,
+          "origin": [
+            44,
+            14
+          ],
+          "pivot": [
+            196,
+            246
+          ],
+          "rect": [
+            4,
+            4,
+            393,
+            452
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "tunic",
+          "origin": [
+            201,
+            15
+          ],
+          "pivot": [
+            49,
+            100
+          ],
+          "rect": [
+            1094,
+            1673,
+            116,
+            120
+          ]
+        },
+        {
+          "name": "lamb",
+          "file": "02-lamb.png",
+          "parent": "tunic",
+          "origin": [
+            134,
+            120
+          ],
+          "pivot": [
+            82,
+            91
+          ],
+          "rect": [
+            4,
+            1809,
+            155,
+            107
+          ]
+        },
+        {
+          "name": "crook",
+          "file": "03-crook.png",
+          "parent": "tunic",
+          "origin": [
+            341,
+            15
+          ],
+          "pivot": [
+            43,
+            143
+          ],
+          "rect": [
+            1233,
+            4,
+            74,
+            447
+          ]
+        },
+        {
+          "name": "cloak",
+          "file": "04-cloak.png",
+          "parent": "tunic",
+          "origin": [
+            42,
+            86
+          ],
+          "pivot": [
+            136,
+            44
+          ],
+          "rect": [
+            527,
+            910,
+            113,
+            311
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "05-legL.png",
+          "parent": "tunic",
+          "origin": [
+            63,
+            278
+          ],
+          "pivot": [
+            148,
+            10
+          ],
+          "rect": [
+            1008,
+            1273,
+            183,
+            188
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "06-legR.png",
+          "parent": "tunic",
+          "origin": [
+            288,
+            288
+          ],
+          "pivot": [
+            34,
+            -14
+          ],
+          "rect": [
+            1330,
+            1273,
+            81,
+            174
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.enemy.min",
+      "key": "min",
+      "name": "Minotaur",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "chest",
+          "file": "00-chest.png",
+          "parent": null,
+          "origin": [
+            50,
+            63
+          ],
+          "pivot": [
+            190,
+            197
+          ],
+          "rect": [
+            1175,
+            464,
+            309,
+            403
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "chest",
+          "origin": [
+            158,
+            14
+          ],
+          "pivot": [
+            92,
+            111
+          ],
+          "rect": [
+            283,
+            1673,
+            193,
+            126
+          ]
+        },
+        {
+          "name": "axe",
+          "file": "02-axe.png",
+          "parent": "chest",
+          "origin": [
+            313,
+            208
+          ],
+          "pivot": [
+            13,
+            66
+          ],
+          "rect": [
+            1419,
+            1273,
+            127,
+            171
+          ]
+        },
+        {
+          "name": "arm",
+          "file": "03-arm.png",
+          "parent": "chest",
+          "origin": [
+            62,
+            71
+          ],
+          "pivot": [
+            106,
+            35
+          ],
+          "rect": [
+            584,
+            1273,
+            111,
+            204
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "04-legL.png",
+          "parent": "chest",
+          "origin": [
+            54,
+            256
+          ],
+          "pivot": [
+            124,
+            27
+          ],
+          "rect": [
+            201,
+            1273,
+            144,
+            210
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "05-legR.png",
+          "parent": "chest",
+          "origin": [
+            243,
+            288
+          ],
+          "pivot": [
+            45,
+            10
+          ],
+          "rect": [
+            1554,
+            1273,
+            115,
+            168
+          ]
+        },
+        {
+          "name": "tail",
+          "file": "06-tail.png",
+          "parent": "chest",
+          "origin": [
+            39,
+            274
+          ],
+          "pivot": [
+            119,
+            -20
+          ],
+          "rect": [
+            1552,
+            1809,
+            42,
+            80
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.boss.med",
+      "key": "med",
+      "name": "Medusa’s Sister",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "layers": [
+        {
+          "name": "dress",
+          "file": "00-dress.png",
+          "parent": null,
+          "origin": [
+            60,
+            111
+          ],
+          "pivot": [
+            180,
+            149
+          ],
+          "rect": [
+            4,
+            910,
+            377,
+            355
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "dress",
+          "origin": [
+            117,
+            14
+          ],
+          "pivot": [
+            142,
+            111
+          ],
+          "rect": [
+            654,
+            1502,
+            254,
+            146
+          ]
+        },
+        {
+          "name": "shield",
+          "file": "02-shield.png",
+          "parent": "dress",
+          "origin": [
+            303,
+            135
+          ],
+          "pivot": [
+            28,
+            62
+          ],
+          "rect": [
+            1199,
+            1273,
+            123,
+            183
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "03-hand.png",
+          "parent": "dress",
+          "origin": [
+            97,
+            132
+          ],
+          "pivot": [
+            119,
+            12
+          ],
+          "rect": [
+            810,
+            1673,
+            135,
+            123
+          ]
+        },
+        {
+          "name": "train",
+          "file": "04-train.png",
+          "parent": "dress",
+          "origin": [
+            38,
+            245
+          ],
+          "pivot": [
+            168,
+            24
+          ],
+          "rect": [
+            4,
+            1273,
+            189,
+            221
+          ]
+        },
+        {
+          "name": "hem",
+          "file": "05-hem.png",
+          "parent": "dress",
+          "origin": [
+            274,
+            336
+          ],
+          "pivot": [
+            28,
+            -24
+          ],
+          "rect": [
+            484,
+            1673,
+            167,
+            125
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.boss.hyd",
+      "key": "hyd",
+      "name": "Hydra",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "layers": [
+        {
+          "name": "chest",
+          "file": "00-chest.png",
+          "parent": null,
+          "origin": [
+            35,
+            14
+          ],
+          "pivot": [
+            205,
+            246
+          ],
+          "rect": [
+            405,
+            4,
+            419,
+            451
+          ]
+        },
+        {
+          "name": "crown",
+          "file": "01-crown.png",
+          "parent": "chest",
+          "origin": [
+            163,
+            15
+          ],
+          "pivot": [
+            29,
+            134
+          ],
+          "rect": [
+            1395,
+            1809,
+            149,
+            87
+          ]
+        },
+        {
+          "name": "leftHigh",
+          "file": "02-leftHigh.png",
+          "parent": "chest",
+          "origin": [
+            39,
+            60
+          ],
+          "pivot": [
+            129,
+            132
+          ],
+          "rect": [
+            570,
+            1809,
+            135,
+            100
+          ]
+        },
+        {
+          "name": "leftMid",
+          "file": "03-leftMid.png",
+          "parent": "chest",
+          "origin": [
+            43,
+            145
+          ],
+          "pivot": [
+            154,
+            105
+          ],
+          "rect": [
+            1136,
+            1809,
+            150,
+            91
+          ]
+        },
+        {
+          "name": "leftLow",
+          "file": "04-leftLow.png",
+          "parent": "chest",
+          "origin": [
+            25,
+            216
+          ],
+          "pivot": [
+            172,
+            106
+          ],
+          "rect": [
+            310,
+            1809,
+            130,
+            102
+          ]
+        },
+        {
+          "name": "front",
+          "file": "05-front.png",
+          "parent": "chest",
+          "origin": [
+            187,
+            98
+          ],
+          "pivot": [
+            29,
+            104
+          ],
+          "rect": [
+            167,
+            1809,
+            135,
+            105
+          ]
+        },
+        {
+          "name": "rightHigh",
+          "file": "06-rightHigh.png",
+          "parent": "chest",
+          "origin": [
+            309,
+            78
+          ],
+          "pivot": [
+            8,
+            109
+          ],
+          "rect": [
+            990,
+            1809,
+            138,
+            96
+          ]
+        },
+        {
+          "name": "rightMid",
+          "file": "07-rightMid.png",
+          "parent": "chest",
+          "origin": [
+            336,
+            178
+          ],
+          "pivot": [
+            -24,
+            76
+          ],
+          "rect": [
+            864,
+            1809,
+            118,
+            97
+          ]
+        },
+        {
+          "name": "rightLow",
+          "file": "08-rightLow.png",
+          "parent": "chest",
+          "origin": [
+            283,
+            256
+          ],
+          "pivot": [
+            10,
+            61
+          ],
+          "rect": [
+            4,
+            1924,
+            128,
+            76
+          ]
+        },
+        {
+          "name": "coil",
+          "file": "09-coil.png",
+          "parent": "chest",
+          "origin": [
+            44,
+            326
+          ],
+          "pivot": [
+            206,
+            0
+          ],
+          "rect": [
+            916,
+            1502,
+            407,
+            140
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.boss.tyf",
+      "key": "tyf",
+      "name": "Typhon",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            14,
+            26
+          ],
+          "pivot": [
+            226,
+            234
+          ],
+          "rect": [
+            283,
+            464,
+            452,
+            438
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "body",
+          "origin": [
+            166,
+            14
+          ],
+          "pivot": [
+            79,
+            106
+          ],
+          "rect": [
+            1350,
+            1673,
+            162,
+            116
+          ]
+        },
+        {
+          "name": "wingL",
+          "file": "02-wingL.png",
+          "parent": "body",
+          "origin": [
+            15,
+            30
+          ],
+          "pivot": [
+            167,
+            109
+          ],
+          "rect": [
+            1086,
+            910,
+            163,
+            239
+          ]
+        },
+        {
+          "name": "wingR",
+          "file": "03-wingR.png",
+          "parent": "body",
+          "origin": [
+            293,
+            35
+          ],
+          "pivot": [
+            9,
+            119
+          ],
+          "rect": [
+            648,
+            910,
+            172,
+            240
+          ]
+        },
+        {
+          "name": "clawL",
+          "file": "04-clawL.png",
+          "parent": "body",
+          "origin": [
+            108,
+            183
+          ],
+          "pivot": [
+            84,
+            -15
+          ],
+          "rect": [
+            448,
+            1809,
+            114,
+            101
+          ]
+        },
+        {
+          "name": "clawR",
+          "file": "05-clawR.png",
+          "parent": "body",
+          "origin": [
+            317,
+            238
+          ],
+          "pivot": [
+            5,
+            -41
+          ],
+          "rect": [
+            713,
+            1809,
+            143,
+            99
+          ]
+        },
+        {
+          "name": "tailL",
+          "file": "06-tailL.png",
+          "parent": "body",
+          "origin": [
+            39,
+            303
+          ],
+          "pivot": [
+            191,
+            -5
+          ],
+          "rect": [
+            174,
+            1502,
+            226,
+            159
+          ]
+        },
+        {
+          "name": "tailR",
+          "file": "07-tailR.png",
+          "parent": "body",
+          "origin": [
+            284,
+            329
+          ],
+          "pivot": [
+            28,
+            -36
+          ],
+          "rect": [
+            1331,
+            1502,
+            154,
+            137
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -38,8 +38,8 @@ function renderer(map=new Map(),art=null){
   };
   return {api,fire,frame};
 }
-test('Offline artifact has three embedded illustrations, no script or font dependency, no connection',()=>{
-  assert.equal((html.match(/data:image\/webp;base64,/g)||[]).length,3);
+test('Offline artifact has five embedded illustrations, no script or font dependency, no connection',()=>{
+  assert.equal((html.match(/data:image\/webp;base64,/g)||[]).length,5);
   assert.doesNotMatch(html,/<script src|@import |__family_art__|__lanterns_art__|fetch\(|XMLHttpRequest/);
   assert.ok(html.includes("default-src 'none'"));
 });
@@ -128,4 +128,21 @@ test('The eighth receipt offers a named branch, persists the choice and enters I
   const live=renderer(map);assert.equal(live.api.s.claim.name,h.ward.name);
   live.fire('details:9');live.fire('close');live.fire('challenge');
   assert.doesNotMatch(live.frame(),/keeper-pose/);assert.equal(live.api.s.fight.role,h.ward.role);
+});
+
+test('All six Japanese road exercises have local artwork, peace and no permanent campaign consequence',()=>{
+  const {api,fire,frame}=renderer();
+  const {story}=load('jap');
+  fire('tab:Map');
+  for(const [i,e] of story.house.enemies.entries()){
+    if(api.s.line.town!==e.town)fire('town:'+e.town);
+    const before=JSON.stringify(api.s);
+    fire('street');fire('rehearse:'+e.id);
+    assert.ok(frame().includes('id="opponent-pose" data-slot="'+i+'"'));
+    fire('answer:'+e.id+':guard');
+    fire('answer:'+e.id+':'+([0,4].includes(story.tells[i])?'cut':'spell'));
+    fire('answer:'+e.id+':peace');
+    assert.ok(frame().includes(e.returnScene));
+    fire('close');assert.equal(JSON.stringify(api.s),before);
+  }
 });

@@ -1,0 +1,1314 @@
+{
+  "file": "client/art/foes/egy-parts.webp",
+  "size": [
+    1792,
+    1843
+  ],
+  "cell": [
+    480,
+    480
+  ],
+  "figures": [
+    {
+      "id": "egy.enemy.sca",
+      "key": "sca",
+      "name": "Scarabs",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "ball",
+          "file": "00-ball.png",
+          "parent": null,
+          "origin": [
+            14,
+            126
+          ],
+          "pivot": [
+            226,
+            134
+          ],
+          "rect": [
+            4,
+            922,
+            452,
+            312
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "ball",
+          "origin": [
+            119,
+            134
+          ],
+          "pivot": [
+            97,
+            39
+          ],
+          "rect": [
+            1066,
+            1601,
+            122,
+            106
+          ]
+        },
+        {
+          "name": "shell",
+          "file": "02-shell.png",
+          "parent": "ball",
+          "origin": [
+            140,
+            41
+          ],
+          "pivot": [
+            119,
+            132
+          ],
+          "rect": [
+            4,
+            1432,
+            262,
+            161
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "03-legL.png",
+          "parent": "ball",
+          "origin": [
+            69,
+            215
+          ],
+          "pivot": [
+            99,
+            -23
+          ],
+          "rect": [
+            1472,
+            1432,
+            84,
+            137
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "04-legR.png",
+          "parent": "ball",
+          "origin": [
+            336,
+            157
+          ],
+          "pivot": [
+            14,
+            -8
+          ],
+          "rect": [
+            930,
+            1432,
+            119,
+            142
+          ]
+        },
+        {
+          "name": "beetleL",
+          "file": "05-beetleL.png",
+          "parent": "ball",
+          "origin": [
+            31,
+            317
+          ],
+          "pivot": [
+            118,
+            29
+          ],
+          "rect": [
+            1443,
+            1601,
+            143,
+            102
+          ]
+        },
+        {
+          "name": "beetleR",
+          "file": "06-beetleR.png",
+          "parent": "ball",
+          "origin": [
+            326,
+            327
+          ],
+          "pivot": [
+            24,
+            28
+          ],
+          "rect": [
+            764,
+            1601,
+            140,
+            110
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.enemy.ush",
+      "key": "ush",
+      "name": "Shabti",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "layers": [
+        {
+          "name": "stone",
+          "file": "00-stone.png",
+          "parent": null,
+          "origin": [
+            138,
+            101
+          ],
+          "pivot": [
+            102,
+            159
+          ],
+          "rect": [
+            464,
+            922,
+            204,
+            301
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "stone",
+          "origin": [
+            157,
+            14
+          ],
+          "pivot": [
+            83,
+            111
+          ],
+          "rect": [
+            1564,
+            1432,
+            153,
+            136
+          ]
+        },
+        {
+          "name": "armL",
+          "file": "02-armL.png",
+          "parent": "stone",
+          "origin": [
+            149,
+            129
+          ],
+          "pivot": [
+            14,
+            5
+          ],
+          "rect": [
+            659,
+            1601,
+            97,
+            112
+          ]
+        },
+        {
+          "name": "armR",
+          "file": "03-armR.png",
+          "parent": "stone",
+          "origin": [
+            246,
+            121
+          ],
+          "pivot": [
+            76,
+            23
+          ],
+          "rect": [
+            559,
+            1601,
+            92,
+            124
+          ]
+        },
+        {
+          "name": "base",
+          "file": "04-base.png",
+          "parent": "stone",
+          "origin": [
+            157,
+            379
+          ],
+          "pivot": [
+            88,
+            10
+          ],
+          "rect": [
+            595,
+            1741,
+            175,
+            87
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.enemy.mum",
+      "key": "mum",
+      "name": "Restless Mummy",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "wrap",
+          "file": "00-wrap.png",
+          "parent": null,
+          "origin": [
+            44,
+            14
+          ],
+          "pivot": [
+            196,
+            246
+          ],
+          "rect": [
+            4,
+            4,
+            346,
+            452
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "wrap",
+          "origin": [
+            173,
+            28
+          ],
+          "pivot": [
+            86,
+            92
+          ],
+          "rect": [
+            103,
+            1601,
+            157,
+            127
+          ]
+        },
+        {
+          "name": "blade",
+          "file": "02-blade.png",
+          "parent": "wrap",
+          "origin": [
+            72,
+            14
+          ],
+          "pivot": [
+            43,
+            154
+          ],
+          "rect": [
+            151,
+            1242,
+            106,
+            179
+          ]
+        },
+        {
+          "name": "band",
+          "file": "03-band.png",
+          "parent": "wrap",
+          "origin": [
+            115,
+            130
+          ],
+          "pivot": [
+            111,
+            0
+          ],
+          "rect": [
+            268,
+            1601,
+            135,
+            125
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "04-hand.png",
+          "parent": "wrap",
+          "origin": [
+            337,
+            161
+          ],
+          "pivot": [
+            4,
+            -7
+          ],
+          "rect": [
+            706,
+            1432,
+            99,
+            148
+          ]
+        },
+        {
+          "name": "footL",
+          "file": "05-footL.png",
+          "parent": "wrap",
+          "origin": [
+            93,
+            264
+          ],
+          "pivot": [
+            137,
+            10
+          ],
+          "rect": [
+            1253,
+            922,
+            129,
+            202
+          ]
+        },
+        {
+          "name": "footR",
+          "file": "06-footR.png",
+          "parent": "wrap",
+          "origin": [
+            279,
+            294
+          ],
+          "pivot": [
+            28,
+            -6
+          ],
+          "rect": [
+            628,
+            1242,
+            107,
+            171
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.enemy.cob",
+      "key": "cob",
+      "name": "Tomb Cobra",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            55,
+            14
+          ],
+          "pivot": [
+            185,
+            246
+          ],
+          "rect": [
+            1100,
+            4,
+            386,
+            450
+          ]
+        },
+        {
+          "name": "jaw",
+          "file": "01-jaw.png",
+          "parent": "body",
+          "origin": [
+            283,
+            72
+          ],
+          "pivot": [
+            34,
+            0
+          ],
+          "rect": [
+            1504,
+            1741,
+            116,
+            56
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "body",
+          "origin": [
+            206,
+            20
+          ],
+          "pivot": [
+            44,
+            76
+          ],
+          "rect": [
+            1318,
+            1741,
+            178,
+            76
+          ]
+        },
+        {
+          "name": "tongue",
+          "file": "03-tongue.png",
+          "parent": "body",
+          "origin": [
+            393,
+            91
+          ],
+          "pivot": [
+            -38,
+            0
+          ],
+          "rect": [
+            1628,
+            1741,
+            37,
+            44
+          ]
+        },
+        {
+          "name": "hood",
+          "file": "04-hood.png",
+          "parent": "body",
+          "origin": [
+            125,
+            41
+          ],
+          "pivot": [
+            158,
+            113
+          ],
+          "rect": [
+            1100,
+            922,
+            145,
+            223
+          ]
+        },
+        {
+          "name": "coil",
+          "file": "05-coil.png",
+          "parent": "body",
+          "origin": [
+            36,
+            304
+          ],
+          "pivot": [
+            262,
+            32
+          ],
+          "rect": [
+            1056,
+            1242,
+            407,
+            162
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.enemy.sha",
+      "key": "sha",
+      "name": "Jackal",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            18,
+            14
+          ],
+          "pivot": [
+            222,
+            246
+          ],
+          "rect": [
+            358,
+            4,
+            444,
+            452
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "body",
+          "origin": [
+            80,
+            14
+          ],
+          "pivot": [
+            78,
+            173
+          ],
+          "rect": [
+            1589,
+            922,
+            136,
+            189
+          ]
+        },
+        {
+          "name": "charm",
+          "file": "02-charm.png",
+          "parent": "body",
+          "origin": [
+            97,
+            191
+          ],
+          "pivot": [
+            37,
+            -9
+          ],
+          "rect": [
+            912,
+            1601,
+            68,
+            108
+          ]
+        },
+        {
+          "name": "cloth",
+          "file": "03-cloth.png",
+          "parent": "body",
+          "origin": [
+            231,
+            195
+          ],
+          "pivot": [
+            38,
+            16
+          ],
+          "rect": [
+            389,
+            1242,
+            77,
+            172
+          ]
+        },
+        {
+          "name": "tail",
+          "file": "04-tail.png",
+          "parent": "body",
+          "origin": [
+            346,
+            245
+          ],
+          "pivot": [
+            0,
+            0
+          ],
+          "rect": [
+            265,
+            1242,
+            116,
+            174
+          ]
+        },
+        {
+          "name": "front",
+          "file": "05-front.png",
+          "parent": "body",
+          "origin": [
+            30,
+            298
+          ],
+          "pivot": [
+            104,
+            -10
+          ],
+          "rect": [
+            743,
+            1242,
+            153,
+            168
+          ]
+        },
+        {
+          "name": "back",
+          "file": "06-back.png",
+          "parent": "body",
+          "origin": [
+            253,
+            308
+          ],
+          "pivot": [
+            59,
+            -20
+          ],
+          "rect": [
+            274,
+            1432,
+            164,
+            156
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.enemy.sob",
+      "key": "sob",
+      "name": "Crocodile Guard",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "gown",
+          "file": "00-gown.png",
+          "parent": null,
+          "origin": [
+            39,
+            14
+          ],
+          "pivot": [
+            201,
+            246
+          ],
+          "rect": [
+            4,
+            464,
+            393,
+            450
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "gown",
+          "origin": [
+            149,
+            18
+          ],
+          "pivot": [
+            91,
+            78
+          ],
+          "rect": [
+            4,
+            1741,
+            225,
+            98
+          ]
+        },
+        {
+          "name": "staff",
+          "file": "02-staff.png",
+          "parent": "gown",
+          "origin": [
+            48,
+            16
+          ],
+          "pivot": [
+            48,
+            147
+          ],
+          "rect": [
+            405,
+            464,
+            77,
+            450
+          ]
+        },
+        {
+          "name": "basket",
+          "file": "03-basket.png",
+          "parent": "gown",
+          "origin": [
+            327,
+            249
+          ],
+          "pivot": [
+            47,
+            39
+          ],
+          "rect": [
+            1471,
+            1242,
+            114,
+            162
+          ]
+        },
+        {
+          "name": "arm",
+          "file": "04-arm.png",
+          "parent": "gown",
+          "origin": [
+            293,
+            148
+          ],
+          "pivot": [
+            5,
+            6
+          ],
+          "rect": [
+            4,
+            1601,
+            91,
+            132
+          ]
+        },
+        {
+          "name": "footL",
+          "file": "05-footL.png",
+          "parent": "gown",
+          "origin": [
+            48,
+            360
+          ],
+          "pivot": [
+            120,
+            -29
+          ],
+          "rect": [
+            1196,
+            1601,
+            145,
+            106
+          ]
+        },
+        {
+          "name": "footR",
+          "file": "06-footR.png",
+          "parent": "gown",
+          "origin": [
+            254,
+            369
+          ],
+          "pivot": [
+            44,
+            -23
+          ],
+          "rect": [
+            237,
+            1741,
+            145,
+            95
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.boss.amm",
+      "key": "amm",
+      "name": "Devourer of Hearts",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            14,
+            24
+          ],
+          "pivot": [
+            226,
+            236
+          ],
+          "rect": [
+            950,
+            464,
+            452,
+            430
+          ]
+        },
+        {
+          "name": "jaw",
+          "file": "01-jaw.png",
+          "parent": "body",
+          "origin": [
+            41,
+            111
+          ],
+          "pivot": [
+            98,
+            4
+          ],
+          "rect": [
+            1187,
+            1741,
+            123,
+            77
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "body",
+          "origin": [
+            30,
+            32
+          ],
+          "pivot": [
+            128,
+            88
+          ],
+          "rect": [
+            390,
+            1741,
+            197,
+            92
+          ]
+        },
+        {
+          "name": "mane",
+          "file": "03-mane.png",
+          "parent": "body",
+          "origin": [
+            168,
+            48
+          ],
+          "pivot": [
+            43,
+            101
+          ],
+          "rect": [
+            756,
+            922,
+            173,
+            246
+          ]
+        },
+        {
+          "name": "pawL",
+          "file": "04-pawL.png",
+          "parent": "body",
+          "origin": [
+            20,
+            284
+          ],
+          "pivot": [
+            129,
+            -10
+          ],
+          "rect": [
+            904,
+            1242,
+            144,
+            165
+          ]
+        },
+        {
+          "name": "pawR",
+          "file": "05-pawR.png",
+          "parent": "body",
+          "origin": [
+            174,
+            302
+          ],
+          "pivot": [
+            90,
+            -24
+          ],
+          "rect": [
+            446,
+            1432,
+            144,
+            153
+          ]
+        },
+        {
+          "name": "rear",
+          "file": "06-rear.png",
+          "parent": "body",
+          "origin": [
+            326,
+            317
+          ],
+          "pivot": [
+            58,
+            -24
+          ],
+          "rect": [
+            411,
+            1601,
+            140,
+            125
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.boss.phr",
+      "key": "phr",
+      "name": "Nameless Pharaoh",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "tunic",
+          "file": "00-tunic.png",
+          "parent": null,
+          "origin": [
+            76,
+            14
+          ],
+          "pivot": [
+            164,
+            246
+          ],
+          "rect": [
+            810,
+            4,
+            282,
+            452
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "tunic",
+          "origin": [
+            183,
+            18
+          ],
+          "pivot": [
+            62,
+            116
+          ],
+          "rect": [
+            813,
+            1432,
+            109,
+            146
+          ]
+        },
+        {
+          "name": "staff",
+          "file": "02-staff.png",
+          "parent": "tunic",
+          "origin": [
+            77,
+            73
+          ],
+          "pivot": [
+            43,
+            129
+          ],
+          "rect": [
+            676,
+            922,
+            72,
+            274
+          ]
+        },
+        {
+          "name": "flail",
+          "file": "03-flail.png",
+          "parent": "tunic",
+          "origin": [
+            331,
+            85
+          ],
+          "pivot": [
+            19,
+            102
+          ],
+          "rect": [
+            598,
+            1432,
+            100,
+            152
+          ]
+        },
+        {
+          "name": "armL",
+          "file": "04-armL.png",
+          "parent": "tunic",
+          "origin": [
+            147,
+            144
+          ],
+          "pivot": [
+            74,
+            29
+          ],
+          "rect": [
+            988,
+            1601,
+            70,
+            107
+          ]
+        },
+        {
+          "name": "armR",
+          "file": "05-armR.png",
+          "parent": "tunic",
+          "origin": [
+            264,
+            138
+          ],
+          "pivot": [
+            14,
+            25
+          ],
+          "rect": [
+            1349,
+            1601,
+            86,
+            103
+          ]
+        },
+        {
+          "name": "capeL",
+          "file": "06-capeL.png",
+          "parent": "tunic",
+          "origin": [
+            31,
+            265
+          ],
+          "pivot": [
+            171,
+            -44
+          ],
+          "rect": [
+            1390,
+            922,
+            191,
+            201
+          ]
+        },
+        {
+          "name": "capeR",
+          "file": "07-capeR.png",
+          "parent": "tunic",
+          "origin": [
+            293,
+            230
+          ],
+          "pivot": [
+            38,
+            -4
+          ],
+          "rect": [
+            937,
+            922,
+            155,
+            233
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.boss.apo",
+      "key": "apo",
+      "name": "Apep",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "body",
+          "file": "00-body.png",
+          "parent": null,
+          "origin": [
+            14,
+            14
+          ],
+          "pivot": [
+            226,
+            246
+          ],
+          "rect": [
+            490,
+            464,
+            452,
+            443
+          ]
+        },
+        {
+          "name": "jaw",
+          "file": "01-jaw.png",
+          "parent": "body",
+          "origin": [
+            120,
+            67
+          ],
+          "pivot": [
+            67,
+            0
+          ],
+          "rect": [
+            921,
+            1741,
+            76,
+            84
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "body",
+          "origin": [
+            105,
+            17
+          ],
+          "pivot": [
+            159,
+            45
+          ],
+          "rect": [
+            1005,
+            1741,
+            174,
+            79
+          ]
+        },
+        {
+          "name": "rays",
+          "file": "03-rays.png",
+          "parent": "body",
+          "origin": [
+            22,
+            107
+          ],
+          "pivot": [
+            136,
+            -6
+          ],
+          "rect": [
+            474,
+            1242,
+            146,
+            172
+          ]
+        },
+        {
+          "name": "sun",
+          "file": "04-sun.png",
+          "parent": "body",
+          "origin": [
+            192,
+            135
+          ],
+          "pivot": [
+            67,
+            43
+          ],
+          "rect": [
+            778,
+            1741,
+            135,
+            87
+          ]
+        },
+        {
+          "name": "coil",
+          "file": "05-coil.png",
+          "parent": "body",
+          "origin": [
+            58,
+            326
+          ],
+          "pivot": [
+            153,
+            5
+          ],
+          "rect": [
+            1057,
+            1432,
+            407,
+            140
+          ]
+        },
+        {
+          "name": "bend",
+          "file": "06-bend.png",
+          "parent": "body",
+          "origin": [
+            326,
+            72
+          ],
+          "pivot": [
+            -14,
+            110
+          ],
+          "rect": [
+            4,
+            1242,
+            139,
+            182
+          ]
+        }
+      ]
+    }
+  ]
+}

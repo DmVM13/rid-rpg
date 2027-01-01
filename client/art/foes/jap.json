@@ -1,0 +1,1634 @@
+{
+  "file": "client/art/foes/jap-parts.webp",
+  "size": [
+    1792,
+    2121
+  ],
+  "cell": [
+    480,
+    480
+  ],
+  "figures": [
+    {
+      "id": "jap.enemy.hit",
+      "key": "hit",
+      "name": "Soul Light",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "layers": [
+        {
+          "name": "lantern",
+          "file": "00-lantern.png",
+          "parent": null,
+          "origin": [
+            57,
+            30
+          ],
+          "pivot": [
+            183,
+            230
+          ],
+          "rect": [
+            923,
+            464,
+            365,
+            436
+          ]
+        },
+        {
+          "name": "handle",
+          "file": "01-handle.png",
+          "parent": "lantern",
+          "origin": [
+            212,
+            14
+          ],
+          "pivot": [
+            33,
+            96
+          ],
+          "rect": [
+            540,
+            1887,
+            106,
+            116
+          ]
+        },
+        {
+          "name": "tassel",
+          "file": "02-tassel.png",
+          "parent": "lantern",
+          "origin": [
+            293,
+            61
+          ],
+          "pivot": [
+            5,
+            1
+          ],
+          "rect": [
+            614,
+            1357,
+            126,
+            182
+          ]
+        },
+        {
+          "name": "smoke",
+          "file": "03-smoke.png",
+          "parent": "lantern",
+          "origin": [
+            57,
+            30
+          ],
+          "pivot": [
+            97,
+            176
+          ],
+          "rect": [
+            1332,
+            913,
+            165,
+            211
+          ]
+        },
+        {
+          "name": "ember",
+          "file": "04-ember.png",
+          "parent": "lantern",
+          "origin": [
+            168,
+            168
+          ],
+          "pivot": [
+            53,
+            62
+          ],
+          "rect": [
+            4,
+            1887,
+            107,
+            125
+          ]
+        },
+        {
+          "name": "wisp",
+          "file": "05-wisp.png",
+          "parent": "lantern",
+          "origin": [
+            127,
+            307
+          ],
+          "pivot": [
+            84,
+            24
+          ],
+          "rect": [
+            1553,
+            1735,
+            226,
+            129
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.enemy.kap",
+      "key": "kap",
+      "name": "Kappa",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "shell",
+          "file": "00-shell.png",
+          "parent": null,
+          "origin": [
+            45,
+            14
+          ],
+          "pivot": [
+            195,
+            246
+          ],
+          "rect": [
+            1296,
+            464,
+            390,
+            436
+          ]
+        },
+        {
+          "name": "pool",
+          "file": "01-pool.png",
+          "parent": "shell",
+          "origin": [
+            96,
+            28
+          ],
+          "pivot": [
+            82,
+            49
+          ],
+          "rect": [
+            942,
+            2020,
+            155,
+            69
+          ]
+        },
+        {
+          "name": "beak",
+          "file": "02-beak.png",
+          "parent": "shell",
+          "origin": [
+            136,
+            148
+          ],
+          "pivot": [
+            70,
+            20
+          ],
+          "rect": [
+            1105,
+            2020,
+            86,
+            68
+          ]
+        },
+        {
+          "name": "head",
+          "file": "03-head.png",
+          "parent": "shell",
+          "origin": [
+            49,
+            25
+          ],
+          "pivot": [
+            191,
+            148
+          ],
+          "rect": [
+            4,
+            1560,
+            260,
+            167
+          ]
+        },
+        {
+          "name": "arm",
+          "file": "04-arm.png",
+          "parent": "shell",
+          "origin": [
+            51,
+            183
+          ],
+          "pivot": [
+            136,
+            57
+          ],
+          "rect": [
+            119,
+            1887,
+            108,
+            124
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "05-hand.png",
+          "parent": "shell",
+          "origin": [
+            129,
+            307
+          ],
+          "pivot": [
+            116,
+            -14
+          ],
+          "rect": [
+            467,
+            1560,
+            145,
+            159
+          ]
+        },
+        {
+          "name": "foot",
+          "file": "06-foot.png",
+          "parent": "shell",
+          "origin": [
+            288,
+            288
+          ],
+          "pivot": [
+            48,
+            5
+          ],
+          "rect": [
+            1459,
+            1560,
+            133,
+            146
+          ]
+        },
+        {
+          "name": "leg",
+          "file": "07-leg.png",
+          "parent": "shell",
+          "origin": [
+            84,
+            285
+          ],
+          "pivot": [
+            94,
+            13
+          ],
+          "rect": [
+            1012,
+            1560,
+            96,
+            149
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.enemy.yur",
+      "key": "yur",
+      "name": "Ghost",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "layers": [
+        {
+          "name": "robe",
+          "file": "00-robe.png",
+          "parent": null,
+          "origin": [
+            54,
+            14
+          ],
+          "pivot": [
+            186,
+            246
+          ],
+          "rect": [
+            4,
+            4,
+            371,
+            452
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "robe",
+          "origin": [
+            226,
+            21
+          ],
+          "pivot": [
+            67,
+            104
+          ],
+          "rect": [
+            235,
+            1887,
+            144,
+            124
+          ]
+        },
+        {
+          "name": "hair",
+          "file": "02-hair.png",
+          "parent": "robe",
+          "origin": [
+            73,
+            16
+          ],
+          "pivot": [
+            215,
+            61
+          ],
+          "rect": [
+            820,
+            1887,
+            178,
+            115
+          ]
+        },
+        {
+          "name": "letter",
+          "file": "03-letter.png",
+          "parent": "robe",
+          "origin": [
+            317,
+            130
+          ],
+          "pivot": [
+            33,
+            67
+          ],
+          "rect": [
+            564,
+            2020,
+            107,
+            77
+          ]
+        },
+        {
+          "name": "arms",
+          "file": "04-arms.png",
+          "parent": "robe",
+          "origin": [
+            268,
+            130
+          ],
+          "pivot": [
+            20,
+            57
+          ],
+          "rect": [
+            654,
+            1887,
+            158,
+            116
+          ]
+        },
+        {
+          "name": "box",
+          "file": "05-box.png",
+          "parent": "robe",
+          "origin": [
+            78,
+            119
+          ],
+          "pivot": [
+            143,
+            59
+          ],
+          "rect": [
+            1095,
+            1357,
+            144,
+            175
+          ]
+        },
+        {
+          "name": "mist",
+          "file": "06-mist.png",
+          "parent": "robe",
+          "origin": [
+            112,
+            317
+          ],
+          "pivot": [
+            152,
+            0
+          ],
+          "rect": [
+            940,
+            1735,
+            249,
+            139
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.enemy.ten",
+      "key": "ten",
+      "name": "Tengu",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "coat",
+          "file": "00-coat.png",
+          "parent": null,
+          "origin": [
+            14,
+            22
+          ],
+          "pivot": [
+            226,
+            238
+          ],
+          "rect": [
+            4,
+            913,
+            438,
+            436
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "coat",
+          "origin": [
+            168,
+            22
+          ],
+          "pivot": [
+            91,
+            112
+          ],
+          "rect": [
+            1286,
+            1560,
+            165,
+            147
+          ]
+        },
+        {
+          "name": "wingL",
+          "file": "02-wingL.png",
+          "parent": "coat",
+          "origin": [
+            20,
+            37
+          ],
+          "pivot": [
+            153,
+            117
+          ],
+          "rect": [
+            450,
+            913,
+            154,
+            291
+          ]
+        },
+        {
+          "name": "wingR",
+          "file": "03-wingR.png",
+          "parent": "coat",
+          "origin": [
+            298,
+            23
+          ],
+          "pivot": [
+            9,
+            111
+          ],
+          "rect": [
+            612,
+            913,
+            150,
+            261
+          ]
+        },
+        {
+          "name": "sword",
+          "file": "04-sword.png",
+          "parent": "coat",
+          "origin": [
+            16,
+            255
+          ],
+          "pivot": [
+            99,
+            19
+          ],
+          "rect": [
+            948,
+            1357,
+            139,
+            177
+          ]
+        },
+        {
+          "name": "hand",
+          "file": "05-hand.png",
+          "parent": "coat",
+          "origin": [
+            394,
+            215
+          ],
+          "pivot": [
+            -53,
+            -9
+          ],
+          "rect": [
+            1199,
+            2020,
+            72,
+            68
+          ]
+        },
+        {
+          "name": "bootL",
+          "file": "06-bootL.png",
+          "parent": "coat",
+          "origin": [
+            70,
+            344
+          ],
+          "pivot": [
+            136,
+            -37
+          ],
+          "rect": [
+            1006,
+            1887,
+            142,
+            114
+          ]
+        },
+        {
+          "name": "bootR",
+          "file": "07-bootR.png",
+          "parent": "coat",
+          "origin": [
+            297,
+            332
+          ],
+          "pivot": [
+            39,
+            -25
+          ],
+          "rect": [
+            1156,
+            1887,
+            137,
+            105
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.enemy.tsu",
+      "key": "tsu",
+      "name": "Earth Spider",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "layers": [
+        {
+          "name": "abdomen",
+          "file": "00-abdomen.png",
+          "parent": null,
+          "origin": [
+            14,
+            20
+          ],
+          "pivot": [
+            226,
+            240
+          ],
+          "rect": [
+            463,
+            464,
+            452,
+            439
+          ]
+        },
+        {
+          "name": "jaw",
+          "file": "01-jaw.png",
+          "parent": "abdomen",
+          "origin": [
+            185,
+            284
+          ],
+          "pivot": [
+            55,
+            9
+          ],
+          "rect": [
+            679,
+            2020,
+            114,
+            76
+          ]
+        },
+        {
+          "name": "head",
+          "file": "02-head.png",
+          "parent": "abdomen",
+          "origin": [
+            168,
+            173
+          ],
+          "pivot": [
+            72,
+            29
+          ],
+          "rect": [
+            387,
+            1887,
+            145,
+            123
+          ]
+        },
+        {
+          "name": "hindL",
+          "file": "03-hindL.png",
+          "parent": "abdomen",
+          "origin": [
+            27,
+            92
+          ],
+          "pivot": [
+            155,
+            81
+          ],
+          "rect": [
+            4,
+            1735,
+            152,
+            144
+          ]
+        },
+        {
+          "name": "hindR",
+          "file": "04-hindR.png",
+          "parent": "abdomen",
+          "origin": [
+            307,
+            86
+          ],
+          "pivot": [
+            0,
+            92
+          ],
+          "rect": [
+            1600,
+            1560,
+            157,
+            145
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "05-legL.png",
+          "parent": "abdomen",
+          "origin": [
+            24,
+            213
+          ],
+          "pivot": [
+            149,
+            22
+          ],
+          "rect": [
+            4,
+            1357,
+            107,
+            195
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "06-legR.png",
+          "parent": "abdomen",
+          "origin": [
+            365,
+            211
+          ],
+          "pivot": [
+            -39,
+            24
+          ],
+          "rect": [
+            119,
+            1357,
+            94,
+            190
+          ]
+        },
+        {
+          "name": "foreL",
+          "file": "07-foreL.png",
+          "parent": "abdomen",
+          "origin": [
+            130,
+            221
+          ],
+          "pivot": [
+            72,
+            43
+          ],
+          "rect": [
+            397,
+            1560,
+            62,
+            161
+          ]
+        },
+        {
+          "name": "foreR",
+          "file": "08-foreR.png",
+          "parent": "abdomen",
+          "origin": [
+            289,
+            231
+          ],
+          "pivot": [
+            -1,
+            33
+          ],
+          "rect": [
+            1079,
+            913,
+            91,
+            217
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.enemy.oni",
+      "key": "oni",
+      "name": "Oni",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "layers": [
+        {
+          "name": "chest",
+          "file": "00-chest.png",
+          "parent": null,
+          "origin": [
+            17,
+            14
+          ],
+          "pivot": [
+            223,
+            246
+          ],
+          "rect": [
+            383,
+            4,
+            411,
+            452
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "chest",
+          "origin": [
+            120,
+            14
+          ],
+          "pivot": [
+            115,
+            125
+          ],
+          "rect": [
+            839,
+            1560,
+            165,
+            150
+          ]
+        },
+        {
+          "name": "bag",
+          "file": "02-bag.png",
+          "parent": "chest",
+          "origin": [
+            317,
+            177
+          ],
+          "pivot": [
+            81,
+            5
+          ],
+          "rect": [
+            1178,
+            913,
+            146,
+            212
+          ]
+        },
+        {
+          "name": "fist",
+          "file": "03-fist.png",
+          "parent": "chest",
+          "origin": [
+            350,
+            110
+          ],
+          "pivot": [
+            24,
+            39
+          ],
+          "rect": [
+            470,
+            2020,
+            86,
+            83
+          ]
+        },
+        {
+          "name": "arm",
+          "file": "04-arm.png",
+          "parent": "chest",
+          "origin": [
+            21,
+            164
+          ],
+          "pivot": [
+            133,
+            4
+          ],
+          "rect": [
+            899,
+            913,
+            172,
+            221
+          ]
+        },
+        {
+          "name": "footL",
+          "file": "05-footL.png",
+          "parent": "chest",
+          "origin": [
+            82,
+            317
+          ],
+          "pivot": [
+            144,
+            -19
+          ],
+          "rect": [
+            1116,
+            1560,
+            162,
+            149
+          ]
+        },
+        {
+          "name": "footR",
+          "file": "06-footR.png",
+          "parent": "chest",
+          "origin": [
+            256,
+            303
+          ],
+          "pivot": [
+            32,
+            -1
+          ],
+          "rect": [
+            1329,
+            1735,
+            104,
+            136
+          ]
+        },
+        {
+          "name": "beans",
+          "file": "07-beans.png",
+          "parent": "chest",
+          "origin": [
+            376,
+            388
+          ],
+          "pivot": [
+            13,
+            -38
+          ],
+          "rect": [
+            1279,
+            2020,
+            55,
+            60
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.boss.kit",
+      "key": "kit",
+      "name": "Nine-Tailed Fox",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ],
+      "layers": [
+        {
+          "name": "chest",
+          "file": "00-chest.png",
+          "parent": null,
+          "origin": [
+            14,
+            20
+          ],
+          "pivot": [
+            226,
+            240
+          ],
+          "rect": [
+            4,
+            464,
+            451,
+            441
+          ]
+        },
+        {
+          "name": "head",
+          "file": "01-head.png",
+          "parent": "chest",
+          "origin": [
+            67,
+            153
+          ],
+          "pivot": [
+            135,
+            106
+          ],
+          "rect": [
+            1588,
+            913,
+            165,
+            203
+          ]
+        },
+        {
+          "name": "paw",
+          "file": "02-paw.png",
+          "parent": "chest",
+          "origin": [
+            121,
+            329
+          ],
+          "pivot": [
+            124,
+            -41
+          ],
+          "rect": [
+            1441,
+            1735,
+            104,
+            132
+          ]
+        },
+        {
+          "name": "leg",
+          "file": "03-leg.png",
+          "parent": "chest",
+          "origin": [
+            278,
+            350
+          ],
+          "pivot": [
+            24,
+            -28
+          ],
+          "rect": [
+            4,
+            2020,
+            97,
+            97
+          ]
+        },
+        {
+          "name": "tail1",
+          "file": "04-tail1.png",
+          "parent": "chest",
+          "origin": [
+            26,
+            106
+          ],
+          "pivot": [
+            190,
+            163
+          ],
+          "rect": [
+            434,
+            1735,
+            133,
+            142
+          ]
+        },
+        {
+          "name": "tail2",
+          "file": "05-tail2.png",
+          "parent": "chest",
+          "origin": [
+            115,
+            39
+          ],
+          "pivot": [
+            125,
+            201
+          ],
+          "rect": [
+            575,
+            1735,
+            145,
+            141
+          ]
+        },
+        {
+          "name": "tail3",
+          "file": "06-tail3.png",
+          "parent": "chest",
+          "origin": [
+            231,
+            19
+          ],
+          "pivot": [
+            9,
+            216
+          ],
+          "rect": [
+            221,
+            1357,
+            124,
+            189
+          ]
+        },
+        {
+          "name": "tail4",
+          "file": "07-tail4.png",
+          "parent": "chest",
+          "origin": [
+            320,
+            82
+          ],
+          "pivot": [
+            -51,
+            153
+          ],
+          "rect": [
+            460,
+            1357,
+            146,
+            183
+          ]
+        },
+        {
+          "name": "tail5",
+          "file": "08-tail5.png",
+          "parent": "chest",
+          "origin": [
+            312,
+            228
+          ],
+          "pivot": [
+            -24,
+            31
+          ],
+          "rect": [
+            1301,
+            1887,
+            154,
+            104
+          ]
+        },
+        {
+          "name": "tail6",
+          "file": "09-tail6.png",
+          "parent": "chest",
+          "origin": [
+            303,
+            311
+          ],
+          "pivot": [
+            -5,
+            -9
+          ],
+          "rect": [
+            1463,
+            1887,
+            141,
+            102
+          ]
+        },
+        {
+          "name": "tail7",
+          "file": "10-tail7.png",
+          "parent": "chest",
+          "origin": [
+            14,
+            243
+          ],
+          "pivot": [
+            188,
+            35
+          ],
+          "rect": [
+            728,
+            1735,
+            100,
+            141
+          ]
+        },
+        {
+          "name": "tail8",
+          "file": "11-tail8.png",
+          "parent": "chest",
+          "origin": [
+            72,
+            346
+          ],
+          "pivot": [
+            106,
+            -63
+          ],
+          "rect": [
+            878,
+            2020,
+            56,
+            70
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.boss.gas",
+      "key": "gas",
+      "name": "Bone Giant",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "layers": [
+        {
+          "name": "ribs",
+          "file": "00-ribs.png",
+          "parent": null,
+          "origin": [
+            28,
+            14
+          ],
+          "pivot": [
+            212,
+            246
+          ],
+          "rect": [
+            802,
+            4,
+            376,
+            450
+          ]
+        },
+        {
+          "name": "jaw",
+          "file": "01-jaw.png",
+          "parent": "ribs",
+          "origin": [
+            264,
+            87
+          ],
+          "pivot": [
+            29,
+            9
+          ],
+          "rect": [
+            801,
+            2020,
+            69,
+            75
+          ]
+        },
+        {
+          "name": "skull",
+          "file": "02-skull.png",
+          "parent": "ribs",
+          "origin": [
+            254,
+            14
+          ],
+          "pivot": [
+            15,
+            82
+          ],
+          "rect": [
+            1612,
+            1887,
+            105,
+            101
+          ]
+        },
+        {
+          "name": "armL",
+          "file": "03-armL.png",
+          "parent": "ribs",
+          "origin": [
+            48,
+            36
+          ],
+          "pivot": [
+            106,
+            36
+          ],
+          "rect": [
+            770,
+            913,
+            121,
+            224
+          ]
+        },
+        {
+          "name": "armR",
+          "file": "04-armR.png",
+          "parent": "ribs",
+          "origin": [
+            322,
+            123
+          ],
+          "pivot": [
+            -5,
+            2
+          ],
+          "rect": [
+            1505,
+            913,
+            75,
+            208
+          ]
+        },
+        {
+          "name": "fingersL",
+          "file": "05-fingersL.png",
+          "parent": "ribs",
+          "origin": [
+            82,
+            288
+          ],
+          "pivot": [
+            76,
+            38
+          ],
+          "rect": [
+            748,
+            1357,
+            192,
+            178
+          ]
+        },
+        {
+          "name": "fingersR",
+          "file": "06-fingersR.png",
+          "parent": "ribs",
+          "origin": [
+            325,
+            284
+          ],
+          "pivot": [
+            64,
+            23
+          ],
+          "rect": [
+            164,
+            1735,
+            130,
+            143
+          ]
+        },
+        {
+          "name": "legL",
+          "file": "07-legL.png",
+          "parent": "ribs",
+          "origin": [
+            25,
+            236
+          ],
+          "pivot": [
+            124,
+            14
+          ],
+          "rect": [
+            620,
+            1560,
+            95,
+            158
+          ]
+        },
+        {
+          "name": "legR",
+          "file": "08-legR.png",
+          "parent": "ribs",
+          "origin": [
+            208,
+            183
+          ],
+          "pivot": [
+            3,
+            81
+          ],
+          "rect": [
+            353,
+            1357,
+            99,
+            188
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.boss.oro",
+      "key": "oro",
+      "name": "Yamata no Orochi",
+      "draw": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "layers": [
+        {
+          "name": "coil",
+          "file": "00-coil.png",
+          "parent": null,
+          "origin": [
+            21,
+            14
+          ],
+          "pivot": [
+            219,
+            246
+          ],
+          "rect": [
+            1186,
+            4,
+            440,
+            449
+          ]
+        },
+        {
+          "name": "neck1",
+          "file": "01-neck1.png",
+          "parent": "coil",
+          "origin": [
+            24,
+            26
+          ],
+          "pivot": [
+            62,
+            180
+          ],
+          "rect": [
+            272,
+            1560,
+            117,
+            167
+          ]
+        },
+        {
+          "name": "neck2",
+          "file": "02-neck2.png",
+          "parent": "coil",
+          "origin": [
+            135,
+            25
+          ],
+          "pivot": [
+            38,
+            177
+          ],
+          "rect": [
+            1377,
+            1357,
+            101,
+            168
+          ]
+        },
+        {
+          "name": "neck3",
+          "file": "03-neck3.png",
+          "parent": "coil",
+          "origin": [
+            233,
+            25
+          ],
+          "pivot": [
+            60,
+            181
+          ],
+          "rect": [
+            1486,
+            1357,
+            105,
+            168
+          ]
+        },
+        {
+          "name": "neck4",
+          "file": "04-neck4.png",
+          "parent": "coil",
+          "origin": [
+            334,
+            22
+          ],
+          "pivot": [
+            50,
+            180
+          ],
+          "rect": [
+            1247,
+            1357,
+            122,
+            171
+          ]
+        },
+        {
+          "name": "neck5",
+          "file": "05-neck5.png",
+          "parent": "coil",
+          "origin": [
+            18,
+            176
+          ],
+          "pivot": [
+            97,
+            136
+          ],
+          "rect": [
+            1197,
+            1735,
+            124,
+            137
+          ]
+        },
+        {
+          "name": "neck6",
+          "file": "06-neck6.png",
+          "parent": "coil",
+          "origin": [
+            132,
+            177
+          ],
+          "pivot": [
+            60,
+            140
+          ],
+          "rect": [
+            836,
+            1735,
+            96,
+            141
+          ]
+        },
+        {
+          "name": "neck7",
+          "file": "07-neck7.png",
+          "parent": "coil",
+          "origin": [
+            224,
+            172
+          ],
+          "pivot": [
+            35,
+            145
+          ],
+          "rect": [
+            723,
+            1560,
+            108,
+            151
+          ]
+        },
+        {
+          "name": "neck8",
+          "file": "08-neck8.png",
+          "parent": "coil",
+          "origin": [
+            328,
+            175
+          ],
+          "pivot": [
+            32,
+            132
+          ],
+          "rect": [
+            302,
+            1735,
+            124,
+            143
+          ]
+        },
+        {
+          "name": "loop",
+          "file": "09-loop.png",
+          "parent": "coil",
+          "origin": [
+            55,
+            369
+          ],
+          "pivot": [
+            214,
+            10
+          ],
+          "rect": [
+            109,
+            2020,
+            353,
+            97
+          ]
+        }
+      ]
+    }
+  ]
+}
