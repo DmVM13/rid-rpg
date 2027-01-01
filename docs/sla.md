@@ -20,13 +20,28 @@ Tap the entry’s rhythm on the gate. The same latch is warm in another age. In 
 
 Artisan — **Hnat**. Local material — Willow. Buy Joiner’s Sabre for 48, Watch Coat for 42 and Copper Ring for 36. [Upgrades](economy.md).
 
+- **Two Ovens** — Motria takes bread orders by name. After III the apron does it.
+- **Pitch Town** — Hnat lets you tap the grip. An answer comes a note lower.
+- **Fordmarket** — Empty coats go to auction. Darka withdraws each one identified by a button.
+- **Bellmakers** — Restore the bells’ old tuning by reading rope burns on the ringers’ hands.
+- **Pile Island** — The rota at first shows only dawn. In V every hour has a name.
+
+**Town III special · Pitch Candle** — 22. Reveals a safe path across the bog. After meeting the doe it also lights animal tracks.
+
+**Town IV charm · The Deaf Ringer’s Earring** — 38. Hnat lifts a brass ring on a nail. “Just the one? I keep the other at work.”
+
+Once per battle. After your first ancestor call, reduce the next incoming hit by **6 → 9 → 12**.
+
+- **+1 · Two Ovens, era I**. Set the Pitch Candle on the oven ledge. Its flame dips each time the ringer pulls the silent rope.
+- **+2 · Bellmakers, era IV**. Hnat’s great-grandchildren prise its twin from the clapper. “He could hear Mother calling after all.”
+
 ### Five generations
 
 Ostap → Mariana → Ustym → Varvara → Levko
 
 #### I. Ostap · A Door for Mother
 
-*Two Ovens*
+*Two Ovens* · Opponent — Karpo Ocheret, the Undead Captain
 
 > Your mother comes home with two loaves under each arm, her crooked little finger white with flour. She knocks twice with her elbow and you let her in. At dusk something in a dead man’s coat knocks twice at the ford. You draw your sabre.
 
@@ -38,7 +53,7 @@ Ostap → Mariana → Ustym → Varvara → Levko
 
 #### II. Mariana · The Thumb
 
-*Pitch Town*
+*Pitch Town* · Opponent — The Forest Herdsman
 
 > You inherit a sabre and a handspan of somebody else’s dream. The stone above your face won’t let you sit up any further. In the morning a forest maiden takes your sword hand and picks out a splinter with her teeth.
 
@@ -50,7 +65,7 @@ Yarema cuts an apple into thirds. You eat your share on the way. Your father’s
 
 #### III. Ustym · The Price of a Loaf
 
-*Fordmarket*
+*Fordmarket* · Opponent — Karpo Ocheret, the Undead Captain
 
 > A drowned man points over his shoulder. An apron is taking bread out of an oven. You ask at every house whose apron it is. Everyone knows the price of a loaf.
 
@@ -62,7 +77,7 @@ Yarema cuts an apple into thirds. You eat your share on the way. Your father’s
 
 #### IV. Varvara · The Missing Verse
 
-*Bellmakers*
+*Bellmakers* · Opponent — The Forest Herdsman
 
 > The bell starts to swing as you sit down to supper. By the time it swings back, the dishes are done and the stars are out. You hear nothing. Four verses vanish from the watch song.
 

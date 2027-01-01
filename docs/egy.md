@@ -20,13 +20,28 @@ Shift a knot on the towrope to moor in another year. Hold the papyrus to sunligh
 
 Artisan — **Bek**. Local material — Flax. Buy Watch Khopesh for 48, Linen Vest for 42 and Faience Eye for 36. [Upgrades](economy.md).
 
+- **West Quay** — Pay with a story. Land where it ended.
+- **Reed Court** — Bek cuts reed gauges for the night flood.
+- **Potters’ Town** — Buy a clay servant a day off.
+- **City of Scales** — Empty scales tell the truth again after III.
+- **East Gate** — Stalls open an hour late on the birdless dawn.
+
+**Town III special · Wax Duck** — 22. Floats to a hidden landing. After Senu’s return it can tow a parcel.
+
+**Town IV charm · Reed Cubit** — 38. Bek sells a broken gauge. The river reaches the break every night.
+
+Once per battle. The first attack into an opening blocks this much of the next enemy hit **5 → 8 → 11**.
+
+- **+1 · West Quay, era I**. Release the Wax Duck at the landing. Its beak strikes an invisible step.
+- **+2 · City of Scales, era IV**. The two halves of the gauge balance on the scales. Together they measure the doorstep of Bek’s flooded house.
+
 ### Five generations
 
 Hori → Merit → Nebamun → Tia → Senmut
 
 #### I. Hori · Two Lines
 
-*West Quay*
+*West Quay* · Opponent — Devourer of Hearts
 
 > A heart is weighed once. Today the pan stays down even when empty. You record the weight of nothing.
 
@@ -38,7 +53,7 @@ Hori → Merit → Nebamun → Tia → Senmut
 
 #### II. Merit · Brush
 
-*Reed Court*
+*Reed Court* · Opponent — Nameless Pharaoh
 
 > You dream of clay hands. A shabti pulls beside you. When the rope bites he takes your place.
 
@@ -50,7 +65,7 @@ Hori → Merit → Nebamun → Tia → Senmut
 
 #### III. Nebamun · Seventh Hour
 
-*Potters’ Town*
+*Potters’ Town* · Opponent — Devourer of Hearts
 
 > Apep turns from the sun and points back with his tail. A whole landing is gone. The crew split the pay one fewer way without complaint.
 
@@ -62,7 +77,7 @@ Herefhaf drops his oar. “There’s a wake from a boat that was never here.”
 
 #### IV. Tia · Eleven
 
-*City of Scales*
+*City of Scales* · Opponent — Nameless Pharaoh
 
 > The papyrus counts eleven hours. A bird opens its beak without singing. Ink runs uphill out of your name.
 

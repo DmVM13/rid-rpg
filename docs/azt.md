@@ -20,13 +20,28 @@ Find a sole painting and step barefoot into it. Watch the old procession from th
 
 Artisan — **Nenetl**. Local material — Obsidian. Buy Macuahuitl for 48, Quilted Armour for 42 and Feather Badge for 36. [Upgrades](economy.md).
 
+- **Sandal Market** — A second market the size of two dog paws lies under the stall.
+- **Water Garden** — Nenetl sorts feathers by the garden to keep their true colours.
+- **House of Paint** — Painters add carriers to old margins and reveal new entrances.
+- **Ember Square** — Keepers barter sparks for dry fuel, especially in rain.
+- **High Terrace** — Count every shadow in the procession to find a mismatch.
+
+**Town III special · Agave Spool** — 22. Mends one rope crossing. Once the maker appears it can bind both books.
+
+**Town IV charm · A Sandal the Size of a Palm** — 38. Nenetl has one sandal for sale. There are four pads on the sole.
+
+Once per battle. Add damage to the first physical hit after a spell **4 → 7 → 10**.
+
+- **+1 · Sandal Market, era I**. Run a thread from the Agave Spool under the cobbler’s bench. A bill for three more sandals comes back.
+- **+2 · Ember Square, era IV**. An old dog sleeps by the fire. He wore out the rest walking the cobbler home after the night shift.
+
 ### Five generations
 
 Cuauhtli → Xochitl → Mixtli → Citlali → Tonau
 
 #### I. Cuauhtli · Burnt Heel
 
-*Sandal Market*
+*Sandal Market* · Opponent — Lord of Mictlan
 
 > The fifth sun dims. A painted bat dives into the flame again and again. You cup a hand over the lamp.
 
@@ -38,7 +53,7 @@ Cuauhtli → Xochitl → Mixtli → Citlali → Tonau
 
 #### II. Xochitl · Workshop
 
-*Water Garden*
+*Water Garden* · Opponent — Obsidian Butterfly
 
 > You sew sandals in your sleep. A jaguar lets you rest your aching feet against his flank. At dawn thread clings to his whiskers.
 
@@ -50,7 +65,7 @@ Cuauhtli → Xochitl → Mixtli → Citlali → Tonau
 
 #### III. Mixtli · Empty Stall
 
-*House of Paint*
+*House of Paint* · Opponent — Lord of Mictlan
 
 > Star beings sit on the steps and point back. A workshop-sized hole hangs in the sky. Nobody knows why the market keeps a stall vacant.
 
@@ -62,7 +77,7 @@ The dog lies underneath. “I’ll wait. I’m good at it.”
 
 #### IV. Citlali · Smoke
 
-*Ember Square*
+*Ember Square* · Opponent — Obsidian Butterfly
 
 > Hot wood. Stinging smoke. No fire, no rasp, no song to bring the carriers up.
 

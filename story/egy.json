@@ -135,6 +135,43 @@
     "Best weakness reward",
     "Timing dependent."
   ],
+  "landmarks": [
+    "Pay with a story. Land where it ended.",
+    "Bek cuts reed gauges for the night flood.",
+    "Buy a clay servant a day off.",
+    "Empty scales tell the truth again after III.",
+    "Stalls open an hour late on the birdless dawn."
+  ],
+  "special": {
+    "town": 3,
+    "price": 22,
+    "name": "Wax Duck",
+    "use": "Floats to a hidden landing. After Senu’s return it can tow a parcel."
+  },
+  "commission": {
+    "name": "Reed Cubit",
+    "town": 4,
+    "price": 38,
+    "pitch": "Bek sells a broken gauge. The river reaches the break every night.",
+    "effect": "The first attack into an opening blocks this much of the next enemy hit",
+    "values": [
+      5,
+      8,
+      11
+    ],
+    "trail": [
+      {
+        "town": 1,
+        "era": 1,
+        "scene": "Release the Wax Duck at the landing. Its beak strikes an invisible step."
+      },
+      {
+        "town": 4,
+        "era": 4,
+        "scene": "The two halves of the gauge balance on the scales. Together they measure the doorstep of Bek’s flooded house."
+      }
+    ]
+  },
   "clans": [
     {
       "name": "Embalmers",

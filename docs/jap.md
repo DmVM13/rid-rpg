@@ -20,13 +20,28 @@ Wet a scroll fold and cross the reflected bridge. Wait for rain inside a memory.
 
 Artisan — **Ren**. Local material — Lacquer. Buy Crossing Blade for 48, Laced Scales for 42 and Silk Knot for 36. [Upgrades](economy.md).
 
+- **Lantern Town** — Lanterns need receipts. Shadows don’t.
+- **Lower Baths** — Ren checks temper lines in the steam on Thursdays.
+- **Tengu Port** — The wall lists boats the port denies owning.
+- **Seal Court** — A second seal requires naming a replacement.
+- **Six Planks** — Spare boards rebuild vanished homes.
+
+**Town III special · Rain Paper** — 22. Shows a reverse inscription. After Kudan’s prophecy the drawing survives dry weather.
+
+**Town IV charm · Shadow Receipt** — 38. Ren has a receipt for a shadow. The collection date is tomorrow.
+
+Once per battle. Add damage to the first spell cast directly after guarding **5 → 8 → 11**.
+
+- **+1 · Lantern Town, era I**. Press Rain Paper against it by the first lantern. A little paw print develops on the back.
+- **+2 · Seal Court, era IV**. The court finds a second receipt. A fox paid for the upkeep of your shadow all these years so she would have a playmate.
+
 ### Five generations
 
 Kenji → Ayame → Taro → Yuki → Haruto
 
 #### I. Kenji · One Extra Light
 
-*Lantern Town*
+*Lantern Town* · Opponent — Nine-Tailed Fox
 
 > A hundred lanterns bow. One more goes out. The bridge grows.
 
@@ -38,7 +53,7 @@ Kenji → Ayame → Taro → Yuki → Haruto
 
 #### II. Ayame · Address
 
-*Lower Baths*
+*Lower Baths* · Opponent — Bone Giant
 
 > You dream of carrying your shadow on a pole. A kappa offers to swap. From his end you see both banks.
 
@@ -50,7 +65,7 @@ Kenji → Ayame → Taro → Yuki → Haruto
 
 #### III. Taro · Ten Vacancies
 
-*Tengu Port*
+*Tengu Port* · Opponent — Nine-Tailed Fox
 
 > Ninety lights tonight. A tengu points back to ten jetties. The town insists there have never been boats.
 
@@ -62,7 +77,7 @@ Kenji → Ayame → Taro → Yuki → Haruto
 
 #### IV. Yuki · The Calf’s Words
 
-*Seal Court*
+*Seal Court* · Opponent — Bone Giant
 
 > The bell is struck 108 times. You hear 107. Tuesday vanishes from the page.
 

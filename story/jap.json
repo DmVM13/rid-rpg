@@ -135,6 +135,43 @@
     "Powerful counter",
     "Casting after guarding forfeits the strike bonus."
   ],
+  "landmarks": [
+    "Lanterns need receipts. Shadows don’t.",
+    "Ren checks temper lines in the steam on Thursdays.",
+    "The wall lists boats the port denies owning.",
+    "A second seal requires naming a replacement.",
+    "Spare boards rebuild vanished homes."
+  ],
+  "special": {
+    "town": 3,
+    "price": 22,
+    "name": "Rain Paper",
+    "use": "Shows a reverse inscription. After Kudan’s prophecy the drawing survives dry weather."
+  },
+  "commission": {
+    "name": "Shadow Receipt",
+    "town": 4,
+    "price": 38,
+    "pitch": "Ren has a receipt for a shadow. The collection date is tomorrow.",
+    "effect": "Add damage to the first spell cast directly after guarding",
+    "values": [
+      5,
+      8,
+      11
+    ],
+    "trail": [
+      {
+        "town": 1,
+        "era": 1,
+        "scene": "Press Rain Paper against it by the first lantern. A little paw print develops on the back."
+      },
+      {
+        "town": 4,
+        "era": 4,
+        "scene": "The court finds a second receipt. A fox paid for the upkeep of your shadow all these years so she would have a playmate."
+      }
+    ]
+  },
   "clans": [
     {
       "name": "Swordsmiths",

@@ -20,13 +20,28 @@ Turn a chair to the storyteller whose age you want. Begin where the audience usu
 
 Artisan — **Deirdre**. Local material — Yew. Buy Thorn Staff for 48, Yew Shield for 42 and Guest Brooch for 36. [Upgrades](economy.md).
 
+- **Guest Hall** — The inn has issued tokens for centuries and accepted none back.
+- **Thorn Gate** — Deirdre matches shields to families by sound.
+- **Town of Mourners** — Buy time to finish one last conversation.
+- **Bards’ Village** — Bards accept embarrassing truths and return the money.
+- **High Table** — After breakfast each guest can give a chair away.
+
+**Town III special · Guest Spoon** — 22. Lodge a companion safely. After the hearing invite a stranger too.
+
+**Town IV charm · The Last Guest’s Token** — 38. Deirdre sells a token with a tooth hole. The inn tested it for gold three times.
+
+Once per battle. When the guest first takes your healing, reduce the next enemy hit by **6 → 9 → 12**.
+
+- **+1 · Guest Hall, era I**. Tap the empty cup with the Guest Spoon. Someone under the table asks for a refill.
+- **+2 · Bards’ Village, era IV**. The bard recognises his bite. He was the inn’s first guest and is still waiting for the host to sit down to eat.
+
 ### Five generations
 
 Fintan → Niamh → Conall → Shiva → Oisin
 
 #### I. Fintan · The Claim
 
-*Guest Hall*
+*Guest Hall* · Opponent — Dullahan
 
 > A headless rider delivers a complaint. The guests demand breakfast. Supper was nine hundred years ago.
 
@@ -38,7 +53,7 @@ Fintan → Niamh → Conall → Shiva → Oisin
 
 #### II. Niamh · The King’s Morning
 
-*Thorn Gate*
+*Thorn Gate* · Opponent — Thorn King
 
 > You dream nobody can rise from supper. Three redcaps hide below the bench. One slips dry hay under your feet.
 
@@ -50,7 +65,7 @@ Fintan → Niamh → Conall → Shiva → Oisin
 
 #### III. Conall · Unwept
 
-*Town of Mourners*
+*Town of Mourners* · Opponent — Dullahan
 
 > A banshee points back to the chair your sister used. The household wonders why you address the furniture.
 
@@ -62,7 +77,7 @@ Tuan recalls her laughing at a spilled cup. Then he asks why there are two.
 
 #### IV. Shiva · Borrowed Skin
 
-*Bards’ Village*
+*Bards’ Village* · Opponent — Thorn King
 
 > A life between boar and bird falls out of Tuan’s song. Your wrist stops hurting. The curve stays.
 

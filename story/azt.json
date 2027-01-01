@@ -135,6 +135,43 @@
     "Recovery through offence",
     "No recovery on guard."
   ],
+  "landmarks": [
+    "A second market the size of two dog paws lies under the stall.",
+    "Nenetl sorts feathers by the garden to keep their true colours.",
+    "Painters add carriers to old margins and reveal new entrances.",
+    "Keepers barter sparks for dry fuel, especially in rain.",
+    "Count every shadow in the procession to find a mismatch."
+  ],
+  "special": {
+    "town": 3,
+    "price": 22,
+    "name": "Agave Spool",
+    "use": "Mends one rope crossing. Once the maker appears it can bind both books."
+  },
+  "commission": {
+    "name": "A Sandal the Size of a Palm",
+    "town": 4,
+    "price": 38,
+    "pitch": "Nenetl has one sandal for sale. There are four pads on the sole.",
+    "effect": "Add damage to the first physical hit after a spell",
+    "values": [
+      4,
+      7,
+      10
+    ],
+    "trail": [
+      {
+        "town": 1,
+        "era": 1,
+        "scene": "Run a thread from the Agave Spool under the cobbler’s bench. A bill for three more sandals comes back."
+      },
+      {
+        "town": 4,
+        "era": 4,
+        "scene": "An old dog sleeps by the fire. He wore out the rest walking the cobbler home after the night shift."
+      }
+    ]
+  },
   "clans": [
     {
       "name": "Eagle Catchers",

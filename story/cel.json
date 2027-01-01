@@ -135,6 +135,43 @@
     "Endurance",
     "Burst outpaces regeneration."
   ],
+  "landmarks": [
+    "The inn has issued tokens for centuries and accepted none back.",
+    "Deirdre matches shields to families by sound.",
+    "Buy time to finish one last conversation.",
+    "Bards accept embarrassing truths and return the money.",
+    "After breakfast each guest can give a chair away."
+  ],
+  "special": {
+    "town": 3,
+    "price": 22,
+    "name": "Guest Spoon",
+    "use": "Lodge a companion safely. After the hearing invite a stranger too."
+  },
+  "commission": {
+    "name": "The Last Guest’s Token",
+    "town": 4,
+    "price": 38,
+    "pitch": "Deirdre sells a token with a tooth hole. The inn tested it for gold three times.",
+    "effect": "When the guest first takes your healing, reduce the next enemy hit by",
+    "values": [
+      6,
+      9,
+      12
+    ],
+    "trail": [
+      {
+        "town": 1,
+        "era": 1,
+        "scene": "Tap the empty cup with the Guest Spoon. Someone under the table asks for a refill."
+      },
+      {
+        "town": 4,
+        "era": 4,
+        "scene": "The bard recognises his bite. He was the inn’s first guest and is still waiting for the host to sit down to eat."
+      }
+    ]
+  },
   "clans": [
     {
       "name": "White Herd",

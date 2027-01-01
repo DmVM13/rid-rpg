@@ -135,6 +135,43 @@
     "Strong alternating sequences",
     "Expensive to sustain."
   ],
+  "landmarks": [
+    "Each shopper’s shadow queues separately for rice.",
+    "Hao sells buckets signed by well diggers. One is signed tomorrow.",
+    "Stay with the fox for six tea chests or a true story.",
+    "Cooks quarrel over the flavour of home. Meng Po asks for water.",
+    "Brush sellers work in pairs and finish each other’s orders."
+  ],
+  "special": {
+    "town": 3,
+    "price": 22,
+    "name": "Paired Ink",
+    "use": "Copies a sign. After the second stamp it reveals the other writer."
+  },
+  "commission": {
+    "name": "Seal of Two Queues",
+    "town": 4,
+    "price": 38,
+    "pitch": "Hao cut two words on this seal. You must wait for sunset to read the second.",
+    "effect": "After your first empowered spell, reduce the next incoming hit by",
+    "values": [
+      4,
+      7,
+      10
+    ],
+    "trail": [
+      {
+        "town": 1,
+        "era": 1,
+        "scene": "Copy the rice price in Paired Ink. In the shadows’ queue the same bowl costs one memory."
+      },
+      {
+        "town": 4,
+        "era": 4,
+        "scene": "The cook shows you Hao’s receipt. His shadow paid with the memory of the first coin he earned. He is still looking for it."
+      }
+    ]
+  },
   "clans": [
     {
       "name": "Apothecaries",

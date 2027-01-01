@@ -135,6 +135,43 @@
     "Strong wounded burst",
     "Vulnerable before the next action."
   ],
+  "landmarks": [
+    "The quay records a draught for a ship that never sailed.",
+    "Signe buys nails from empty houses and labels each address.",
+    "Buy a seat by the fire or give yours to the dead.",
+    "Sailcloth stirs only when passengers are named.",
+    "At the first catch in three winters Halfdan feeds the wolf."
+  ],
+  "special": {
+    "town": 3,
+    "price": 22,
+    "name": "Bone Whistle",
+    "use": "Recovers an oar. After muster it also calls an empty boat."
+  },
+  "commission": {
+    "name": "The Nail from the Quay",
+    "town": 4,
+    "price": 38,
+    "pitch": "Signe has cut a house number into the nail. It matches yours.",
+    "effect": "The first time health falls below half, add this much damage to the next weapon hit",
+    "values": [
+      5,
+      8,
+      11
+    ],
+    "trail": [
+      {
+        "town": 1,
+        "era": 1,
+        "scene": "Blow the Bone Whistle. A plank under the pier answers, scored by the claws of a dog."
+      },
+      {
+        "town": 4,
+        "era": 4,
+        "scene": "Shipwrights show you the doors they used for the gunwale. The lead still hangs on the other side."
+      }
+    ]
+  },
   "clans": [
     {
       "name": "Shipwrights",

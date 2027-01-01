@@ -135,6 +135,43 @@
     "Immediate free spell",
     "Free vigour still costs life."
   ],
+  "landmarks": [
+    "Lies pay better. The court weighs the coins.",
+    "Xanthe buys well water by the drop for polishing. One well shows tomorrow’s face.",
+    "Two tickets share a seat. The second belongs to Echo.",
+    "Scraped verdicts go to masons. One bears Tiresias’ name.",
+    "Rejected testimony seeps through the gates. After V hear a statement to the end."
+  ],
+  "special": {
+    "town": 3,
+    "price": 22,
+    "name": "Clay Mask",
+    "use": "Question a witness anonymously. After Melita’s dance see her last role."
+  },
+  "commission": {
+    "name": "The Understudy’s Ticket",
+    "town": 4,
+    "price": 38,
+    "pitch": "Xanthe sells a bronze theatre ticket. Row zero, seat one.",
+    "effect": "Add damage to the first spell that actually spends vigour",
+    "values": [
+      6,
+      9,
+      12
+    ],
+    "trail": [
+      {
+        "town": 1,
+        "era": 1,
+        "scene": "Wear the Clay Mask on the courthouse steps. A judge kneels beside you and asks for his line."
+      },
+      {
+        "town": 4,
+        "era": 4,
+        "scene": "A cast list survives under the verdict. The understudy played everyone acquitted. She was never paid."
+      }
+    ]
+  },
   "clans": [
     {
       "name": "Sailors",

@@ -135,6 +135,43 @@
     "Flexible defence before first call",
     "Limited direct damage without support."
   ],
+  "landmarks": [
+    "Motria takes bread orders by name. After III the apron does it.",
+    "Hnat lets you tap the grip. An answer comes a note lower.",
+    "Empty coats go to auction. Darka withdraws each one identified by a button.",
+    "Restore the bells’ old tuning by reading rope burns on the ringers’ hands.",
+    "The rota at first shows only dawn. In V every hour has a name."
+  ],
+  "special": {
+    "town": 3,
+    "price": 22,
+    "name": "Pitch Candle",
+    "use": "Reveals a safe path across the bog. After meeting the doe it also lights animal tracks."
+  },
+  "commission": {
+    "name": "The Deaf Ringer’s Earring",
+    "town": 4,
+    "price": 38,
+    "pitch": "Hnat lifts a brass ring on a nail. “Just the one? I keep the other at work.”",
+    "effect": "After your first ancestor call, reduce the next incoming hit by",
+    "values": [
+      6,
+      9,
+      12
+    ],
+    "trail": [
+      {
+        "town": 1,
+        "era": 1,
+        "scene": "Set the Pitch Candle on the oven ledge. Its flame dips each time the ringer pulls the silent rope."
+      },
+      {
+        "town": 4,
+        "era": 4,
+        "scene": "Hnat’s great-grandchildren prise its twin from the clapper. “He could hear Mother calling after all.”"
+      }
+    ]
+  },
   "clans": [
     {
       "name": "The Herbalists",

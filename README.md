@@ -47,11 +47,18 @@ After the fifth keeper falls, another generation takes the watch. The next cycle
 
 Each world has five towns and five eras. A town is a place. An act is a generation. Walk the roads in both directions and change era in any town. Meeting a future boss lets you study it. Meeting a defeated one can open a different account of the battle. Only the current keeper’s decisive victory passes the watch to an heir.
 
+## The price of a shadow
+
+A receipt for your own shadow sells for 38 silver marks in Seal Court. Back in Lantern Town, in the first generation, press a sheet of Rain Paper against the receipt. A paw print appears in place of a signature. By the fourth generation the court has found the other copy.
+
+The receipt is a charm. Each discovery improves the first spell you cast after guarding. The whole investigation costs 60 marks, including the paper. Each of the eight worlds has its own item with a past.
+
 ## Working with the story
 
 - Each world link above opens a campaign book with its towns, cast, five watches, boss histories, relics, marriage alliances, side stories and sources.
 - `lore/` contains the eight gameplay scripts. Supply an empty `LORE_NEW` before loading them. Both text slots currently use English.
 - `story/` contains the cast, room for alternate heirs, towns, boss encounters, travel rules and relics. `balance/` holds the numerical prototype.
+- [Market and workshop](reader/market.mjs) models purchases, upgrades, refits, relic restoration, recycling and eight charm investigations across time.
 - [Travel and succession](reader/route.mjs) implements the story state transitions. Combat outcomes come from the host game.
 - From the project root run `node --test` with Node 20 or newer. Run `python3 balance/simulate.py` with Python 3.10 or newer to reproduce the 2,880 standard encounters.
 

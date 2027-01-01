@@ -20,13 +20,28 @@ Stamp the duplicate roll for the chosen age. Lay a thin sheet over the register 
 
 Artisan — **Hao**. Local material — Bamboo. Buy Guard Sword for 48, Lamellar Coat for 42 and Jade Toggle for 36. [Upgrades](economy.md).
 
+- **Lantern Gate** — Each shopper’s shadow queues separately for rice.
+- **Well Town** — Hao sells buckets signed by well diggers. One is signed tomorrow.
+- **Tea Pass** — Stay with the fox for six tea chests or a true story.
+- **Five Flavours** — Cooks quarrel over the flavour of home. Meng Po asks for water.
+- **Upper Wall** — Brush sellers work in pairs and finish each other’s orders.
+
+**Town III special · Paired Ink** — 22. Copies a sign. After the second stamp it reveals the other writer.
+
+**Town IV charm · Seal of Two Queues** — 38. Hao cut two words on this seal. You must wait for sunset to read the second.
+
+Once per battle. After your first empowered spell, reduce the next incoming hit by **4 → 7 → 10**.
+
+- **+1 · Lantern Gate, era I**. Copy the rice price in Paired Ink. In the shadows’ queue the same bowl costs one memory.
+- **+2 · Five Flavours, era IV**. The cook shows you Hao’s receipt. His shadow paid with the memory of the first coin he earned. He is still looking for it.
+
 ### Five generations
 
 Liang → Meilin → Jian → Xue → Wen
 
 #### I. Liang · Spare Bowl
 
-*Lantern Gate*
+*Lantern Gate* · Opponent — Nian
 
 > Three hundred lights burn. A shadow asks for a second entry. Gratefully it pushes away the extra rice.
 
@@ -38,7 +53,7 @@ Meng Po offers the ladle and snatches it back. “Too soon. You’re still angry
 
 #### II. Meilin · Address
 
-*Well Town*
+*Well Town* · Opponent — Xiangliu
 
 > A stranger’s hand writes through yours in dreams. A hopping corpse wedges a folded address under the desk. It stops rocking at last.
 
@@ -50,7 +65,7 @@ Meng Po offers the ladle and snatches it back. “Too soon. You’re still angry
 
 #### III. Jian · Mail over the Hill
 
-*Tea Pass*
+*Tea Pass* · Opponent — Nian
 
 > A fox points back along a paved road. Six tea chests came that way yesterday. Today nobody knows why anyone paved a field.
 
@@ -62,7 +77,7 @@ Meng Po sets six bowls out. “A village sat here. Today there’s nothing even 
 
 #### IV. Xue · Fourth Taste
 
-*Five Flavours*
+*Five Flavours* · Opponent — Xiangliu
 
 > Strokes fall out of signs by noon. Firecrackers go mute. Your mother’s proverb loses its last word.
 

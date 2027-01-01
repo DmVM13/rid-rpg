@@ -20,13 +20,28 @@ Step into the shield reflection beside a dated stone. Replay the duel in reflect
 
 Artisan — **Xanthe**. Local material — Bronze Filings. Buy Witness Spear for 48, Bronze Cuirass for 42 and Echo Pendant for 36. [Upgrades](economy.md).
 
+- **Stone Market** — Lies pay better. The court weighs the coins.
+- **Nine Wells** — Xanthe buys well water by the drop for polishing. One well shows tomorrow’s face.
+- **Spring Theatre** — Two tickets share a seat. The second belongs to Echo.
+- **High Court** — Scraped verdicts go to masons. One bears Tiresias’ name.
+- **Underpeak** — Rejected testimony seeps through the gates. After V hear a statement to the end.
+
+**Town III special · Clay Mask** — 22. Question a witness anonymously. After Melita’s dance see her last role.
+
+**Town IV charm · The Understudy’s Ticket** — 38. Xanthe sells a bronze theatre ticket. Row zero, seat one.
+
+Once per battle. Add damage to the first spell that actually spends vigour **6 → 9 → 12**.
+
+- **+1 · Stone Market, era I**. Wear the Clay Mask on the courthouse steps. A judge kneels beside you and asks for his line.
+- **+2 · High Court, era IV**. A cast list survives under the verdict. The understudy played everyone acquitted. She was never paid.
+
 ### Five generations
 
 Lykaon → Ariadne → Nestor → Kleia → Demophon
 
 #### I. Lykaon · First Testimony
 
-*Stone Market*
+*Stone Market* · Opponent — Medusa’s Sister
 
 > People call to their dead. The mountain answers in familiar voices. It speaks your name before you can.
 
@@ -38,7 +53,7 @@ Lykaon → Ariadne → Nestor → Kleia → Demophon
 
 #### II. Ariadne · The Second Head
 
-*Nine Wells*
+*Nine Wells* · Opponent — Hydra
 
 > You dream of nine throats sharing one thirst. Lamia offers you a cup. She drinks first to prove it safe.
 
@@ -50,7 +65,7 @@ Lykaon → Ariadne → Nestor → Kleia → Demophon
 
 #### III. Nestor · No One Laughs
 
-*Spring Theatre*
+*Spring Theatre* · Opponent — Medusa’s Sister
 
 > A satyr points back at an empty theatre. The playbill gives your wife a part. No one remembers a wedding or a play.
 
@@ -62,7 +77,7 @@ Tiresias asks for the wedding scene. At the second line he flinches. “That’s
 
 #### IV. Kleia · Sentence
 
-*High Court*
+*High Court* · Opponent — Hydra
 
 > The gorge falls mute. A woman’s lips move on the cliff. The court grants her an hour. The sundial skips it.
 

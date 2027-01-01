@@ -12,7 +12,7 @@ The creatures fought for crossings, food, time and room for their own. Some are 
 
 ## The Eighth Victory
 
-For the first time the call button is gone. Eight first entries lie before you. Choose the name that began your game and entrust it to one of the other seven houses. The unfamiliar hand makes the movement you saw in the first minute. This time it leaves the name in place.
+After eight families the lines fall into place regardless of travel order. For the first time the call button is gone. Eight first entries lie before you. Choose the name that began your game and entrust it to one of the other seven houses. The unfamiliar hand makes the movement you saw in the first minute. This time it leaves the name in place.
 
 A neighbour’s name enters your record. The circle closes when every name has another keeper. For the first time an ancestor answers someone living in another world.
 

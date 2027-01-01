@@ -20,13 +20,28 @@ Read the keel marks in either direction. Read the nicks in the doorpost as pause
 
 Artisan — **Signe**. Local material — Pine Resin. Buy Ship Axe for 48, Wolf Cloak for 42 and Skald’s Clasp for 36. [Upgrades](economy.md).
 
+- **Keelhaven** — The quay records a draught for a ship that never sailed.
+- **White Yards** — Signe buys nails from empty houses and labels each address.
+- **Prince’s Hall** — Buy a seat by the fire or give yours to the dead.
+- **Windless Bay** — Sailcloth stirs only when passengers are named.
+- **Ice Edge** — At the first catch in three winters Halfdan feeds the wolf.
+
+**Town III special · Bone Whistle** — 22. Recovers an oar. After muster it also calls an empty boat.
+
+**Town IV charm · The Nail from the Quay** — 38. Signe has cut a house number into the nail. It matches yours.
+
+Once per battle. The first time health falls below half, add this much damage to the next weapon hit **5 → 8 → 11**.
+
+- **+1 · Keelhaven, era I**. Blow the Bone Whistle. A plank under the pier answers, scored by the claws of a dog.
+- **+2 · Windless Bay, era IV**. Shipwrights show you the doors they used for the gunwale. The lead still hangs on the other side.
+
 ### Five generations
 
 Einar → Astrid → Thorstein → Freydis → Leif
 
 #### I. Einar · Keel
 
-*Keelhaven*
+*Keelhaven* · Opponent — Prince of the Mound
 
 > You brace the mound door with an oar. A bolt drops on the inside too. The dead use good timber.
 
@@ -38,7 +53,7 @@ Einar → Astrid → Thorstein → Freydis → Leif
 
 #### II. Astrid · Bench
 
-*White Yards*
+*White Yards* · Opponent — Hunger’s Wolf
 
 > You dream of holding a door shut. A night mare sits on your chest. She lays an ear against it and nods.
 
@@ -50,7 +65,7 @@ Einar → Astrid → Thorstein → Freydis → Leif
 
 #### III. Thorstein · The Spare Oar
 
-*Prince’s Hall*
+*Prince’s Hall* · Opponent — Prince of the Mound
 
 > A draug points back at the sledge tracks to your brother’s house. The house is gone. The song says your mother bore twins and gives one name.
 
@@ -62,7 +77,7 @@ The seer asks you to tell the future for once. “Will you find him?”
 
 #### IV. Freydis · Sail
 
-*Windless Bay*
+*Windless Bay* · Opponent — Hunger’s Wolf
 
 > Waves break soundlessly. You sing the passenger list. The sail fills only in the gap.
 

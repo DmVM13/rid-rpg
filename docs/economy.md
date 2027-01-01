@@ -1,6 +1,6 @@
 <a id="shop"></a>
 
-# A Fair Market
+# Shops and workshops
 
 All prices use silver marks as a common display unit. Merchants handle local currency or barter. Inventories stay in their own worlds.
 
@@ -16,11 +16,13 @@ Town one holds the market, two the equipment shop, three the rare dealer, four t
 | Family weapon | 48 | +2 strike. | Artisan |
 | Family armour | 42 | +8 maximum health. Equipping does not heal. | Artisan |
 | Family charm | 36 | +2 spell damage. | Artisan |
+| World special | 22 | One travel tool use per outing. Its local story unlocks a second property at no cost. | Rare dealer |
 | Guide Coat | 58 | Replaces armour. +4 health and +1 starting vigour. Caps at +2. | Rare dealer |
 | Mirror Clasp | 64 | Replaces charm. See one enemy move one turn earlier per fight. Fixed tier. | Rare dealer |
 | Memory Ink | 18 | Replay a discovered scene in town. Walking there is free. | Rare dealer |
+| Named charm | 38 | Replaces the standard charm. Investigate its history across two generations for two upgrades. | Town IV |
 | Refit | 20 | Change the +3 branch without losing levels. One branch at a time. | Town IV |
-| Relic restoration | 24 | Two materials reveal a hint for the city story. The quest is always available. | Town V |
+| Relic restoration | 24 and 2 materials | Reveals a hint for the city story. The quest is always available. | Town V |
 
 ## At the Workshop
 
@@ -34,7 +36,15 @@ Four slots hold one weapon, armour, charm and relic. Bring two consumables per f
 | +3 A | 55 and 3 materials plus 1 artisan seal | +6 | +22 | +6 |
 | +3 B | Same price | +4 and +6 on the first post-guard strike | +16 and −8 to first incoming hit | +4 and first paid spell costs 1 less |
 
-Guide Coat gains 4 health at each of its two upgrades. Selling refunds half the base price, rounded down. Salvaging instead returns half the materials rounded down and the seal. Unique relics stay in the family.
+Guide Coat gains 4 health at each of its two upgrades. Selling refunds half the base price, rounded down. Salvaging instead returns half the materials rounded down and the seal. Only the weapon, armour, coat and regular charm can be sold or salvaged. Relics, the named charm, the travel tool and Mirror Clasp stay in the family.
+
+## A charm with a past
+
+The fourth town sells a named charm for 38. Its first effect works immediately. Instead of a constant spell bonus it triggers once per battle under a specific condition. Curse costs still apply. The charm shares a slot with the standard charm and Mirror Clasp.
+
+Buy the local travel tool for 22 in town three. Buy the two pieces in either order. Bring both to the first town in era I. Investigate the clue for +1, then visit the fourth town in era IV for +2 and the explanation. Visiting as a guest counts. Each value replaces the previous one. Both items together cost 60, with no materials or seals. The family keeps the discoveries.
+
+In Japan the upgraded receipt adds 11 damage to one spell after a guard. Three spells with a regular +2 charm add 12 in total. The receipt rewards a single well-timed attack. Frequent casters favour the regular charm. If you always follow guard with a blade the receipt may never trigger.
 
 ## One cycle of trade
 
