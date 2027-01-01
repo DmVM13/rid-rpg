@@ -1,0 +1,16 @@
+# The Ford | Folklore and original fiction
+
+The village is fictional. Its inhabitants draw on more than one regional Ukrainian tradition. The Carpathian details below do not describe a documented custom of a single Cossack settlement. Titles in English describe the Ukrainian sources for readers of this edition.
+
+## Recorded motifs
+
+- **The wandering light and the living marsh.** Volodymyr Hnatiuk collected accounts of Blud, drowned spirits, upyri and people who change into wolves in [Ethnographic Collection, volume 15, Lviv, 1904](https://elib.nlu.org.ua/object.html?id=303). The national library catalogue identifies these groups of tales. D. Bazyk’s entries on [Blud](https://vue.gov.ua/%D0%91%D0%BB%D1%83%D0%B4) and [Bolotianyk](https://vue.gov.ua/%D0%91%D0%BE%D0%BB%D0%BE%D1%82%D1%8F%D0%BD%D0%B8%D0%BA) in the Great Ukrainian Encyclopedia describe a light which leads people in circles and a marsh spirit sometimes imagined as living mire.
+- **The poor guests and the forest.** Yuliia Buiskykh, [Mythological Beliefs, Encyclopedia of the History of Ukraine, 2018](https://resource.history.org.ua/cgi-bin/eiu/history.exe?C21COM=S&I21DBN=EIU&P21DBN=&S21CNR=20&S21FMT=eiu_all&S21P01=0&S21P02=0&S21P03=TRN%3D&S21REF=10&S21STN=1&S21STR=1.+6&Z21ID=), covers Zlydni as personifications of poverty, the open back of the mavka in Carpathian accounts, and the Lisovyk who herds wild animals. The [Universal Dictionary and Encyclopedia, entry on Zlydni](https://slovnyk.me/amp/dict/use/%D0%97%D0%BB%D0%B8%D0%B4%D0%BD%D1%96) supplies the place under the stove. The fixed trio belongs to RID.
+- **The instrument.** O. Bohdanova, [Lirnyk tradition, Encyclopedia of the History of Ukraine, 2009](https://resource.history.org.ua/cgi-bin/eiu/history.exe?C21COM=S&I21DBN=DOP&P21DBN=EIU&S21CNR=20&S21FMT=eiu_all&S21P01=0&S21P02=0&S21P03=TRN%3D&S21REF=10&S21STN=1&S21STR=Lirnitstvo&Z21ID=), and [the Pyrohiv museum’s wheel lyre](https://www.pyrohiv.com/activities/scarb/kolisna_lira_kin_khikh_poch_khkh_st_) describe the crank, wheel, keys and continuous drone. The blind musician in the story is a fictional relative.
+- **The Kharakternyky.** M. Hrymych, [Kharakternyky, Encyclopedia of the History of Ukraine, 2021](https://resource.history.org.ua/cgi-bin/eiu/history.exe?C21COM=S&FT_PREFIX=&FT_REQUEST=&I21DBN=EIU&P21DBN=EIU&S21ALL=%28%3C.%3ETRN%3Dkharakternyky%3C.%3E%29&S21CNR=20&S21FMT=eiu_all&S21REF=10&S21SRW=nz&S21STN=1&Z21ID=), describes extraordinary Cossack warriors in folklore. The game gives the family particular powers, including Wolf Shape. No historical claim is made for those powers.
+
+## Written for the game
+
+Dvi Pechi, the two handles, Motria’s household signal, Yarema’s bargain, the watch song, the white line, the buried officer’s company, the blind doe and the keeper under the stones belong to this story. The three marriage practices, the inheritance rules, the reasons the creatures move, all names in the fictional family and every line of dialogue are creative material. There is no claim that a one-eyed keeper of this ford occurs in the collections.
+
+The regional traditions vary. The sources above do not establish any single origin for the beings in the cast, or a place where they were all believed to live together. The story uses the visual and behavioural motifs listed here.

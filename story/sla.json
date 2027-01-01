@@ -1,0 +1,181 @@
+{
+  "id": "sla",
+  "title": "The Ford",
+  "subtitle": "A knock for home",
+  "country": "Ukraine",
+  "lineage": "Kharakternyky",
+  "opening": [
+    "The clay is so good here that your people build the ovens first. One on either bank. By the time anyone thinks to ask why the land was empty, the first bread is ready.",
+    "They call the village Dvi Pechi. Two Ovens. It takes a cart twelve turns of the wheel to cross between them. It takes a person on foot as long as the water likes.",
+    "Every night the marsh sends something to the ford. Most nights a pinch of blessed salt will see you through. Once in a generation the current runs up the steps of the church. That’s when your family buckles on the sabre."
+  ],
+  "law": "A pale line curls round the sword wrist of each new keeper. It stops a hair short of the pulse. No one in the family has ever had a scar that neat.",
+  "names": [
+    "Ostap",
+    "Mariana",
+    "Ustym",
+    "Varvara",
+    "Levko",
+    "Solomiia",
+    "Danylo",
+    "Oksana"
+  ],
+  "gift": "Close Kin",
+  "giftText": "Call an ancestor twice in a battle. Until the first arrival you have +3 defence.",
+  "spell": "Wolf Shape",
+  "arts": [
+    "Living Fire",
+    "Blessed Salt",
+    "Spoken Charm"
+  ],
+  "witness": "Yarema, the blind lirnyk",
+  "clans": [
+    {
+      "name": "The Herbalists",
+      "gift": "Wounds start to heal sooner."
+    },
+    {
+      "name": "The Smiths",
+      "gift": "+3 strength."
+    },
+    {
+      "name": "The Forest Kin",
+      "gift": "+2 spirit, +1 vigour, −5 health. Some neighbours turn their faces away."
+    }
+  ],
+  "creatures": {
+    "blud": "Blud",
+    "zly": "Zlydni",
+    "pot": "The Drowned Man",
+    "mav": "Mavka",
+    "bol": "Bolotianyk",
+    "vov": "Vovkulaka",
+    "upy": "The Upyr Sotnyk",
+    "lis": "Lisovyk",
+    "pid": "The One Beneath the Ford"
+  },
+  "acts": [
+    {
+      "title": "Both Hands Full",
+      "trade": "The door maker",
+      "want": "You can hang a door so well it opens at a touch. Your mother’s little finger never set straight after a cart accident. You want to fit a low latch she can work with her knee. You have the measurements in your pocket.",
+      "meeting": "Darka, the young tailor, brings a brass button to the guardhouse. She stitched it onto a dead officer’s coat this morning. “If you see him,” she says, “tell him I charge double after dark.”",
+      "memory": null,
+      "events": [
+        "sla_9",
+        "sla_10"
+      ],
+      "seen": [
+        "blud",
+        "zly",
+        "upy"
+      ],
+      "boss": "upy",
+      "stake": "The sotnyk wedges the flat of his blade under the gate bar. The watch song tells you to keep it down. Behind him, eight wet men are standing in a line. He raises his sabre.",
+      "win": "You knock the blade clear. The bar drops. You count eight men, then start on the buttons of the ninth coat. There’s nobody in it.",
+      "question": "",
+      "end": "The white line joins across your pulse. Motria puts your hand against her cheek and keeps it there until the warmth goes. You die before the bread is cold.",
+      "legacy": "Your grown child finds the measurements in your pocket and fits a low latch at home. For the rest of that winter Motria opens her door with her knee. She still knocks first."
+    },
+    {
+      "title": "Six Inches of Sky",
+      "trade": "The boatwright",
+      "want": "You build boats wide enough for a person to lie down in. You tell customers it’s for the nets. You’ve slept sitting up for twenty years.",
+      "meeting": "A splinter is hardly worth a favour. Still, when the mavka steps into the reeds, you follow. She puts your back against hers. For a while the two of you can see in every direction.",
+      "memory": {
+        "act": 1,
+        "prompt": "Stand where the empty coat stood. Listen beneath the music."
+      },
+      "events": [
+        "sla_11",
+        "sla_12"
+      ],
+      "seen": [
+        "mav",
+        "bol",
+        "lis"
+      ],
+      "boss": "lis",
+      "stake": "You set Living Fire along the shallows. Lisovyk drives a wall of wet branches through it. Behind the branches a white doe follows the smell of bread on a red apron tied to a stick. You know who ties a bow that way.",
+      "win": "You cut the last branch and win the bank. There are hoofprints on your side. Across the ford, your grandmother Motria takes the apron off the stick and puts it on to bake.",
+      "question": "",
+      "end": "The line closes. For the first time in twenty years you lie flat in the bottom of a boat. You die looking up at a sky with plenty of room.",
+      "legacy": "Your grown child takes the scabbard from the boat. There is a fresh nick in the oak. Each morning a loaf arrives from the far oven with a thumbprint in the crust."
+    },
+    {
+      "title": "The Price of a Loaf",
+      "trade": "The keeper of accounts",
+      "want": "You keep the village accounts. A widow once paid you to find out who bought her a winter’s worth of wood. It was her husband, three summers in advance. You still do this work for the pleasure of telling people things like that.",
+      "meeting": "Yivha the smith puts a coin on your ledger. It has been in the till since the ford was laid. Beside it she puts the first bill. “For removing one handle.” The space for the buyer’s name is clean.",
+      "memory": {
+        "act": 2,
+        "prompt": "Lie under the stone. Look through the gap at the scabbard."
+      },
+      "events": [
+        "sla_13",
+        "sla_14"
+      ],
+      "seen": [
+        "pot",
+        "vov",
+        "upy"
+      ],
+      "boss": "upy",
+      "stake": "The sotnyk is levering the same bar out of its sockets. Three men wait behind him. Five empty coats stand to attention. You need him to hold still long enough to ask about the apron.",
+      "win": "You pin his blade to the oak. He tells you who paid. “Two ovens. Bread for both banks. She always paid for the flour herself.” You turn the ledger over. Every delivery bears the same thumbprint.",
+      "question": "",
+      "end": "You write down the cost of a lifetime’s flour. Halfway through a second column, the line closes and you die at the desk. For once the sums don’t balance.",
+      "legacy": "Your grown child rules a space in the book for the baker’s name. The village pays what it owes in rye. Nobody can say where to deliver it."
+    },
+    {
+      "title": "The Missing Verse",
+      "trade": "The singing teacher",
+      "want": "You teach the watch song for an egg a lesson. Three pupils still pay you out of habit. You want the first line set right before anyone else learns it.",
+      "meeting": "Your oldest pupil brings an egg and mouths the opening verse. Where the first word should be, her hands turn palm up. She asks why a sword drill would start like that.",
+      "memory": {
+        "act": 3,
+        "prompt": "Watch the apron strings. Compare the knot with the first page."
+      },
+      "events": [
+        "sla_15"
+      ],
+      "seen": [
+        "lis",
+        "vov",
+        "bol"
+      ],
+      "boss": "lis",
+      "stake": "Lisovyk pulls the last dry posts out of the ford. He needs a path wide enough for the herd to cross abreast. You need one post left to find the middle stone in the dark.",
+      "win": "You wrench the last post free of his roots. A white doe nudges your palm. The strip of red linen round her neck has two loops at the front. Inside the hem a baker has stitched a single word. Lift.",
+      "question": "",
+      "end": "The white ends meet. You die with a finger on the word. For the price of one egg, your oldest pupil sits up with you till morning.",
+      "legacy": "Your grown child takes the linen to Yarema. He asks to feel the stitches once more. His hands keep making the shape of the word long after the cloth is gone."
+    },
+    {
+      "title": "The Other Handle",
+      "trade": "The baker",
+      "want": "You earn one loaf in every dozen you bake. You carry the first eleven across the village yourself. This morning you catch yourself waiting outside your own house for someone to let you in.",
+      "meeting": "You lay the old bill across Yarema’s knees. “I paid to have the handle taken off,” he says. “The first time my sister put her hand on it, I saw the line on her wrist. I thought I could keep her out of it.”",
+      "memory": {
+        "act": 4,
+        "prompt": "Stay for the missing hours. Listen to the two versions of the song."
+      },
+      "events": [
+        "sla_16"
+      ],
+      "seen": [
+        "pid"
+      ],
+      "boss": "pid",
+      "stake": "The middle stone tips up. For a long time a single eye looks at you. “You’ve made war on this house for five generations,” you say.",
+      "win": "Every time the keeper shifts its grip, a wave sweeps the stones. You turn the sabre flat, catch the weight across it and hold until the water settles. For the first time in five watches, the hand below opens.",
+      "question": "“Who gave the order?” you ask. The eye follows your hands.",
+      "end": "“Which end do I lift?” you ask. The white line is already whole. Yarema takes the weight beside you. “I’ve got it,” he says. It closes its eye. The water is only water. You die with your hands free.",
+      "legacy": "An hour later your grown child brings Yarema a hot loaf and takes his turn. He sits on the bank for a long while, holding the bread with both hands. It had never occurred to him that anybody would come that soon."
+    }
+  ],
+  "next": [
+    "The sabre hangs on a kitchen wall. At supper there’s a double knock. This time six people get up to answer.",
+    "By the next high water the village knows how to change a watch. The white line still comes. There are two sets of footprints where the first watch found one. The book opens at the beginning, with your own handwriting in the margin."
+  ]
+}
