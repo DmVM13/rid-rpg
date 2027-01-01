@@ -1,6 +1,9 @@
 # Environment art · eight worlds
 
-[Japan · Buildings A](../../client/art/environment/jap/01-buildings-a.png) is the first finished sheet. It includes one house, a merchant’s hall, an inn, a bathhouse, a forge and a warehouse. It is 1536 × 1024 with six centred RGBA cells. The narrowest clear margin is 44 pixels. The catalogue covers 96 requested images. Only this first sheet is rendered in this revision.
+The first two of the 96 planned sheets are complete. Both are 1536 × 1024 RGBA files with six centred 512 × 512 cells each. The minimum transparent margin is 44 pixels.
+
+- [Japan · Buildings A](../../client/art/environment/jap/01-buildings-a.png) includes a house, a merchant’s hall, an inn, a bathhouse, a forge and a warehouse.
+- [Japan · Buildings B](../../client/art/environment/jap/02-buildings-b.png) includes the temple hall, the paper-screen archive, the ferryman’s hut, the noodle stall, the red torii and the wooden watchtower.
 
 ## Sheet order
 
@@ -21,7 +24,7 @@ Each region has two sets of buildings, one plant and rock sheet, one props sheet
 
 Run `node art-direction/environment/export.mjs` from the repository root to produce 96 English prompt files under `dist/briefs`. The reviewer can supply a style reference and a separate blockout for the map. The first pass used the existing [lantern painting](../../client/art/lanterns.webp) and a new grey scale guide derived from the specified map camera. The original two named references were unavailable. Use the blockout only for map sprites. The terrain and side-on battles require different projections.
 
-Run `node art-direction/environment/split.mjs jap 01-buildings-a.png` with ImageMagick 7 installed to extract six transparent 512-pixel sprites and their placement data. The optional third argument is the destination directory. An optional fourth argument selects a candidate source file. The script refuses out-of-bounds art, narrow clearances, nearly empty cells and off-centre sprites. The JSON includes an initial anchor at the centre of the lower edge of the opaque bounds, measured relative to the cell. Adjust that anchor to the structural footings in the map editor if required.
+Run `node art-direction/environment/split.mjs jap 01-buildings-a.png` with ImageMagick 7 installed to extract six transparent 512-pixel sprites and their placement data. For the second set use `node art-direction/environment/split.mjs jap 02-buildings-b.png`. The optional third argument is the destination directory. An optional fourth argument selects a candidate source file. The script refuses out-of-bounds art, narrow clearances, nearly empty cells and off-centre sprites. The JSON includes an initial anchor at the centre of the lower edge of the opaque bounds, measured relative to the cell. Adjust that anchor to the structural footings in the map editor if required.
 
 The job index and runtime asset availability are separate. A filename in [plan.json](plan.json) is an art direction. Reference a PNG from a running game only after checking it exists. Map sprites have no ground or cast shadow. Test terrain with nine adjoining copies. Keep the bottom 154 pixels of battle stages free for the dark timber floor and retain the landmark after cropping both sides to a phone viewport.
 

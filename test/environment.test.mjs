@@ -30,8 +30,10 @@ test('All eight locations have complete art directions for 192 objects, 32 surfa
   }
   assert.equal(prompts.size,96);assert.equal(paths.size,96);
 });
-test('Japan A ships as one lossless 1536 by 1024 RGBA sheet',()=>{
-  const f=readFileSync(new URL('../client/art/environment/jap/01-buildings-a.png',import.meta.url));
-  assert.equal(f.toString('hex',0,8),'89504e470d0a1a0a');
-  assert.deepEqual([f.readUInt32BE(16),f.readUInt32BE(20),f[24],f[25]],[1536,1024,8,6]);
-});
+for(const file of ['01-buildings-a.png','02-buildings-b.png']){
+  test('Japan ships a lossless 1536 by 1024 RGBA sheet for '+file,()=>{
+    const f=readFileSync(new URL('../client/art/environment/jap/'+file,import.meta.url));
+    assert.equal(f.toString('hex',0,8),'89504e470d0a1a0a');
+    assert.deepEqual([f.readUInt32BE(16),f.readUInt32BE(20),f[24],f[25]],[1536,1024,8,6]);
+  });
+}

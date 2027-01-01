@@ -20,7 +20,7 @@ She smiles. “Well. I’ve had less to worry about.”
 
 [Start here for implementation](CLAUDE.md) · [Game design](docs/production.md) · [Engineering and QA](docs/engineering.md) · [Launch and monetisation](docs/launch.md)
 
-[Environment art for eight worlds](art-direction/environment/README.md) · [Japan · Buildings A](client/art/environment/jap/01-buildings-a.png)
+[Environment art for eight worlds](art-direction/environment/README.md) · [Japan · Buildings A](client/art/environment/jap/01-buildings-a.png) · [Japan · Buildings B](client/art/environment/jap/02-buildings-b.png)
 
 ## Play the reference chapter
 
