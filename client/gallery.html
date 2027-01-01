@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none';img-src data:;style-src 'unsafe-inline';script-src 'unsafe-inline';base-uri 'none'">
+<title>RID</title>
+<style>
+:root{color-scheme:dark;--g:#e9c486;--p:#fbecd1;--m:#98bcb6;--edge:#384b4c;--night:#0a161a}
+*{box-sizing:border-box}body{background:radial-gradient(ellipse at 13% 0,#19363b,transparent 56%),var(--night);color:var(--p);margin:auto;max-width:1300px;padding:26px 4% 80px;font:16px/1.52 system-ui,sans-serif}
+header,.line{display:flex;align-items:center;gap:14px;flex-wrap:wrap;justify-content:space-between}
+header{padding-bottom:18px;border-bottom:1px solid var(--edge)}b{color:var(--g)}header strong{font:700 28px Georgia;letter-spacing:.19em;color:var(--g)}header strong span{font:500 12px system-ui;color:var(--p);letter-spacing:.18em;padding-left:14px;text-transform:uppercase}
+button,select{cursor:pointer;font:inherit;color:inherit;padding:10px 13px;background:#12252b;border:1px solid var(--edge);min-height:44px;border-radius:6px;max-width:100%}
+button:hover,select:hover,summary:hover{color:var(--g);border-color:var(--g)}:focus-visible{outline:3px solid #efb156;outline-offset:3px}
+h1,h2,h3,blockquote{font-family:Georgia,serif;font-weight:400;margin:0}h1{font-size:clamp(28px,4.3vw,56px);line-height:1.14;margin:8px 0 12px;letter-spacing:-.035em}
+h2{font-size:32px;margin-top:8px;line-height:1.2}h3{font-size:23px;margin:20px 0 6px}p{margin:10px 0}small,.k{font:bold 11px/1.45 system-ui;letter-spacing:.13em;color:var(--m);text-transform:uppercase}
+#head{padding:22px 0 16px}#faces{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:clamp(5px,1vw,14px)}
+#faces button{background:none;display:block;text-align:center;min-width:0;padding:0 0 5px;border:1px solid transparent;border-radius:6px;overflow:hidden;font-size:clamp(12px,1.15vw,16px);color:#ccddda}
+#faces button[aria-pressed=true]{border-color:var(--g);background:var(--g);color:#152321;font-weight:650}#faces button:hover{border-color:var(--g)}.pic{display:block;aspect-ratio:1;margin-bottom:6px;background-repeat:no-repeat}
+main{display:grid;grid-template-columns:minmax(320px,40%) 1fr;gap:clamp(20px,4vw,68px);margin-top:26px;align-items:start}
+#art{border:1px solid #475350;border-radius:12px;background:#122329;overflow:hidden}#stage{position:relative;isolation:isolate;background:radial-gradient(ellipse at 48% 34%,#48656b,#233b41 52%,#112127 90%);display:grid;place-items:center}
+#stage:before{content:'';position:absolute;border:1px solid #ddb67463;border-radius:50%;width:74%;aspect-ratio:1;top:10%;z-index:-1}
+#stage:after{content:'';position:absolute;bottom:4.4%;height:4%;width:60%;background:#061015;filter:blur(9px);border-radius:50%;z-index:-1}
+canvas{width:min(100%,385px);height:auto;position:relative}
+#stage img{width:100%}.controls{padding:13px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}.controls select{flex:1;min-width:118px}.controls input{width:100%;accent-color:var(--g)}.controls small{width:100%}
+#notes{min-width:0}#notes h2{font-size:clamp(31px,4vw,50px)}blockquote{font-size:22px;line-height:1.36;color:var(--g);padding-left:16px;border-left:2px solid #b79457;margin:19px 0}
+details{border-top:1px solid var(--edge);padding:6px 0}summary{cursor:pointer;padding:12px 0;font-weight:550;color:#f2d29f;min-height:44px}
+.muted{color:#adc0c1;font-size:14px}article{padding:8px 0 14px}footer{margin-top:32px;border-top:1px solid var(--edge);padding-top:16px}#switches{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}#switches button{font-size:14px;flex-grow:1}#switches [aria-pressed=true]{background:#224347;color:#fff1ce;border-color:#87c0b6}
+@media (max-width:800px){body{padding:16px 16px 50px}#faces{grid-template-columns:repeat(4,minmax(0,1fr))}main{grid-template-columns:1fr;margin-top:18px}#stage canvas{width:min(74vw,247px)}#stage:before{width:min(58vw,208px)}#head{padding-top:15px}#faces button{font-size:12px}#faces .pic{margin-bottom:3px}header strong span{font-size:10px}#world{flex:1}select{font-size:15px}h1{margin-bottom:5px}blockquote{font-size:20px}}
+</style>
+<header><strong id="brand"></strong><select id="world"></select></header>
+<div id="head"></div>
+<nav id="faces"></nav>
+<main>
+<section id="art">
+<div id="stage"><canvas width="362" height="543" id="body"></canvas></div>
+<div class="controls"><select id="layer"></select><button id="reset"></button><small id="action"></small><input id="angle" type="range" min="-3" max="3" value="0" step=".25"></div>
+</section>
+<div><nav id="switches"></nav><div id="notes"></div></div>
+</main>
+<footer class="muted"></footer>
+<script>
+'use strict';
+/*DATA*/
+/*RIG*/
+const $=s=>document.querySelector(s),el=(tag,t,cl='')=>'<'+tag+(cl?' class="'+cl+'"':'')+'>'+t+'</'+tag+'>';
+let world=0,hero=0,section=0,currentSheet,refresh=0;
+const p=t=>el('p',t),sm=t=>el('small',t),hd=t=>el('h3',t),quote=t=>el('blockquote',t);
+const note=t=>el('p',t,'muted'),strong=t=>el('b',t);
+const fold=(title,t)=>el('details',el('summary',title)+t);
+const button=(i,selected,text)=>'<button aria-pressed="'+(i===selected)+'" data-i="'+i+'">'+text+'</button>';
+const option=(v,t)=>'<option value="'+v+'">'+t+'</option>';
+const page=()=>data[world], record=()=>page().heroes[hero];
+function renderNotes(){
+ const s=page(),h=record(),x=h.partner,q=h.quest,z=h.ward;
+ $('#switches').innerHTML=tx.tabs.map((t,i)=>button(i,section,t)).join('');
+ let html='';
+ if(section===0){
+  html=sm(tx.gen+' '+h.generation+' · '+h.form[0]) +el('h2',h.name)+note(s.cities[h.act-1]+' · '+h.opponent)+
+    p(h.birth)+p(h.bio)+p(h.persona)+quote(h.turningPoint)+fold(tx.secret,p(h.secret))+
+    fold(tx.family,p(strong(x.name)+' · '+x.detail)+note(x.fixed?tx.fixed:tx.optional)+
+    p(tx.heir+' · '+strong(h.successor))+p(tx.branch+' · '+strong(z.name)+' / '+z.className)+note(z.detail))+
+    fold(tx.quest,hd(q.name)+sm(s.cities[q.start-1]+' → '+s.cities[q.finish-1])+p(q.task)+
+      q.choices.map(o=>p(strong(o.label)+' → '+o.change)).join(''))+
+    fold(tx.skill,p(h.form.join(' · '))+note(tx.rule)+h.branches.map(br=>hd(br.name)+p(br.trigger)+note(br.leaves.map(v=>v.benefit).join(' / '))).join(''))+
+    fold(tx.death,p(h.lastBeat+' '+h.death)+quote(h.successor+' · '+h.scene[0]+'<br>'+h.name+' · '+h.scene[1]));
+ }else if(section===1){
+   html=sm(s.area)+el('h2',tx.town)+s.npcs.map(n=>el('article',hd(n.name)+sm(n.role+' · '+s.cities[n.town-1])+p(n.meeting)+quote(n.line))).join('');
+ }else{
+   html=sm(s.area)+el('h2',tx.road)+s.enemies.map(n=>el('article',hd(n.name)+sm(s.cities[n.town-1])+p(n.appearance+' '+n.origin)+note(n.tell.join(' · '))+fold(tx.memory,p(n.reason)+quote(n.returnScene)))).join('');
+ }
+ $('#notes').innerHTML=html;
+}
+function paint(){
+ const c=$('#body'),t=+$('#angle').value,only=$('#layer').value;
+ $('#action').textContent=tx.angle+' · '+t+'°';
+ if(!currentSheet)return;
+ paintLayers(c.getContext('2d'),currentSheet,page().rig,hero,{only,angles:{head:t,chest:t*.25,armL:t,armR:-t,sleeveL:t*.4,sleeveR:-t*.4}});
+}
+function reset(){ $('#layer').value='';$('#angle').value=0;paint(); }
+function choose(){
+ const s=page(),h=record();
+ $('#faces').innerHTML=s.heroes.map((v,i)=>button(i,hero,'<span class="pic" style="background-size:400% '+s.rows*100+'%;background-position:'+((i%4)*100/3)+'% '+(Math.floor(i/4)*100/(s.rows-1))+'%"></span>'+v.name)).join('');
+ document.querySelectorAll('.pic').forEach(n=>{n.style.backgroundImage='url('+s.portraits+')';});
+ $('#body').setAttribute('aria-label',h.name);
+ $('#layer').innerHTML=option('',tx.all)+s.rig.heroes[hero].layers.map((l,i)=>option(l.name,tx.parts[i])).join('');
+ reset();renderNotes();
+}
+function change(){
+ const s=page(),token=++refresh;
+ $('#head').innerHTML=sm(s.area+' / '+s.gate)+el('h1',s.title)+note(s.witness);
+ currentSheet=null;$('#body').getContext('2d').clearRect(0,0,362,543);
+ choose();
+ const sheet=new Image();
+ sheet.onload=()=>{if(token===refresh){currentSheet=sheet;paint();}};
+ sheet.src=s.sprites;
+}
+$('#brand').innerHTML='RID'+el('span',tx.title);
+document.title='RID · '+tx.title;
+$('#world').innerHTML=data.map((v,i)=>option(i,String(i+1).padStart(2,'0')+'   '+v.area)).join('');
+$('#world').onchange=e=>{world=+e.target.value;hero=0;section=0;change();};
+$('#world').setAttribute('aria-label',tx.world);
+$('#faces').onclick=e=>{const target=e.target.closest('button');if(target){hero=+target.dataset.i;section=0;choose();}};
+$('#switches').onclick=e=>{const target=e.target.closest('button');if(target){section=+target.dataset.i;renderNotes();}};
+$('#layer').onchange=paint;$('#layer').setAttribute('aria-label',tx.all);
+$('#reset').textContent=tx.reset;$('#reset').onclick=reset;
+$('#angle').oninput=paint;$('#angle').setAttribute('aria-label',tx.angle);
+$('footer').textContent=tx.footer;
+change();
+</script>
+</html>

@@ -1,0 +1,950 @@
+{
+  "id": "nor",
+  "area": "Scandinavia",
+  "gate": "The Fjord",
+  "title": "A Ship for Those Who Stayed",
+  "cities": [
+    "Keelhaven",
+    "White Yards",
+    "Prince’s Hall",
+    "Windless Bay",
+    "Ice Edge"
+  ],
+  "curse": [
+    "Rime",
+    "Every fourth action costs 2 health unless you guard.",
+    "Strong wounded burst",
+    "Vulnerable before the next action."
+  ],
+  "witness": "The thrice-buried seeress. Just once she would like to be raised for a wedding.",
+  "continuity": "Astrid has twins, Thorstein and Halfdan. Show the spare cup until III ends. The ribbon restores the brother’s name.",
+  "heroes": [
+    {
+      "id": "nor.keeper.1",
+      "name": "Einar",
+      "portrait": 0,
+      "generation": 1,
+      "cycle": 1,
+      "act": 1,
+      "role": 4,
+      "form": [
+        "Singer",
+        "+6 attack after guarding",
+        "−1 both attacks",
+        "Two guards in a row lose the bonus."
+      ],
+      "bio": "Carves verses for others. Embarrassed by the only rhyme he knows for his name.",
+      "birth": "Born above a quarry, he learnt metre from a hammer. When his family could not afford an inscription he took up carving by the letter.",
+      "persona": "Witty, fears silence after a toast. Demands a crew verse from a prince who pays only for himself.",
+      "secret": "Invented the prince’s first victory for a sack of salt.",
+      "turningPoint": "Ari wrote him five obscene stanzas of epitaph. Einar demanded a sixth. In forty winters nobody had written so much about him for free.",
+      "watch": "You brace the mound door with an oar. A bolt drops on the inside too. The dead use good timber.",
+      "boss": "hau",
+      "opponent": "Prince of the Mound",
+      "lastBeat": "He snaps the prince’s chisel over his knee.",
+      "death": "You beat the prince and cut the first verse into the doorpost before you die. Your daughter sees you left yourself no berth.",
+      "successor": "Astrid",
+      "partner": {
+        "id": "nor.keeper.1.partner",
+        "name": "Runa",
+        "detail": "a salt maker, wants carving lessons.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "nor.keeper.1.ward",
+        "name": "Ari",
+        "detail": "writes filthy epitaphs.",
+        "role": 7,
+        "className": "Daredevil"
+      },
+      "scene": [
+        "What rhymes with you?",
+        "Stone. At least that will stand."
+      ],
+      "quest": {
+        "id": "nor.keeper.1.personal",
+        "name": "Salt per line",
+        "start": 1,
+        "finish": 2,
+        "task": "Rub salt in the keel. Match the cuts to the song.",
+        "choices": [
+          {
+            "label": "Erase the victory",
+            "change": "a crew roll."
+          },
+          {
+            "label": "Keep it",
+            "change": "satire on the stern."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "nor.keeper.1.0",
+          "name": "Stone rhyme",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "nor.keeper.1.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "nor.keeper.1.0.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        },
+        {
+          "id": "nor.keeper.1.1",
+          "name": "Salt edge",
+          "when": 3,
+          "trigger": "Focus directly after an attack",
+          "leaves": [
+            {
+              "id": "nor.keeper.1.1.0",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            },
+            {
+              "id": "nor.keeper.1.1.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.keeper.2",
+      "name": "Astrid",
+      "portrait": 1,
+      "generation": 2,
+      "cycle": 1,
+      "act": 2,
+      "role": 0,
+      "form": [
+        "Warden",
+        "+16 health",
+        "−2 to both attacks",
+        "A second consecutive guard restores no vigour."
+      ],
+      "bio": "Builds wider benches because her mother once had to stand for a whole crossing.",
+      "birth": "Born in an oar shed, she slept through a storm on the only bench while her mother stood. Later she stole a plank for her.",
+      "persona": "Quietly stubborn, dreads taking another’s place. Fights the steward for broader seats.",
+      "secret": "Took the board from the steward’s bridal bed.",
+      "turningPoint": "Liv gave her two left mittens. Astrid once lost a right one overboard. Her mother had claimed she was warm too.",
+      "watch": "You dream of holding a door shut. A night mare sits on your chest. She lays an ear against it and nods.",
+      "boss": "hel",
+      "opponent": "Hunger’s Wolf",
+      "lastBeat": "She sweeps sawdust off a seat with her sleeve.",
+      "death": "You drive Hunger’s Wolf from the stores. You die before supper. Your son adds a bench for someone without a ticket.",
+      "successor": "Thorstein",
+      "partner": {
+        "id": "nor.keeper.2.partner",
+        "name": "Bjorn",
+        "detail": "a riveter, asks for half the yard.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "nor.keeper.2.ward",
+        "name": "Liv",
+        "detail": "counts passengers by mittens.",
+        "role": 3,
+        "className": "Scout"
+      },
+      "scene": [
+        "Where do I sit?",
+        "Next to me. Why else saw all day?"
+      ],
+      "quest": {
+        "id": "nor.keeper.2.personal",
+        "name": "Hip room",
+        "start": 2,
+        "finish": 3,
+        "task": "Seat three in furs. Find the spare rail.",
+        "choices": [
+          {
+            "label": "Return the wood",
+            "change": "the hall opens."
+          },
+          {
+            "label": "Extend the bench",
+            "change": "families travel together."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "nor.keeper.2.0",
+          "name": "Warm bench",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "nor.keeper.2.0.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "nor.keeper.2.0.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        },
+        {
+          "id": "nor.keeper.2.1",
+          "name": "Rivet",
+          "when": 6,
+          "trigger": "Attack an opening",
+          "leaves": [
+            {
+              "id": "nor.keeper.2.1.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "nor.keeper.2.1.1",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.keeper.3",
+      "name": "Thorstein",
+      "portrait": 2,
+      "generation": 3,
+      "cycle": 1,
+      "act": 3,
+      "role": 1,
+      "form": [
+        "Duelist",
+        "+4 strike",
+        "−7 health",
+        "Third and later consecutive strikes cost 3 health."
+      ],
+      "bio": "A champion rower with two cups from a single race.",
+      "birth": "Born to a song of two cradles, he learnt to walk holding the opposite end of his brother’s oar. After the race people saw only one man on the stand.",
+      "persona": "Competitive, fears winning alone. Demands a second entry from the judges.",
+      "secret": "Sometimes hears the other splash and misses a stroke on purpose.",
+      "turningPoint": "Odd refused to pair with the champion. “You’re giving orders to the one sitting between us.” Thorstein ceded him the stern.",
+      "watch": "A draug points back at the sledge tracks to your brother’s house. The house is gone. The song says your mother bore twins and gives one name.",
+      "boss": "hau",
+      "opponent": "Prince of the Mound",
+      "lastBeat": "He leaves an oar across the boat for two.",
+      "death": "You strike off the prince’s crown. Inside, a ribbon bears your brother’s name, Halfdan. You die saying it. Your daughter puts the missing beat back.",
+      "successor": "Freydis",
+      "partner": {
+        "id": "nor.keeper.3.partner",
+        "name": "Solveig",
+        "detail": "a pilot, refuses to judge his races.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "nor.keeper.3.ward",
+        "name": "Odd",
+        "detail": "always rows last.",
+        "role": 4,
+        "className": "Singer"
+      },
+      "scene": [
+        "The other cup’s empty.",
+        "Fill it. He drinks after me."
+      ],
+      "quest": {
+        "id": "nor.keeper.3.personal",
+        "name": "Pairs",
+        "start": 3,
+        "finish": 4,
+        "task": "Fill both cups. Row towards the second splash.",
+        "choices": [
+          {
+            "label": "Contest first place",
+            "change": "the start moves."
+          },
+          {
+            "label": "Split the prize",
+            "change": "two hooks on the quay."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "nor.keeper.3.0",
+          "name": "Twin stroke",
+          "when": 0,
+          "trigger": "Open with a cut",
+          "leaves": [
+            {
+              "id": "nor.keeper.3.0.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "nor.keeper.3.0.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        },
+        {
+          "id": "nor.keeper.3.1",
+          "name": "With the current",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "nor.keeper.3.1.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "nor.keeper.3.1.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.keeper.4",
+      "name": "Freydis",
+      "portrait": 3,
+      "generation": 4,
+      "cycle": 1,
+      "act": 4,
+      "role": 2,
+      "form": [
+        "Invoker",
+        "+6 spell",
+        "−10 health",
+        "Casting twice in succession costs 4 health."
+      ],
+      "bio": "Sews last words into sails and leaves her own seam untouched.",
+      "birth": "Born under a sail patch, she gathered storm scraps into a cloak and heard its former owners quarrel.",
+      "persona": "Acid wit, dreads a dull last word. Resists families polishing their dead.",
+      "secret": "Changed a grandfather’s curse into a blessing.",
+      "turningPoint": "Thora sewed a familiar voice into the tent. “Should’ve worn a cloak.” Freydis slept for the first time since the funeral.",
+      "watch": "Waves break soundlessly. You sing the passenger list. The sail fills only in the gap.",
+      "boss": "hel",
+      "opponent": "Hunger’s Wolf",
+      "lastBeat": "She passes an unthreaded needle through her own seam at last.",
+      "death": "You beat the wolf. It warms the empty bench as you die. Your son brings the entire doorpost aboard.",
+      "successor": "Leif",
+      "partner": {
+        "id": "nor.keeper.4.partner",
+        "name": "Erik",
+        "detail": "a weaver, wants his pauses preserved.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "nor.keeper.4.ward",
+        "name": "Thora",
+        "detail": "patches tents.",
+        "role": 5,
+        "className": "Healer"
+      },
+      "scene": [
+        "What shall I stitch for you?",
+        "A button. There’s a draught."
+      ],
+      "quest": {
+        "id": "nor.keeper.4.personal",
+        "name": "Briny seam",
+        "start": 4,
+        "finish": 5,
+        "task": "Soak the cloak. Find which patch swears in rhyme.",
+        "choices": [
+          {
+            "label": "Restore the curse",
+            "change": "sailors roar."
+          },
+          {
+            "label": "Keep both",
+            "change": "two rival choirs."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "nor.keeper.4.0",
+          "name": "Sail seam",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "nor.keeper.4.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "nor.keeper.4.0.1",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            }
+          ]
+        },
+        {
+          "id": "nor.keeper.4.1",
+          "name": "Word for word",
+          "when": 6,
+          "trigger": "Attack an opening",
+          "leaves": [
+            {
+              "id": "nor.keeper.4.1.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "nor.keeper.4.1.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.keeper.5",
+      "name": "Leif",
+      "portrait": 4,
+      "generation": 5,
+      "cycle": 1,
+      "act": 5,
+      "role": 7,
+      "form": [
+        "Daredevil",
+        "+4 damage below half health",
+        "−7 health",
+        "Start at 3 vigour instead of 4."
+      ],
+      "bio": "A helmsman who studied currents in a tub, never at sea.",
+      "birth": "Born at ebb tide, he built a fleet of chips in a tub. He won bets on draught without leaving shore.",
+      "persona": "Bold with numbers, fears the horizon. Wants the helm despite a mocking crew.",
+      "secret": "Mother fetched the water from different currents.",
+      "turningPoint": "Stein sank a first anchor in the tub. At dinner they shared one spoon. The pilot finally grasped what his calculations left out.",
+      "watch": "The Serpent lets go of its tail. Its back rises across the fjord. Sledge tracks cross the scales.",
+      "boss": "jor",
+      "opponent": "Midgard Serpent",
+      "lastBeat": "He empties the tub into the sea.",
+      "death": "Your shield holds against the last wave. The Serpent touches it with its brow and takes its tail again. You die as the drop falls. Your daughter counts forty living people ashore and forty shadows. Halfdan sits on the spare bench.",
+      "successor": "Ingrid",
+      "partner": {
+        "id": "nor.keeper.5.partner",
+        "name": "Iddis",
+        "detail": "a kelp gatherer, wants her own boat.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "nor.keeper.5.ward",
+        "name": "Stein",
+        "detail": "makes spoon anchors.",
+        "role": 2,
+        "className": "Invoker"
+      },
+      "scene": [
+        "Why didn’t the ship move?",
+        "See what’s holding the shore."
+      ],
+      "quest": {
+        "id": "nor.keeper.5.personal",
+        "name": "Sea in a cup",
+        "start": 5,
+        "finish": 1,
+        "task": "Load the chips equally. Mix two samples.",
+        "choices": [
+          {
+            "label": "Publish the trial",
+            "change": "a pilot school."
+          },
+          {
+            "label": "Bet",
+            "change": "the loser tows."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "nor.keeper.5.0",
+          "name": "Cup tide",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "nor.keeper.5.0.0",
+              "fx": 2,
+              "benefit": "Heal 8"
+            },
+            {
+              "id": "nor.keeper.5.0.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        },
+        {
+          "id": "nor.keeper.5.1",
+          "name": "Keel on land",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "nor.keeper.5.1.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "nor.keeper.5.1.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.keeper.6",
+      "name": "Ingrid",
+      "portrait": 5,
+      "generation": 6,
+      "cycle": 2,
+      "act": 1,
+      "role": 6,
+      "form": [
+        "Hunter",
+        "+9 on a weakness hit",
+        "−7 health",
+        "Skipping an opening drains 1 vigour."
+      ],
+      "bio": "Reads half dreams by thread colour. Hers is a knot.",
+      "birth": "Born in a knotted blanket, she matched half dreams at fairs until she sold the same dawn twice.",
+      "persona": "Composed, afraid to sleep in public. Defends private dreams against the seers.",
+      "secret": "Her knot binds two people who want to part.",
+      "turningPoint": "Frida dreamt an empty dye house. Ingrid went down before dawn. For the first time in twenty years they dyed yarn for themselves.",
+      "watch": "His crown carries other people’s names.",
+      "boss": "hau",
+      "opponent": "Prince of the Mound",
+      "lastBeat": "",
+      "death": "The prince falls. She dies asleep, leaving her first free ball of yarn.",
+      "successor": "Ulf",
+      "partner": {
+        "id": "nor.keeper.6.partner",
+        "name": "Trygve",
+        "detail": "a dyer, wants his dreams left unread.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "nor.keeper.6.ward",
+        "name": "Frida",
+        "detail": "sees colours in sleep.",
+        "role": 1,
+        "className": "Duelist"
+      },
+      "scene": [
+        "Did you dream?",
+        "For once I don’t know who would buy it."
+      ],
+      "quest": {
+        "id": "nor.keeper.6.personal",
+        "name": "Half a morning",
+        "start": 1,
+        "finish": 3,
+        "task": "Compare the buyers’ yarns. Speak to each alone.",
+        "choices": [
+          {
+            "label": "Cut",
+            "change": "two distinct dawns."
+          },
+          {
+            "label": "Retie",
+            "change": "an unfenced garden."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "nor.keeper.6.0",
+          "name": "Dawn for two",
+          "when": 6,
+          "trigger": "Attack an opening",
+          "leaves": [
+            {
+              "id": "nor.keeper.6.0.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "nor.keeper.6.0.1",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            }
+          ]
+        },
+        {
+          "id": "nor.keeper.6.1",
+          "name": "Dream knot",
+          "when": 3,
+          "trigger": "Focus directly after an attack",
+          "leaves": [
+            {
+              "id": "nor.keeper.6.1.0",
+              "fx": 2,
+              "benefit": "Heal 8"
+            },
+            {
+              "id": "nor.keeper.6.1.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.keeper.7",
+      "name": "Ulf",
+      "portrait": 6,
+      "generation": 7,
+      "cycle": 2,
+      "act": 2,
+      "role": 3,
+      "form": [
+        "Scout",
+        "+17 on the opening attack",
+        "−8 health",
+        "Guarding on turn one forfeits the bonus."
+      ],
+      "bio": "Feeds wolves in winter. Knows what a hungry pack costs at the door.",
+      "birth": "Born in a hunting lodge, he freed a she-wolf who brought bones for years. He carved a collar buckle from them.",
+      "persona": "Hotheaded, fears following the pack in sleep. Defends it against herders.",
+      "secret": "Howls at empty doors to divert wolves in a blizzard.",
+      "turningPoint": "Ketil learnt the scent of fear. Ulf changed coats after the first test. Next day the strongest scent in the pen was still his.",
+      "watch": "It howls at empty dishes.",
+      "boss": "hel",
+      "opponent": "Hunger’s Wolf",
+      "lastBeat": "",
+      "death": "When the Hunger Wolf retreats he unclasps it and dies. The pack guards the pen until thaw.",
+      "successor": "Signe",
+      "partner": {
+        "id": "nor.keeper.7.partner",
+        "name": "Gudrun",
+        "detail": "a tanner, wants a captive wolf freed.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "nor.keeper.7.ward",
+        "name": "Ketil",
+        "detail": "smells fear.",
+        "role": 6,
+        "className": "Hunter"
+      },
+      "scene": [
+        "Why buckle up?",
+        "So you can hold on to me."
+      ],
+      "quest": {
+        "id": "nor.keeper.7.personal",
+        "name": "Bone buckle",
+        "start": 2,
+        "finish": 5,
+        "task": "Track the bait. Listen for the reply from the pen.",
+        "choices": [
+          {
+            "label": "Move the feeder",
+            "change": "wolves uphill."
+          },
+          {
+            "label": "Teach the watch to howl",
+            "change": "a village choir."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "nor.keeper.7.0",
+          "name": "Hungry trail",
+          "when": 0,
+          "trigger": "Open with a cut",
+          "leaves": [
+            {
+              "id": "nor.keeper.7.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "nor.keeper.7.0.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        },
+        {
+          "id": "nor.keeper.7.1",
+          "name": "Collar tooth",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "nor.keeper.7.1.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "nor.keeper.7.1.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "nor.keeper.8",
+      "name": "Signe",
+      "portrait": 7,
+      "generation": 8,
+      "cycle": 2,
+      "act": 3,
+      "role": 5,
+      "form": [
+        "Healer",
+        "+6 health on the first guard of a sequence",
+        "−2 strike",
+        "No stored healing at full health."
+      ],
+      "bio": "Leaves one nail loose for a dead passenger to tap.",
+      "birth": "Born aboard a boat on blocks, she tapped lunch orders from below. A reply from an empty hold made her a carpenter.",
+      "persona": "Cheerful, fears burial below deck. Wants a bottomless boat despite guild confiscations.",
+      "secret": "The answer kept time with her own heart.",
+      "turningPoint": "Aslaug dived beneath the hull and tapped out her love. Signe answered so loudly that the entire harbour knows.",
+      "watch": "His crown carries other people’s names.",
+      "boss": "hau",
+      "opponent": "Prince of the Mound",
+      "lastBeat": "",
+      "death": "She defeats the prince and dies ashore. Three knocks ask for seconds.",
+      "successor": "Next branch",
+      "partner": {
+        "id": "nor.keeper.8.partner",
+        "name": "Ivar",
+        "detail": "a cook, demands dry storage.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "nor.keeper.8.ward",
+        "name": "Aslaug",
+        "detail": "counts underwater knocks.",
+        "role": 0,
+        "className": "Warden"
+      },
+      "scene": [
+        "Can you hear me down there?",
+        "Only too well. Boots off."
+      ],
+      "quest": {
+        "id": "nor.keeper.8.personal",
+        "name": "Guest nail",
+        "start": 3,
+        "finish": 1,
+        "task": "Drive all but one nail. Tap the old menu.",
+        "choices": [
+          {
+            "label": "Open a hatch",
+            "change": "a table below."
+          },
+          {
+            "label": "Leave a gap",
+            "change": "letters float up."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "nor.keeper.8.0",
+          "name": "Hold guest",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "nor.keeper.8.0.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "nor.keeper.8.0.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        },
+        {
+          "id": "nor.keeper.8.1",
+          "name": "Loose rivet",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "nor.keeper.8.1.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "nor.keeper.8.1.1",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "nor.town.1",
+      "name": "Jorun",
+      "role": "Merchant",
+      "town": 1,
+      "meeting": "Sells boards by draught. Bring Leif’s model and she saves wood for a spare bench.",
+      "line": "Wood floated before you did."
+    },
+    {
+      "id": "nor.keeper.8",
+      "name": "Signe",
+      "role": "Forge and workshop",
+      "town": 2,
+      "meeting": "Forges clamps and records abandoned houses. Return a nail to its address to uncover the other hull side.",
+      "line": "Bent nail. Must have come home upwind."
+    },
+    {
+      "id": "nor.town.3",
+      "name": "Ragna",
+      "role": "Local authority",
+      "town": 3,
+      "meeting": "The regent allots fuel by rank. Seat a draug in her chair to equalise shares.",
+      "line": "A corpse warms the seat better than my council."
+    },
+    {
+      "id": "nor.town.4",
+      "name": "Halvor",
+      "role": "Road companion",
+      "town": 4,
+      "meeting": "A deaf sailor reads sail tension. Let him touch the seam to lead the party ashore in a calm.",
+      "line": "Sing. I’ll hold the thread."
+    },
+    {
+      "id": "nor.town.5",
+      "name": "Unn",
+      "role": "Resident",
+      "town": 5,
+      "meeting": "Her fish stall has stood empty three winters. Give her a hook to see the first catch on ice.",
+      "line": "Bring a pan. I’ve had enough faith."
+    }
+  ],
+  "enemies": [
+    {
+      "id": "drau",
+      "name": "Draug",
+      "town": 1,
+      "appearance": "A corpse pays gold for a seat by the stove.",
+      "origin": "When a vessel burned, its treasurer saved a chest instead of his cloak. Buried with gold, he warmed his store in dreams for two winters. In the third frost bloomed inside the coins.",
+      "reason": "The cold has started charging him fingers.",
+      "returnScene": "Accept a chip as fare. His coin props the stove door in the morning.",
+      "tell": [
+        "Shell",
+        "Head drops",
+        "Armoured charge",
+        "Guard, then strike low."
+      ]
+    },
+    {
+      "id": "nis",
+      "name": "Nisse",
+      "town": 2,
+      "appearance": "Angry house guests demand butter.",
+      "origin": "They were first awake on the farm and greased hinges with butter from porridge. Not a squeak in a hundred winters. Now even the spoon creaks under its barn.",
+      "reason": "The whole farm now fits in their empty bowl.",
+      "returnScene": "Butter the bowl’s rim. Morning milking sounds inside.",
+      "tell": [
+        "Call",
+        "Sudden hush",
+        "Assault on focus",
+        "Keep vigour to cast after guarding."
+      ]
+    },
+    {
+      "id": "mar",
+      "name": "Night Mare",
+      "town": 3,
+      "appearance": "Her weight steals your breath.",
+      "origin": "She counted sleepers’ breaths below deck in storms. A rower began breathing for two. She memorised the second rhythm and tests every wide bench by sitting on the sleeper.",
+      "reason": "She needs a heartbeat that still answers.",
+      "returnScene": "Drum both rhythms on timber. Half a dream bench clears.",
+      "tell": [
+        "Mimic",
+        "A familiar face",
+        "Copies the last attack",
+        "Guard breaks the copy. Change attack."
+      ]
+    },
+    {
+      "id": "var",
+      "name": "Warg",
+      "town": 4,
+      "appearance": "A wolf saddled for the dead.",
+      "origin": "The pack leader allowed one rider, the man who pulled him from an ice hole. He found the saddle in his rescuer’s grave and knelt again. He snaps at hands adjusting an empty stirrup.",
+      "reason": "Its rider weighs less at every bend.",
+      "returnScene": "Weight it with a named stone. His gait steadies.",
+      "tell": [
+        "Lunge",
+        "Stops mid-step",
+        "Physical rush",
+        "Guard and strike the flank."
+      ]
+    },
+    {
+      "id": "tro",
+      "name": "Troll",
+      "town": 5,
+      "appearance": "Dawn will turn him to stone.",
+      "origin": "He built piers for a promised rock of his own. The prince paid in splinters of stone for night work. He hauls them to the shore for one sunrise on his land.",
+      "reason": "He wants a rocky shore while there still is one.",
+      "returnScene": "Mark the shore with Einar’s chisel. A rock like a seated carpenter rises.",
+      "tell": [
+        "Lunge",
+        "Stops mid-step",
+        "Physical rush",
+        "Guard and strike the flank."
+      ]
+    },
+    {
+      "id": "jot",
+      "name": "Frost Giant",
+      "town": 3,
+      "appearance": "His breath freezes the sea.",
+      "origin": "He raced floes with his brothers and replaced every broken one. With no rivals left, he blows across the fjord watching a crack.",
+      "reason": "Even the ice disappears behind him.",
+      "returnScene": "Launch one of Leif’s chips. The giant changes the wind for a moment.",
+      "tell": [
+        "Grasp",
+        "Gap at your feet closes",
+        "Point-blank hit",
+        "Guard and break free with magic."
+      ]
+    }
+  ],
+  "source": "[Baldr’s Dreams](https://wevikings.com/library/baldrs-draumar/standard/) supplies a dead seeress. Gylfaginning supplies the great winters and encircling serpent. Nisse come from later tradition. The ship, clock and wolf lineage are inventions."
+}

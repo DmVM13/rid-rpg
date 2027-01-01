@@ -1,3 +1,4 @@
+import { practise } from './house.mjs';
 import { KNOTS, DUELS, FORM, ECHO, MARRIAGE, MOVES, INTENTS, MAX_VIGOUR, LIMIT, SCARS } from './rules.mjs';
 
 const inRange = (v,max) => Math.max(0,Math.min(max,v));
@@ -37,7 +38,7 @@ export function startDuel(story,options={}) {
   const heavy=Math.round((20+act*4)*(1+0.07*scale))+6*(scar===2);
   const relic=slots.relic??null;
   return {
-    w,role,act,cycle,boss,teacher,ally,kit,scar,light,heavy,turn:1,phase:1,beat:0,knot:0,
+    w,role,act,cycle,boss,teacher,ally,kit,scar,light,heavy,training:options.training??null,practised:false,turn:1,phase:1,beat:0,knot:0,
     hp:max,max,energy:inRange(vigour,MAX_VIGOUR),foe:total,total,
     hit:18+(profile.hit??0)+(pact.hit??0)+kit.hit+2*(teacher===1)+(boon.hit??0),
     spell:24+(profile.spell??0)+(pact.spell??0)+kit.spell+2*(teacher===2)+(boon.spell??0),
@@ -177,6 +178,9 @@ export function advance(b,k,who=null) {
   // Costs can be fatal. A kill, heal or ancestral intervention cannot evade them.
   n.hp=Math.max(0,b.hp-loss);
   if(n.hp>0) {
+    const beforeEnergy=n.energy;
+    const trainedHeal=practise(b,n,k,m,notes),trainedVigour=n.energy-beforeEnergy;
+    heal+=trainedHeal;
     if(attack(k)) hit=delivered(b,n,k,k==='cut'?b.hit:b.spell,b.open,notes)+bonus;
     if(m==='V' && k==='cut') hit=Math.floor(hit/3);
     if(m==='V' && k==='spell') {hit+=6;incoming=Math.floor(incoming/2);}
@@ -201,6 +205,11 @@ export function advance(b,k,who=null) {
       incoming=Math.max(0,incoming-b.def);
       if(blocking && m!=='F') incoming=Math.ceil(incoming/4);
       if(incoming>0 && b.kit.shell && !b.usedShell) {incoming=Math.max(0,incoming-8);n.usedShell=true;}
+      // Preserve a turn-one recovery choice even when the keeper starts at full health.
+      // Only a personal art can turn its own excess recovery into a temporary shield.
+      const spill=Math.min(trainedHeal,Math.max(0,b.hp-loss+heal-b.max))+
+        2*Math.min(trainedVigour,Math.max(0,n.energy-MAX_VIGOUR));
+      if(spill){n.shield+=spill;notes.push('Overflow shield +'+spill);}
       if(incoming>0) {incoming=Math.max(0,incoming-n.shield);n.shield=0;}
       n.hp=Math.max(0,n.hp-incoming);
       if(b.phase===1&&n.foe*2<=b.total) {n.phase=2;n.beat=0;n.knot=3;notes.push('Phase II');}

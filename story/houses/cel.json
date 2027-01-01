@@ -1,0 +1,950 @@
+{
+  "id": "cel",
+  "area": "Ireland",
+  "gate": "The Hill",
+  "title": "A Guest Until Morning",
+  "cities": [
+    "Guest Hall",
+    "Thorn Gate",
+    "Town of Mourners",
+    "Bards’ Village",
+    "High Table"
+  ],
+  "curse": [
+    "Guest’s Hunger",
+    "A guest takes each second turn’s healing unless you guard.",
+    "Endurance",
+    "Burst outpaces regeneration."
+  ],
+  "witness": "Tuan the Rememberer. Stag, boar, bird of prey, salmon and man again. Hates hearing his story served with fish.",
+  "continuity": "Ethne is Niamh’s grown daughter and Conall’s sister. Keep the chair empty until III. Aine is a separate younger branch. Shiva inherits the art of breaking a toast. Oisin and Maeve’s board becomes Deirdre’s shield.",
+  "heroes": [
+    {
+      "id": "cel.keeper.1",
+      "name": "Fintan",
+      "portrait": 0,
+      "generation": 1,
+      "cycle": 1,
+      "act": 1,
+      "role": 0,
+      "form": [
+        "Warden",
+        "+16 health",
+        "−2 to both attacks",
+        "A second consecutive guard restores no vigour."
+      ],
+      "bio": "An innkeeper who prescribes bread first for either hunger or a curse.",
+      "birth": "Born between two feasts, he drummed on a mug before he spoke. Inherited the inn and nine hundred breakfasts of debt.",
+      "persona": "Generous, fears asking for payment. Wants to end the feast as creditors sell the last oven.",
+      "secret": "Issued himself the first guest token so he could sit down once.",
+      "turningPoint": "Ronan picked out a debtor by his toast and pointed at the innkeeper. Fintan paid himself in public and solemnly smashed the till.",
+      "watch": "A headless rider delivers a complaint. The guests demand breakfast. Supper was nine hundred years ago.",
+      "boss": "dul",
+      "opponent": "Dullahan",
+      "lastBeat": "He sets an upturned mug on the bar.",
+      "death": "You halt the rider and die handing your daughter the pantry key. A plea for shelter hangs on every bundle.",
+      "successor": "Niamh",
+      "partner": {
+        "id": "cel.keeper.1.partner",
+        "name": "Brig",
+        "detail": "a brewer, demands a closing night.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "cel.keeper.1.ward",
+        "name": "Ronan",
+        "detail": "knows debtors by their toasts.",
+        "role": 7,
+        "className": "Daredevil"
+      },
+      "scene": [
+        "Who gets the last pour?",
+        "You. Sit down at last."
+      ],
+      "quest": {
+        "id": "cel.keeper.1.personal",
+        "name": "Innkeeper’s place",
+        "start": 1,
+        "finish": 2,
+        "task": "Find the token among herbs. Call the first guest behind the bar.",
+        "choices": [
+          {
+            "label": "Redeem it",
+            "change": "guests cook supper."
+          },
+          {
+            "label": "Give it to the creditor",
+            "change": "save the oven."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "cel.keeper.1.0",
+          "name": "Bread first",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "cel.keeper.1.0.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "cel.keeper.1.0.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        },
+        {
+          "id": "cel.keeper.1.1",
+          "name": "Upturned mug",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "cel.keeper.1.1.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "cel.keeper.1.1.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.keeper.2",
+      "name": "Niamh",
+      "portrait": 1,
+      "generation": 2,
+      "cycle": 1,
+      "act": 2,
+      "role": 5,
+      "form": [
+        "Healer",
+        "+6 health on the first guard of a sequence",
+        "−2 strike",
+        "No stored healing at full health."
+      ],
+      "bio": "Keeps one pantry empty for guests who need a hiding place.",
+      "birth": "Born during stocktaking, she went in the book under keys. The pantry she hid in as a girl she kept empty for others.",
+      "persona": "Private, fears crowds. Defies a royal order to open every door.",
+      "secret": "Lent one key to a guest still too frightened to emerge.",
+      "turningPoint": "Aine unlocked her room by touch from a corridor that had never existed. Niamh let the corridor stay till dawn.",
+      "watch": "You dream nobody can rise from supper. Three redcaps hide below the bench. One slips dry hay under your feet.",
+      "boss": "wic",
+      "opponent": "Thorn King",
+      "lastBeat": "She removes the last key from the ring.",
+      "death": "You dislodge the crown. His brow bears the curve on your wrist. You die. Your son keeps a thorn for grafting.",
+      "successor": "Conall",
+      "partner": {
+        "id": "cel.keeper.2.partner",
+        "name": "Cian",
+        "detail": "a locksmith, never copies without consent.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "cel.keeper.2.ward",
+        "name": "Aine",
+        "detail": "opens bolts blindfolded.",
+        "role": 4,
+        "className": "Singer"
+      },
+      "scene": [
+        "Leave my sister a key too?",
+        "She has one. Leave bread."
+      ],
+      "quest": {
+        "id": "cel.keeper.2.personal",
+        "name": "Spare pantry",
+        "start": 2,
+        "finish": 3,
+        "task": "Darken the corridor. Find which door locks from inside.",
+        "choices": [
+          {
+            "label": "Divert the watch",
+            "change": "guest in garden."
+          },
+          {
+            "label": "Remove lock",
+            "change": "guest controls the bolt."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "cel.keeper.2.0",
+          "name": "Inside bolt",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "cel.keeper.2.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "cel.keeper.2.0.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        },
+        {
+          "id": "cel.keeper.2.1",
+          "name": "Spare key",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "cel.keeper.2.1.0",
+              "fx": 2,
+              "benefit": "Heal 8"
+            },
+            {
+              "id": "cel.keeper.2.1.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.keeper.3",
+      "name": "Conall",
+      "portrait": 2,
+      "generation": 3,
+      "cycle": 1,
+      "act": 3,
+      "role": 3,
+      "form": [
+        "Scout",
+        "+17 on the opening attack",
+        "−8 health",
+        "Guarding on turn one forfeits the bonus."
+      ],
+      "bio": "Follows weeping. Would know his sister by her hiccups after tears.",
+      "birth": "Born over the cellar, he learnt from his sister to hiccup through dull toasts. Later he guided mourners.",
+      "persona": "Sensitive, fears getting used to an empty chair. Demands a lament for someone the singers never knew.",
+      "secret": "Slides her chair out himself so the family will think she is home.",
+      "turningPoint": "Bran followed his echo and brought back ribbon. Conall tied it as he had tied his sister’s hair. The knot came undone by itself.",
+      "watch": "A banshee points back to the chair your sister used. The household wonders why you address the furniture.",
+      "boss": "dul",
+      "opponent": "Dullahan",
+      "lastBeat": "He folds his hands so the chair can move without him.",
+      "death": "You halt the rider when he calls your sister Ethne. Dying, you ask your daughter to keep her place. At night someone draws out the chair.",
+      "successor": "Shiva",
+      "partner": {
+        "id": "cel.keeper.3.partner",
+        "name": "Orla",
+        "detail": "a singer, refuses to mourn the living.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "cel.keeper.3.ward",
+        "name": "Bran",
+        "detail": "follows echoes.",
+        "role": 2,
+        "className": "Invoker"
+      },
+      "scene": [
+        "If she comes, what do I say?",
+        "The toast’s still going."
+      ],
+      "quest": {
+        "id": "cel.keeper.3.personal",
+        "name": "Interrupted toast",
+        "start": 3,
+        "finish": 4,
+        "task": "Find the breath in the toast. Flour the floor around the chair.",
+        "choices": [
+          {
+            "label": "Admit it",
+            "change": "family keeps vigil."
+          },
+          {
+            "label": "Show the second print",
+            "change": "mourners learn her laugh."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "cel.keeper.3.0",
+          "name": "Toast break",
+          "when": 0,
+          "trigger": "Open with a cut",
+          "leaves": [
+            {
+              "id": "cel.keeper.3.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "cel.keeper.3.0.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        },
+        {
+          "id": "cel.keeper.3.1",
+          "name": "Chair scrape",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "cel.keeper.3.1.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "cel.keeper.3.1.1",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.keeper.4",
+      "name": "Shiva",
+      "portrait": 3,
+      "generation": 4,
+      "cycle": 1,
+      "act": 4,
+      "role": 2,
+      "form": [
+        "Invoker",
+        "+6 spell",
+        "−10 health",
+        "Casting twice in succession costs 4 health."
+      ],
+      "bio": "Learns insulting verses. Courtiers tell the truth only in those.",
+      "birth": "Born during an oration, she had her howl worked into the refrain. At court she learnt an insult outlives a ban.",
+      "persona": "Brazen, fears amusing the wrong people. The king demands a beggar joke. She wants to change one rhyme.",
+      "secret": "The beggar wrote the sharpest verse.",
+      "turningPoint": "Eilish laughed so quietly the king paid her for good behaviour. Shiva set the coin in silver. It made a fine button.",
+      "watch": "A life between boar and bird falls out of Tuan’s song. Your wrist stops hurting. The curve stays.",
+      "boss": "wic",
+      "opponent": "Thorn King",
+      "lastBeat": "She scrapes off the dedication to the king.",
+      "death": "You unseat the king and tell Tuan about a funeral he ruined. He laughs and stands straight. You die. Your son plants the thorn by the table.",
+      "successor": "Oisin",
+      "partner": {
+        "id": "cel.keeper.4.partner",
+        "name": "Fergal",
+        "detail": "a musician, wants his name kept out of pig rhymes at home.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "cel.keeper.4.ward",
+        "name": "Eilish",
+        "detail": "laughs soundlessly.",
+        "role": 1,
+        "className": "Duelist"
+      },
+      "scene": [
+        "Will you mock me too?",
+        "Already did. Second verse."
+      ],
+      "quest": {
+        "id": "cel.keeper.4.personal",
+        "name": "Whose rhyme",
+        "start": 4,
+        "finish": 5,
+        "task": "Collect both endings. Let the beggar sing the middle.",
+        "choices": [
+          {
+            "label": "Credit him",
+            "change": "a bard’s seat."
+          },
+          {
+            "label": "Shield him",
+            "change": "the king repeats his own insult."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "cel.keeper.4.0",
+          "name": "Royal rhyme",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "cel.keeper.4.0.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "cel.keeper.4.0.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        },
+        {
+          "id": "cel.keeper.4.1",
+          "name": "Voice below",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "cel.keeper.4.1.0",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            },
+            {
+              "id": "cel.keeper.4.1.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.keeper.5",
+      "name": "Oisin",
+      "portrait": 4,
+      "generation": 5,
+      "cycle": 1,
+      "act": 5,
+      "role": 7,
+      "form": [
+        "Daredevil",
+        "+4 damage below half health",
+        "−7 health",
+        "Start at 3 vigour instead of 4."
+      ],
+      "bio": "Sets one place too many every morning.",
+      "birth": "Born at daybreak, he watched guests waiting for a morning that never came. One request for plain water made him a cook.",
+      "persona": "Caring, dreads hearing “enough”. Wants to feed everyone while servants demand leave.",
+      "secret": "Sets a place for his old self to see what rest looks like.",
+      "turningPoint": "Aed brought crustless bread for his grandmother. Oisin trimmed his own loaf to match. They ate outside to spare the floor.",
+      "watch": "Four lift Balor’s lid. His pupil reflects your family at supper. Every hand grips the same place on the wrist.",
+      "boss": "bal",
+      "opponent": "Balor",
+      "lastBeat": "He bites the heel of wedding bread saved until morning.",
+      "death": "You hold his gaze until the eye shuts. “At last someone looked back.” You die. The hills close softly. Your daughter brings breakfast. Nobody has asked in nine centuries whether the guests are still hungry.",
+      "successor": "Deirdre",
+      "partner": {
+        "id": "cel.keeper.5.partner",
+        "name": "Maeve",
+        "detail": "a baker, brings a wooden shield for a wedding tray.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "cel.keeper.5.ward",
+        "name": "Aed",
+        "detail": "bakes crustless bread.",
+        "role": 6,
+        "className": "Hunter"
+      },
+      "scene": [
+        "What goes on your plate?",
+        "Crumbs. Let them see I ate."
+      ],
+      "quest": {
+        "id": "cel.keeper.5.personal",
+        "name": "Last helping",
+        "start": 5,
+        "finish": 1,
+        "task": "Count clean spoons. Ask the staff who is hungry.",
+        "choices": [
+          {
+            "label": "Lay the kitchen table",
+            "change": "cooks eat first."
+          },
+          {
+            "label": "Join the tables",
+            "change": "everyone sits together."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "cel.keeper.5.0",
+          "name": "Extra spoon",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "cel.keeper.5.0.0",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            },
+            {
+              "id": "cel.keeper.5.0.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        },
+        {
+          "id": "cel.keeper.5.1",
+          "name": "Common table",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "cel.keeper.5.1.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "cel.keeper.5.1.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.keeper.6",
+      "name": "Deirdre",
+      "portrait": 5,
+      "generation": 6,
+      "cycle": 2,
+      "act": 1,
+      "role": 1,
+      "form": [
+        "Duelist",
+        "+4 strike",
+        "−7 health",
+        "Third and later consecutive strikes cost 3 health."
+      ],
+      "bio": "Fights with the shield her parents cut their wedding bread on.",
+      "birth": "Born in a shield store, she left teeth marks on her parents’ board. As an armourer she identified owners by such traces.",
+      "persona": "Unyielding, fears a mistaken return. Two families claim one shield.",
+      "secret": "It has two timbers. She patched it herself after a fire.",
+      "turningPoint": "Keira heard a dining table in a stranger’s shield. Deirdre laid a knife across the scratches. It fitted its own groove.",
+      "watch": "The head under his arm reads names.",
+      "boss": "dul",
+      "opponent": "Dullahan",
+      "lastBeat": "",
+      "death": "She stops the Dullahan and dies under the shield. They cut breakfast on it.",
+      "successor": "Lorcan",
+      "partner": {
+        "id": "cel.keeper.6.partner",
+        "name": "Donal",
+        "detail": "a joiner, offers half his table for peace.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "cel.keeper.6.ward",
+        "name": "Keira",
+        "detail": "knows trees with closed eyes.",
+        "role": 0,
+        "className": "Warden"
+      },
+      "scene": [
+        "Which side do I hold?",
+        "Bread side. It’s smooth."
+      ],
+      "quest": {
+        "id": "cel.keeper.6.personal",
+        "name": "Two halves",
+        "start": 1,
+        "finish": 3,
+        "task": "Sound the woods. Compare with the wedding table.",
+        "choices": [
+          {
+            "label": "Divide",
+            "change": "two family boards."
+          },
+          {
+            "label": "Bind",
+            "change": "one shared crest."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "cel.keeper.6.0",
+          "name": "Shield crumbs",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "cel.keeper.6.0.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "cel.keeper.6.0.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        },
+        {
+          "id": "cel.keeper.6.1",
+          "name": "Shared rim",
+          "when": 0,
+          "trigger": "Open with a cut",
+          "leaves": [
+            {
+              "id": "cel.keeper.6.1.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "cel.keeper.6.1.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.keeper.7",
+      "name": "Lorcan",
+      "portrait": 6,
+      "generation": 7,
+      "cycle": 2,
+      "act": 2,
+      "role": 6,
+      "form": [
+        "Hunter",
+        "+9 on a weakness hit",
+        "−7 health",
+        "Skipping an opening drains 1 vigour."
+      ],
+      "bio": "Cuts final words out of sentences to buy the condemned time.",
+      "birth": "Born in a copyist’s hut, he delivered a sentence with the ending chewed by mice. The escapee taught him to cut straight.",
+      "persona": "Exacting, fears full stops. Wants time for appeals while a judge posts guards.",
+      "secret": "A man he saved returned as judge.",
+      "turningPoint": "Cormac joined the scraps into a very long threat. Read backwards by Lorcan it gave the exact watch rota.",
+      "watch": "Roots pierce his throne.",
+      "boss": "wic",
+      "opponent": "Thorn King",
+      "lastBeat": "",
+      "death": "He topples the thorn crown and dies. The judge cuts the stop himself.",
+      "successor": "Morna",
+      "partner": {
+        "id": "cel.keeper.7.partner",
+        "name": "Isolde",
+        "detail": "a binder, insists on keeping trimmings.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "cel.keeper.7.ward",
+        "name": "Cormac",
+        "detail": "restores paper.",
+        "role": 5,
+        "className": "Healer"
+      },
+      "scene": [
+        "When do I read on?",
+        "Wait till the footsteps fade."
+      ],
+      "quest": {
+        "id": "cel.keeper.7.personal",
+        "name": "Final word",
+        "start": 2,
+        "finish": 5,
+        "task": "Match torn edges. Test the judge’s knife.",
+        "choices": [
+          {
+            "label": "Expose him",
+            "change": "recusal."
+          },
+          {
+            "label": "Negotiate",
+            "change": "a day to appeal."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "cel.keeper.7.0",
+          "name": "Cut sentence",
+          "when": 6,
+          "trigger": "Attack an opening",
+          "leaves": [
+            {
+              "id": "cel.keeper.7.0.0",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            },
+            {
+              "id": "cel.keeper.7.0.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        },
+        {
+          "id": "cel.keeper.7.1",
+          "name": "Day of grace",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "cel.keeper.7.1.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "cel.keeper.7.1.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cel.keeper.8",
+      "name": "Morna",
+      "portrait": 7,
+      "generation": 8,
+      "cycle": 2,
+      "act": 3,
+      "role": 4,
+      "form": [
+        "Singer",
+        "+6 attack after guarding",
+        "−1 both attacks",
+        "Two guards in a row lose the bonus."
+      ],
+      "bio": "Drives white cattle towards voices under the hill. One answers in human speech.",
+      "birth": "Born on the way to pasture, she was greeted by a white cow. Her parents missed it. She feeds an empty chair nightly.",
+      "persona": "Trusting, fears being believed. Wants her herd safe from a court collecting marvels.",
+      "secret": "The cow has her voice when she falls silent.",
+      "turningPoint": "Mair named all but one cow. “No prompting.” Morna waited till dawn. Someone at the gate spoke her own name.",
+      "watch": "The head under his arm reads names.",
+      "boss": "dul",
+      "opponent": "Dullahan",
+      "lastBeat": "",
+      "death": "She beats the rider and dies in grass. Her voice drives the herd home.",
+      "successor": "Next branch",
+      "partner": {
+        "id": "cel.keeper.8.partner",
+        "name": "Osgar",
+        "detail": "a herder, asks to speak his own toast.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "cel.keeper.8.ward",
+        "name": "Mair",
+        "detail": "names the entire herd.",
+        "role": 3,
+        "className": "Scout"
+      },
+      "scene": [
+        "Who calls the cows now?",
+        "Listen. They’re calling us."
+      ],
+      "quest": {
+        "id": "cel.keeper.8.personal",
+        "name": "Third bowl",
+        "start": 3,
+        "finish": 1,
+        "task": "Leave milk on two slopes. Let the cow choose a name.",
+        "choices": [
+          {
+            "label": "Call her livestock",
+            "change": "court loses interest."
+          },
+          {
+            "label": "Call her guest",
+            "change": "a chair is drawn up."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "cel.keeper.8.0",
+          "name": "Hill voice",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "cel.keeper.8.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "cel.keeper.8.0.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        },
+        {
+          "id": "cel.keeper.8.1",
+          "name": "Third bowl",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "cel.keeper.8.1.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "cel.keeper.8.1.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "cel.town.1",
+      "name": "Padraig",
+      "role": "Merchant",
+      "town": 1,
+      "meeting": "Trades inn tokens for oil. Return the first to skip the pantry queue.",
+      "line": "Change due in nine hundred years."
+    },
+    {
+      "id": "cel.keeper.6",
+      "name": "Deirdre",
+      "role": "Forge and workshop",
+      "town": 2,
+      "meeting": "Straightens shield rims by sound. Touch one with a wooden spoon and she names the home that cut bread there.",
+      "line": "This one knows more weddings than battles."
+    },
+    {
+      "id": "cel.town.3",
+      "name": "Finnola",
+      "role": "Local authority",
+      "town": 3,
+      "meeting": "The head mourner sets mourning time. Hiccup to get the first allowance for laughter.",
+      "line": "One minute of laughter. Overtime."
+    },
+    {
+      "id": "cel.town.4",
+      "name": "Ness",
+      "role": "Road companion",
+      "town": 4,
+      "meeting": "A travelling harpist hates flattery. Offer a rotten rhyme and she joins to play a gap in Tuan’s story.",
+      "line": "I play best interrupted."
+    },
+    {
+      "id": "cel.town.5",
+      "name": "Brecc",
+      "role": "Resident",
+      "town": 5,
+      "meeting": "Washes feast dishes. Overturn the cauldron for his bill for nine centuries of work.",
+      "line": "They owe me for holidays."
+    }
+  ],
+  "enemies": [
+    {
+      "id": "wis",
+      "name": "Wisp",
+      "town": 1,
+      "appearance": "Jack carries a coal.",
+      "origin": "Jack stole an inn coal and repaid it by guiding late guests from light to light. He leads them astray now because the only lit window travels with him.",
+      "reason": "Windows go out behind him.",
+      "returnScene": "Carry out an ember in a mug. The old kitchen path appears.",
+      "tell": [
+        "Glamour",
+        "Shadow moves alone",
+        "Decoy blunts strikes",
+        "Guard, then cast."
+      ]
+    },
+    {
+      "id": "red",
+      "name": "Redcaps",
+      "town": 2,
+      "appearance": "Dye their caps as they walk.",
+      "origin": "Gate guards earned a cap per siege and opened a dye works in peacetime. Red holds only on a head that can recount the gate’s fall.",
+      "reason": "Colour goes first, then cloth.",
+      "returnScene": "Tell how it was mended. One cap turns green.",
+      "tell": [
+        "Lunge",
+        "Stops mid-step",
+        "Physical rush",
+        "Guard and strike the flank."
+      ]
+    },
+    {
+      "id": "ban",
+      "name": "Banshee",
+      "town": 3,
+      "appearance": "Arrives before mourning.",
+      "origin": "She kept a lament per family. For twins who cried alike she learnt two laughs. Only a hiccup between breaths lasted. It drew her to Conall.",
+      "reason": "Fears missing the last relative.",
+      "returnScene": "Pause in a toast. A shoe creaks under a bench.",
+      "tell": [
+        "Mimic",
+        "A familiar face",
+        "Copies the last attack",
+        "Guard breaks the copy. Change attack."
+      ]
+    },
+    {
+      "id": "cus",
+      "name": "Fairy Hound",
+      "town": 4,
+      "appearance": "Barks three times.",
+      "origin": "The hound escorted hill guests. One bark opened the gate, two the pantry, three meant everyone was home. Now it catches the last guest’s hem.",
+      "reason": "No third echo comes.",
+      "returnScene": "Sound the third with spoon on shield. It curls by the shoes.",
+      "tell": [
+        "Lunge",
+        "Stops mid-step",
+        "Physical rush",
+        "Guard and strike the flank."
+      ]
+    },
+    {
+      "id": "kel",
+      "name": "Kelpie",
+      "town": 5,
+      "appearance": "Its mane smells of river.",
+      "origin": "He followed a saddle washer ashore and learnt the river bends by the turns of her hands. When the channel straightened he began pulling laundry bearers towards water.",
+      "reason": "The water forgot its course.",
+      "returnScene": "Lay out bends in wet cloth. An old stream rises under hoof.",
+      "tell": [
+        "Mimic",
+        "A familiar face",
+        "Copies the last attack",
+        "Guard breaks the copy. Change attack."
+      ]
+    },
+    {
+      "id": "fom",
+      "name": "Fomorian",
+      "town": 3,
+      "appearance": "One eye sees far.",
+      "origin": "At sea he spotted ships for tribute. He saw gulls circle a boat that never came closer. He now takes distance as tribute, dragging boats back.",
+      "reason": "The horizon draws near.",
+      "returnScene": "Lend him a knotted rope. It gains a knot overnight.",
+      "tell": [
+        "Shell",
+        "Head drops",
+        "Armoured charge",
+        "Guard, then strike low."
+      ]
+    }
+  ],
+  "source": "[Tuan’s story](https://ancienttexts.org/library/celtic/ctexts/tuan.html) gives a hawk in this version. [Second Battle of Mag Tuired](https://celt.ucc.ie/published/T300010.html) gives Balor’s lid. Kelpie, fairy hound and redcaps are overseas visitors from Scottish or Border traditions. The suit and court are fictional."
+}

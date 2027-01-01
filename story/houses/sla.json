@@ -1,0 +1,950 @@
+{
+  "id": "sla",
+  "area": "Ukraine",
+  "gate": "The Ford",
+  "title": "Both Hands Full",
+  "cities": [
+    "Two Ovens",
+    "Pitch Town",
+    "Fordmarket",
+    "Bellmakers",
+    "Pile Island"
+  ],
+  "curse": [
+    "White Line",
+    "Repeating an attack costs 7 health. Vary it. Two calls give two chances to change rhythm.",
+    "Flexible defence before first call",
+    "Limited direct damage without support."
+  ],
+  "witness": "Yarema Korzh, the blind minstrel. His sister Motria bakes bread. Twice the church is rebuilt around the step he sits on.",
+  "continuity": "Motria is Ostap’s mother, Yarema her brother. Darka mends coats in the first era. Her great-grandson understands the coin. Zoriana marks the inside seam.",
+  "heroes": [
+    {
+      "id": "sla.keeper.1",
+      "name": "Ostap",
+      "portrait": 0,
+      "generation": 1,
+      "cycle": 1,
+      "act": 1,
+      "role": 0,
+      "form": [
+        "Warden",
+        "+16 health",
+        "−2 to both attacks",
+        "A second consecutive guard restores no vigour."
+      ],
+      "bio": "A joiner measures doors by his mother’s shoulders. Nobody should need to knock twice.",
+      "birth": "Born beside an oven, he grew up in wood shavings. His first wages replaced the sill his mother tripped over every morning.",
+      "persona": "Stubborn and kind, he dreads being too late to answer. Wants the gate open at night over the watch’s objections.",
+      "secret": "His own bolt trapped his mother’s hand during a raid.",
+      "turningPoint": "A year before the watch, Petro asked for a second latch. “Inside. So for once you’ll knock before you come in.” Ostap still carries it.",
+      "watch": "Your mother comes home with two loaves under each arm, her crooked little finger white with flour. She knocks twice with her elbow and you let her in. At dusk something in a dead man’s coat knocks twice at the ford. You draw your sabre.",
+      "boss": "upy",
+      "opponent": "Karpo Ocheret, the Undead Captain",
+      "lastBeat": "Before battle he takes down the sign asking visitors to knock.",
+      "death": "You knock the captain’s blade from under the bar. Eight men stand to attention. The ninth coat is empty. You die in Motria’s arms. Your daughter finds a drawing in your pocket for a latch that opens with a knee.",
+      "successor": "Mariana",
+      "partner": {
+        "id": "sla.keeper.1.partner",
+        "name": "Hanna",
+        "detail": "a potter, wants her own workshop entrance.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "sla.keeper.1.ward",
+        "name": "Petro",
+        "detail": "knows neighbours by their steps.",
+        "role": 2,
+        "className": "Invoker"
+      },
+      "scene": [
+        "Why set the iron so low?",
+        "For stretchers too. Found a better way already?"
+      ],
+      "quest": {
+        "id": "sla.keeper.1.personal",
+        "name": "Knee latch",
+        "start": 1,
+        "finish": 2,
+        "task": "Measure the scratches. Test the latch with both hands full.",
+        "choices": [
+          {
+            "label": "Share the plans",
+            "change": "yards open."
+          },
+          {
+            "label": "Entrust the key to the watch",
+            "change": "two stand duty together."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "sla.keeper.1.0",
+          "name": "Mother’s shoulder",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "sla.keeper.1.0.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "sla.keeper.1.0.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        },
+        {
+          "id": "sla.keeper.1.1",
+          "name": "Silent latch",
+          "when": 3,
+          "trigger": "Focus directly after an attack",
+          "leaves": [
+            {
+              "id": "sla.keeper.1.1.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "sla.keeper.1.1.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.keeper.2",
+      "name": "Mariana",
+      "portrait": 1,
+      "generation": 2,
+      "cycle": 1,
+      "act": 2,
+      "role": 1,
+      "form": [
+        "Duelist",
+        "+4 strike",
+        "−7 health",
+        "Third and later consecutive strikes cost 3 health."
+      ],
+      "bio": "Sleeps upright and builds boats wide enough to sleep in.",
+      "birth": "Born on a raft, she learnt crosscuts from her father, then secretly bent planks over steam. A night wreck left her sleeping upright.",
+      "persona": "Blunt, ashamed of panicking indoors. Must convince the guild to build open ferries.",
+      "secret": "She capsized her first boat to keep passengers from hitting a chain.",
+      "turningPoint": "Yaryna slipped a float under the bench. One still morning Mariana woke to laughter. They had slept on water all night.",
+      "watch": "You inherit a sabre and a handspan of somebody else’s dream. The stone above your face won’t let you sit up any further. In the morning a forest maiden takes your sword hand and picks out a splinter with her teeth.",
+      "boss": "lis",
+      "opponent": "The Forest Herdsman",
+      "lastBeat": "She measures the boat against her shoulders one last time.",
+      "death": "For the first time in twenty years you call your father. His hand moves your thumb off the guard just before the blow. “Still doing it wrong?” “Only when you’re scared.” The Forest Herdsman yields. Behind you a blind doe has made the bank. You die in a boat under an open sky.",
+      "successor": "Ustym",
+      "partner": {
+        "id": "sla.keeper.2.partner",
+        "name": "Klym",
+        "detail": "a pitch burner, wants to swim before the wedding.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "sla.keeper.2.ward",
+        "name": "Yaryna",
+        "detail": "draws without a rule.",
+        "role": 3,
+        "className": "Scout"
+      },
+      "scene": [
+        "Will you lie down now?",
+        "As soon as you take the oars."
+      ],
+      "quest": {
+        "id": "sla.keeper.2.personal",
+        "name": "A berth",
+        "start": 2,
+        "finish": 3,
+        "task": "Dredge the chain. Compare its rust to the keel scar.",
+        "choices": [
+          {
+            "label": "Testify",
+            "change": "the guild removes the barrier."
+          },
+          {
+            "label": "Make an anchor",
+            "change": "the night ferry gains a berth."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "sla.keeper.2.0",
+          "name": "Across the swell",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "sla.keeper.2.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "sla.keeper.2.0.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        },
+        {
+          "id": "sla.keeper.2.1",
+          "name": "Open sky",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "sla.keeper.2.1.0",
+              "fx": 2,
+              "benefit": "Heal 8"
+            },
+            {
+              "id": "sla.keeper.2.1.1",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.keeper.3",
+      "name": "Ustym",
+      "portrait": 2,
+      "generation": 3,
+      "cycle": 1,
+      "act": 3,
+      "role": 6,
+      "form": [
+        "Hunter",
+        "+9 on a weakness hit",
+        "−7 health",
+        "Skipping an opening drains 1 vigour."
+      ],
+      "bio": "Settles the accounts of the dead. Once returned a winter of firewood to a widow.",
+      "birth": "Born to the din of a boatyard, he collected launch nails. He became a clerk when a widow was charged one log per nail.",
+      "persona": "Fussy, afraid of rounding. Wants every excess returned despite a threat to seize the house.",
+      "secret": "Charged the widow’s winter fuel to his own funeral.",
+      "turningPoint": "Mykyta brought dry wood. “The widow sends her love, you fool.” Ustym’s book has no column for that.",
+      "watch": "A drowned man points over his shoulder. An apron is taking bread out of an oven. You ask at every house whose apron it is. Everyone knows the price of a loaf.",
+      "boss": "upy",
+      "opponent": "Karpo Ocheret, the Undead Captain",
+      "lastBeat": "He enters zero for his own expenses.",
+      "death": "Three men. Six empty coats. When you disarm the captain, he hands over the flour bill. Your great-grandmother’s thumbprint signs it. You die at your accounts. Your daughter leaves a space for the name.",
+      "successor": "Varvara",
+      "partner": {
+        "id": "sla.keeper.3.partner",
+        "name": "Lida",
+        "detail": "a forester, insists on counting felled trees too.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "sla.keeper.3.ward",
+        "name": "Mykyta",
+        "detail": "bargains for every splinter.",
+        "role": 0,
+        "className": "Warden"
+      },
+      "scene": [
+        "Where do I keep your books?",
+        "In the stove. If it gets really cold."
+      ],
+      "quest": {
+        "id": "sla.keeper.3.personal",
+        "name": "Winter account",
+        "start": 3,
+        "finish": 4,
+        "task": "Weigh a bundle. Match its brand to the expense book.",
+        "choices": [
+          {
+            "label": "Admit the switch",
+            "change": "the widow speaks in council."
+          },
+          {
+            "label": "Work off the debt",
+            "change": "a common woodshed opens."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "sla.keeper.3.0",
+          "name": "Winter debt",
+          "when": 6,
+          "trigger": "Attack an opening",
+          "leaves": [
+            {
+              "id": "sla.keeper.3.0.0",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            },
+            {
+              "id": "sla.keeper.3.0.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        },
+        {
+          "id": "sla.keeper.3.1",
+          "name": "Square account",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "sla.keeper.3.1.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "sla.keeper.3.1.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.keeper.4",
+      "name": "Varvara",
+      "portrait": 3,
+      "generation": 4,
+      "cycle": 1,
+      "act": 4,
+      "role": 2,
+      "form": [
+        "Invoker",
+        "+6 spell",
+        "−10 health",
+        "Casting twice in succession costs 4 health."
+      ],
+      "bio": "Charges an egg for singing lessons. An old pupil still pays for the company at breakfast.",
+      "birth": "Born over the clerk’s office, she set her father’s numbers to music. Her first choir came from the court queue.",
+      "persona": "Talkative, afraid of deafness. Wants a woman’s deleted voice restored despite the cantor.",
+      "secret": "She traded that verse for a choir seat herself.",
+      "turningPoint": "Zoriana cut an egg groove in the table. The egg walks as Varvara sings. Lately the girl stops it before the teacher notices the quiet.",
+      "watch": "The bell starts to swing as you sit down to supper. By the time it swings back, the dishes are done and the stars are out. You hear nothing. Four verses vanish from the watch song.",
+      "boss": "lis",
+      "opponent": "The Forest Herdsman",
+      "lastBeat": "She gives the pupil her place at the table.",
+      "death": "You wrest the last post from the Herdsman. The doe rubs her neck against it. A strip of apron round her neck has a word sewn inside the seam. You die touching the first letter. Levko unpicks the rest.",
+      "successor": "Levko",
+      "partner": {
+        "id": "sla.keeper.4.partner",
+        "name": "Sava",
+        "detail": "a bell ringer, agrees to silent Sunday mornings.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "sla.keeper.4.ward",
+        "name": "Zoriana",
+        "detail": "feels bass through her palm.",
+        "role": 4,
+        "className": "Singer"
+      },
+      "scene": [
+        "How do I sing a note that isn’t there?",
+        "Breathe in. I’ll start."
+      ],
+      "quest": {
+        "id": "sla.keeper.4.personal",
+        "name": "Second egg",
+        "start": 4,
+        "finish": 5,
+        "task": "Cook a pupil breakfast. Tap the missing beats on a shell.",
+        "choices": [
+          {
+            "label": "Sing in public",
+            "change": "laundresses join."
+          },
+          {
+            "label": "Teach it quietly",
+            "change": "kitchens sing in rounds."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "sla.keeper.4.0",
+          "name": "Laundry choir",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "sla.keeper.4.0.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "sla.keeper.4.0.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        },
+        {
+          "id": "sla.keeper.4.1",
+          "name": "Empty shell",
+          "when": 3,
+          "trigger": "Focus directly after an attack",
+          "leaves": [
+            {
+              "id": "sla.keeper.4.1.0",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            },
+            {
+              "id": "sla.keeper.4.1.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.keeper.5",
+      "name": "Levko",
+      "portrait": 4,
+      "generation": 5,
+      "cycle": 1,
+      "act": 5,
+      "role": 4,
+      "form": [
+        "Singer",
+        "+6 attack after guarding",
+        "−1 both attacks",
+        "Two guards in a row lose the bonus."
+      ],
+      "bio": "Earns a loaf per dozen. Wants to get one home hot.",
+      "birth": "The choir was quarrelling over tempo at his birth. Raised by singers, he stammered. Baking taught him to measure an hour without speech.",
+      "persona": "Painfully generous, afraid of being superfluous. Argues with the owner for a meal break.",
+      "secret": "Leaves his hot loaf on strange doorsteps out of shame at dining alone.",
+      "turningPoint": "Tymish sold a customer the smell alone for the clink of coins. Levko posted the new rate over the oven and never charged him again.",
+      "watch": "You press your cheek to the stone. Someone underneath shifts the whole weight of the ford from hand to hand. Your family makes that little grunt at the door when both hands are full.",
+      "boss": "pid",
+      "opponent": "The One Beneath the Ford",
+      "lastBeat": "He slips enough salt for two into his daughter’s pocket.",
+      "death": "You catch the stone on the flat of your blade. The waves settle. Yarema takes the weight. The eye closes. The water is only water. You die with your hands free. An hour later your daughter Solomiia relieves Yarema. He sits holding his bread in both hands. It never occurred to him anyone would come so soon.",
+      "successor": "Solomiia",
+      "partner": {
+        "id": "sla.keeper.5.partner",
+        "name": "Orysia",
+        "detail": "a miller, wants an invitation spoken aloud.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "sla.keeper.5.ward",
+        "name": "Tymish",
+        "detail": "a yeast expert.",
+        "role": 6,
+        "className": "Hunter"
+      },
+      "scene": [
+        "What shall I tell Yarema?",
+        "Butter’s under the cloth."
+      ],
+      "quest": {
+        "id": "sla.keeper.5.personal",
+        "name": "Thirteenth loaf",
+        "start": 5,
+        "finish": 1,
+        "task": "Walk the shift route with bread. Find where the crust cools.",
+        "choices": [
+          {
+            "label": "Shorten the run",
+            "change": "courtyards smell of bread."
+          },
+          {
+            "label": "Lay a long table",
+            "change": "shifts dine together."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "sla.keeper.5.0",
+          "name": "Hot crust",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "sla.keeper.5.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "sla.keeper.5.0.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        },
+        {
+          "id": "sla.keeper.5.1",
+          "name": "Table end",
+          "when": 3,
+          "trigger": "Focus directly after an attack",
+          "leaves": [
+            {
+              "id": "sla.keeper.5.1.0",
+              "fx": 2,
+              "benefit": "Heal 8"
+            },
+            {
+              "id": "sla.keeper.5.1.1",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.keeper.6",
+      "name": "Solomiia",
+      "portrait": 5,
+      "generation": 6,
+      "cycle": 2,
+      "act": 1,
+      "role": 5,
+      "form": [
+        "Healer",
+        "+6 health on the first guard of a sequence",
+        "−2 strike",
+        "No stored healing at full health."
+      ],
+      "bio": "Takes an hourglass on watch. Distrusts promises without a time.",
+      "birth": "Born in flour dust, she counted oven queues. Her first relief of Yarema taught her how long an hour under stone could be.",
+      "persona": "Exacting, terrified of oversleeping. Fights the elder for the right to be late.",
+      "secret": "Adds sand to her own glass to let others sleep.",
+      "turningPoint": "Lesia woke her at the wrist and felt a second pulse. Now reliefs hold hands until the next beat.",
+      "watch": "They buried the captain in his long coat, with a sabre and no prayer.",
+      "boss": "upy",
+      "opponent": "Karpo Ocheret, the Undead Captain",
+      "lastBeat": "",
+      "death": "She dies a heartbeat before the bell after besting the captain. Relief is early.",
+      "successor": "Danylo",
+      "partner": {
+        "id": "sla.keeper.6.partner",
+        "name": "Omelian",
+        "detail": "a glassblower, wants one untimed evening.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "sla.keeper.6.ward",
+        "name": "Lesia",
+        "detail": "wakes people without bells.",
+        "role": 7,
+        "className": "Daredevil"
+      },
+      "scene": [
+        "The sand’s stuck. Shake it?",
+        "No. Turn me towards home."
+      ],
+      "quest": {
+        "id": "sla.keeper.6.personal",
+        "name": "Last grain",
+        "start": 1,
+        "finish": 3,
+        "task": "Time the glasses against a post’s shadow. Swap them.",
+        "choices": [
+          {
+            "label": "Equalise them",
+            "change": "hourly bells."
+          },
+          {
+            "label": "Set a reserve",
+            "change": "a bench beside the stone."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "sla.keeper.6.0",
+          "name": "Minute of grace",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "sla.keeper.6.0.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "sla.keeper.6.0.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        },
+        {
+          "id": "sla.keeper.6.1",
+          "name": "Stone relief",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "sla.keeper.6.1.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "sla.keeper.6.1.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.keeper.7",
+      "name": "Danylo",
+      "portrait": 6,
+      "generation": 7,
+      "cycle": 2,
+      "act": 2,
+      "role": 7,
+      "form": [
+        "Daredevil",
+        "+4 damage below half health",
+        "−7 health",
+        "Start at 3 vigour instead of 4."
+      ],
+      "bio": "A tracker carries a second whistle for his wife if he forgets human speech.",
+      "birth": "Born at winter camp, he gave a shepherd his first word in exchange for a whistle. Later he knew every wolf by its howl.",
+      "persona": "Taciturn, fears losing speech. Wants flocks separated from packs while hunters demand a drive.",
+      "secret": "Taught the wolves to come to his wedding call.",
+      "turningPoint": "Pavlo bored a slant hole only human lips could sound. Danylo tried it once. Too easy a test by day.",
+      "watch": "He counts his deer with a hazel switch. The wolves count as dogs.",
+      "boss": "lis",
+      "opponent": "The Forest Herdsman",
+      "lastBeat": "",
+      "death": "The Herdsman retreats. Danylo dies whistling his name. A human voice answers from the woods.",
+      "successor": "Oksana",
+      "partner": {
+        "id": "sla.keeper.7.partner",
+        "name": "Palazhka",
+        "detail": "a shepherd, insists on choosing her signal.",
+        "fixed": true,
+        "house": null
+      },
+      "ward": {
+        "id": "sla.keeper.7.ward",
+        "name": "Pavlo",
+        "detail": "carves whistles.",
+        "role": 1,
+        "className": "Duelist"
+      },
+      "scene": [
+        "Which is yours?",
+        "The one your mother turned to."
+      ],
+      "quest": {
+        "id": "sla.keeper.7.personal",
+        "name": "Second whistle",
+        "start": 2,
+        "finish": 5,
+        "task": "Try signals at three clearings. Locate the shared trail.",
+        "choices": [
+          {
+            "label": "Move the flock",
+            "change": "a clear corridor."
+          },
+          {
+            "label": "Change the call",
+            "change": "shepherds answer from a tower."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "sla.keeper.7.0",
+          "name": "Half a voice",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "sla.keeper.7.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "sla.keeper.7.0.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        },
+        {
+          "id": "sla.keeper.7.1",
+          "name": "Pack ear",
+          "when": 0,
+          "trigger": "Open with a cut",
+          "leaves": [
+            {
+              "id": "sla.keeper.7.1.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "sla.keeper.7.1.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sla.keeper.8",
+      "name": "Oksana",
+      "portrait": 7,
+      "generation": 8,
+      "cycle": 2,
+      "act": 3,
+      "role": 3,
+      "form": [
+        "Scout",
+        "+17 on the opening attack",
+        "−8 health",
+        "Guarding on turn one forfeits the bonus."
+      ],
+      "bio": "A courier who can get anything across the marsh except her own shadow.",
+      "birth": "Born on an island at noon, she lost her shadow on her first crossing. A sack of letters under a willow gained her a job instead.",
+      "persona": "Bold, afraid of backlight. Demands two fares to the ferryman’s amusement.",
+      "secret": "Her shadow stayed to deliver refusals Oksana could never voice.",
+      "turningPoint": "Marta recognised the family watermark. Oksana reread her first refusal. “I’m staying home today.” She had forgotten that was allowed.",
+      "watch": "They buried the captain in his long coat, with a sabre and no prayer.",
+      "boss": "upy",
+      "opponent": "Karpo Ocheret, the Undead Captain",
+      "lastBeat": "",
+      "death": "She disarms the captain and dies in sunlight. A shadow holds the edge of the parcel.",
+      "successor": "Next branch",
+      "partner": {
+        "id": "sla.keeper.8.partner",
+        "name": "Yurko",
+        "detail": "a bookbinder, leaves a page for objections.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "sla.keeper.8.ward",
+        "name": "Marta",
+        "detail": "reads watermarks.",
+        "role": 5,
+        "className": "Healer"
+      },
+      "scene": [
+        "You said two would come home.",
+        "Count us on paper."
+      ],
+      "quest": {
+        "id": "sla.keeper.8.personal",
+        "name": "Return fare",
+        "start": 3,
+        "finish": 1,
+        "task": "Leave two letters under the willow. Read the answer against sunlight.",
+        "choices": [
+          {
+            "label": "Reclaim the shadow",
+            "change": "the ferryman hears no."
+          },
+          {
+            "label": "Hire it",
+            "change": "night post opens."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "sla.keeper.8.0",
+          "name": "Shadow weight",
+          "when": 0,
+          "trigger": "Open with a cut",
+          "leaves": [
+            {
+              "id": "sla.keeper.8.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "sla.keeper.8.0.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        },
+        {
+          "id": "sla.keeper.8.1",
+          "name": "Night post",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "sla.keeper.8.1.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "sla.keeper.8.1.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "sla.town.1",
+      "name": "Khrystia",
+      "role": "Merchant",
+      "town": 1,
+      "meeting": "Counts notches to catch false bread orders. Match flour prints and she will serve the nameless.",
+      "line": "If you come without a name, at least say whether you like caraway."
+    },
+    {
+      "id": "sla.town.2",
+      "name": "Hnat",
+      "role": "Forge and workshop",
+      "town": 2,
+      "meeting": "Recognises his grandfather’s grip and wants to refund it. Tap below and he rivets the old eye together.",
+      "line": "Iron’s paid for. I don’t take hush money."
+    },
+    {
+      "id": "sla.town.3",
+      "name": "Omelko",
+      "role": "Local authority",
+      "town": 3,
+      "meeting": "The elder auctions coats to replace a post. Identify the buttons to turn bidding into a roll call.",
+      "line": "We can pay for timber. Can you lend us the names?"
+    },
+    {
+      "id": "sla.town.4",
+      "name": "Olena",
+      "role": "Road companion",
+      "town": 4,
+      "meeting": "A ringer afraid of heights. Take the lower rope and she joins you to find a bell moving alone.",
+      "line": "Look down for me."
+    },
+    {
+      "id": "sla.town.5",
+      "name": "Prokip",
+      "role": "Resident",
+      "town": 5,
+      "meeting": "Makes shift tags and steals his own nightly. Ask him to stay an hour. He signs the first night.",
+      "line": "Recognise my hand? I’ll use block letters."
+    }
+  ],
+  "enemies": [
+    {
+      "id": "blud",
+      "name": "The Wandering Light",
+      "town": 1,
+      "appearance": "A light that leads you past the same leaning willow three times.",
+      "origin": "A surveyor struck it from flint. Each year he moved the boundary a pace and ordered the spark to mark the old one. Now three roads end at one willow.",
+      "reason": "On the fourth turn there’s no willow. It circles your lamp to keep one bend in the road.",
+      "returnScene": "Leave an Ostap shaving at the fork. At dawn it marks the original line.",
+      "tell": [
+        "Glamour",
+        "Shadow moves alone",
+        "Decoy blunts strikes",
+        "Guard, then cast."
+      ]
+    },
+    {
+      "id": "zly",
+      "name": "The Three Paupers",
+      "town": 2,
+      "appearance": "Three little beggars under the stove. One eats. Two keep count.",
+      "origin": "One came with an empty pot, one with a debt mark, one followed his nose. A widow fed them their first full meal. They count her logs against another cheat.",
+      "reason": "Their last stove still gives off heat. They can put a hand right through the house around it.",
+      "returnScene": "Leave a brick by the woodshed. A receipt for warmth appears beneath it.",
+      "tell": [
+        "Mimic",
+        "A familiar face",
+        "Copies the last attack",
+        "Guard breaks the copy. Change attack."
+      ]
+    },
+    {
+      "id": "pot",
+      "name": "The Drowned Man",
+      "town": 3,
+      "appearance": "He wrings out his cap. The water runs back up his sleeve.",
+      "origin": "He poled the ford ahead of carts in life. After a spring flood took him he asked ferrymen to tie his cap to the pole. It came loose. Now he grabs axles looking for it.",
+      "reason": "He knows the riverbed by touch. Last night his feet found the underside of the sky.",
+      "returnScene": "Plant the pole. His cap marks a safe waterline for Mariana.",
+      "tell": [
+        "Grasp",
+        "Gap at your feet closes",
+        "Point-blank hit",
+        "Guard and break free with magic."
+      ]
+    },
+    {
+      "id": "mav",
+      "name": "The Forest Maiden",
+      "town": 4,
+      "appearance": "A girl with a long braid. Through the gap in her back you can see the rushes.",
+      "origin": "Once she lent shepherds voices in fog. One never came back. She learnt a new voice from whistling reeds. From the bank you can hear it thinning.",
+      "reason": "Something is taking the rushes one by one. She needs someone to stand with their back against hers.",
+      "returnScene": "Stand back to back against the wind. A low note returns to Varvara’s pipe.",
+      "tell": [
+        "Call",
+        "Sudden hush",
+        "Assault on focus",
+        "Keep vigour to cast after guarding."
+      ]
+    },
+    {
+      "id": "bol",
+      "name": "The Bog Spirit",
+      "town": 5,
+      "appearance": "A patch of hungry mud. It keeps a pair of boots for special occasions.",
+      "origin": "Two cobblers asked the marsh to judge a waterproof boot contest. The right still holds water. The spirit turned the left into a frog ferry, one button a crossing.",
+      "reason": "The bog is going dry behind it. It carries the last frog in one boot, with a little water.",
+      "returnScene": "Pay a wooden button. Tiny tracks mark a path after rain.",
+      "tell": [
+        "Shell",
+        "Head drops",
+        "Armoured charge",
+        "Guard, then strike low."
+      ]
+    },
+    {
+      "id": "vov",
+      "name": "The Wolf Changer",
+      "town": 3,
+      "appearance": "A wolf that wipes its feet on the mat and waits to be asked in.",
+      "origin": "A tailor stitched wolf fur into his wedding coat for courage. Each morning his wife guessed how many feet needed shoes. Their joke outlasted three coats.",
+      "reason": "His wife used to know him in either skin. Today she sets out a bowl and asks whose dog he is.",
+      "returnScene": "Set out two pairs. A note answers “Four today.”",
+      "tell": [
+        "Glamour",
+        "Shadow moves alone",
+        "Decoy blunts strikes",
+        "Guard, then cast."
+      ]
+    }
+  ],
+  "source": "[Hnatiuk, Ethnographic Collection 15](https://elib.nlu.org.ua/object.html?id=303) covers wandering, the drowned, upyri and wolf changers. See also [regional traditions](https://www.history.org.ua/?termin=1.%206) and the [wheel lyre](https://www.pyrohiv.com/activities/scarb/kolisna_lira_kin_khikh_poch_khkh_st_). The village, captain and agreement are original."
+}

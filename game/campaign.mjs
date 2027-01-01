@@ -1,3 +1,4 @@
+import { claimants, keeperPage, personalMove, rememberHome, household, stewardFor } from './house.mjs';
 import { dedicate } from './archive.mjs';
 import { newLine,travel,decide,resolveVictory,nextCycle } from '../reader/route.mjs';
 import { buy,upgrade,refit,recycle,investigate,restore } from '../reader/market.mjs';
@@ -19,6 +20,7 @@ export function createGame({story}) {
 // Absolute generation never wraps. Portrait templates may recur without reusing an ancestor ID.
 export function living(s,story) {
   const index=s.history.length;
+  if(s.claim)return {...s.claim,id:index+1,parent:index,cycle:s.line.cycle,act:s.line.keeper};
   const names=story.acts.map(a=>a.name);
   const cast=[...names,...story.cast.filter(v=>!names.includes(v.name)).map(v=>v.name)];
   const portrait=story.cast.findIndex(c=>c.name===cast[index%cast.length]);
@@ -44,10 +46,13 @@ function expedition(s,story,cmd){
   const scar=cmd.scar??null;
   requireRule(scar===null||(mode==='memory'&&Number.isInteger(scar)&&SCARS[scar]),'Oaths are for memories');
   const teacher=s.history.find(h=>h.id===s.lesson)?.role??null;
+  const steward=stewardFor(s,cmd);
+  const training=steward?null:personalMove(keeperPage(story,s.history.length+1),s.personal);
   const fight=startDuel(story,{
-    act,cycle:l.cycle,role:living(s,story).role,teacher,ally:s.alliance,scar,
+    act,cycle:l.cycle,role:steward?.role??living(s,story).role,training,teacher,ally:s.alliance,scar,
     calls:s.history,slots:l.slots,inventory:l.inventory,boon:s.boon
   });
+  if(steward)fight.steward=steward;
   return {...s,fight,mode,result:null,report:''};
 }
 function conclude(s,book,fight) {
@@ -77,17 +82,18 @@ function conclude(s,book,fight) {
   if(!fight.drinks) deeds.push('Dry flask');
   if(fight.turn<=8) deeds.push('Within seven turns');
   if(!deeds.length) deeds.push('Kept the watch');
-  const fallen={...member,boss:key,cause:'The threshold scar closed',deeds,
+  const page=keeperPage(story,member.id);
+  const fallen={...member,home:rememberHome(page,s.personal),boss:key,cause:'The threshold scar closed',deeds,
     clan:s.alliance,lesson:s.lesson,blade:s.line.inventory.weapon?.level??null,
     called:[...fight.used],turns:fight.turn-1,prize:v.prize,after:v.text,
-    ending:member.cycle===1?v.ending:'Another name joins the roll. The hand changes.'};
+    ending:member.cycle===1?v.ending:page?.death??'Another name joins the roll. The hand changes.'};
   const line=act===5?nextCycle(v.state):v.state;
   // Take tonics only on an actual victory. A practice visit or defeat never incurs a bill.
   const inventory={...line.inventory};
   if(fight.drinks) inventory.tonic-=fight.drinks;
   const slots={...line.slots};
   if(v.prize&&!slots.relic&&story.id==='jap') slots.relic=v.prize;
-  return {...closed,history:[...s.history,fallen],pending:true,boon:{},
+  return {...closed,personal:null,claim:null,history:[...s.history,fallen],pending:true,boon:{},
     line:{...line,town:line.keeper,inventory,slots},lesson:member.id,alliance:null,
     result:{type:'watch',silver:line.money-s.line.money,act,prize:v.prize}};
 }
@@ -141,7 +147,9 @@ function reduce(s,book,c) {
   if(s.pending){
     requireRule(c.type==='inherit','Accept the inheritance first');
     requireRule(s.history.some(h=>h.id===c.id),'Pick a recorded teacher');
-    return {...s,lesson:c.id,pending:false,result:null};
+    const heir=c.origin==null?null:claimants(s).find(a=>a.branchOrigin===c.origin);
+    requireRule(c.origin==null||heir,'That branch cannot take the oath');
+    return {...s,claim:heir,lesson:c.id,pending:false,result:null};
   }
   if(s.fight) {
     if(c.type==='retreat') return {...s,fight:null,mode:null,result:null,report:'The inn restored your supplies.'};
@@ -152,9 +160,12 @@ function reduce(s,book,c) {
   }
   const clean={...s,result:null,report:''};
   switch(c.type){
+    case 'invest': case 'resolve': case 'train': case 'promise': case 'pledge':
+      return household(clean,story,c);
     case 'travel': return {...clean,line:travel(s.line,c.town,c.era)};
     case 'ally':
       requireRule(c.index===null||(Number.isInteger(c.index)&&story.clans[c.index]),'Unknown alliance');
+      requireRule(!s.personal?.married||s.alliance===c.index,'Release the pledge before changing houses');
       return {...clean,alliance:c.index};
     case 'teach':
       requireRule(s.history.some(h=>h.id===c.id),'Unknown teacher');

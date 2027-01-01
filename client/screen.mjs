@@ -1,4 +1,6 @@
 // Assembled by tools/build.mjs. The compiler injects the reviewed story and lore as book.
+import { claimants, keeperPage, rememberHome } from '../game/house.mjs';
+import { paintLayers } from './rig.mjs';
 import { AFTERMATH, changedTown } from '../game/archive.mjs';
 import { available,roads } from '../reader/route.mjs';
 import { shop } from '../reader/market.mjs';
@@ -35,7 +37,7 @@ const iconPaths={
   jar:'M9 2h6v5q12 12 2 15H7Q-3 19 9 7zM5 15h14M8 2h8'
 };
 const I=k=>'<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24"><path d="'+iconPaths[k]+'"/></svg>';
-const imageTile=(i,cl='')=>'<span aria-hidden="true" class="tile '+cl+'" style="--x:'+
+const imageTile=(i,cl='')=>i===null?'<span class="proxy '+cl+'">'+I('leaf')+'</span>':'<span aria-hidden="true" class="tile '+cl+'" style="--x:'+
   ((i%4)*100/3)+'%;--y:'+Math.floor(i/4)*50+'%"></span>';
 const btn=(act,label,cl='',off=false,attr='')=>'<button type="button" class="'+cl+'" data-do="'+act+'" '+
   (off?'disabled ':'')+attr+'>'+label+'</button>';
@@ -94,7 +96,7 @@ function buttonsForMember(p,s){
     '</h2><div class="quiet">'+prof.title+' · Generation '+p.id+'</div></div></div>';
   if(now){
     if(s.history.length===1&&!s.firstCall)html+='<div class="newcall">'+I('call')+' New move · Call Kenji in battle</div>';
-    html+='<p class="quote">'+lines.op[s.line.keeper-1][1]+'</p>';
+    html+='<p class="quote">'+(p.detail??(p.id>5?keeperPage(storyData,p.id)?.bio:null)??lines.op[s.line.keeper-1][1])+'</p>';
     if(s.lesson) html+=btn('members',I('call')+'Learned from '+s.history[s.lesson-1].name+
       ' · '+ECHO[s.history[s.lesson-1].role].passive,'slim');
     html+='<div class="pair">'+btn('clan',I('link')+clanLabel(s.alliance),'slim')+
@@ -109,6 +111,10 @@ function buttonsForMember(p,s){
       btn('teach:'+p.id,s.lesson===p.id?'Your current teacher':'Learn this gift','slim',s.lesson===p.id)+
       btn('memory:'+p.id,'Return to the last fight '+I('arrow'),'primary');
   }
+  const hp=keeperPage(storyData,p.id);
+  if(hp)html+=btn('personal:'+p.id,I('leaf')+hp.quest.name+' · '+(now?'Personal quest':'Family record'),'slim');
+  if(p.home?.branch)html+=line('Branch heir',p.home.branch.name);
+  if(p.home?.partner)html+=line('Partner',p.home.partner.name);
   return html;
 }
 function lineage(s){
@@ -139,6 +145,7 @@ function board(s){
     btn('era:'+(i+1),r,l.era===i+1?'selected':'')).join('')+'</div><div class="map">'+
     '<svg viewBox="0 0 100 100" preserveAspectRatio="none">'+tracks+'</svg>'+pins+'</div>'+
     '<h2>'+rn(l.town)+' · '+storyData.cities[l.town-1]+'</h2><p>'+(changedTown(s)??storyData.landmarks[l.town-1])+'</p>'+
+    btn('street','People and road journal','slim')+
     btn('tab:Market','Visit '+vendors[l.town-1]+' '+I('arrow'),'slim')+
     btn('visit:'+l.era,encounterLabel(l)+' '+I('arrow'),'primary')+
     note('Tap a town to travel by road. Visitor duels never spend supplies or change your heir.')+'</section>';
@@ -226,20 +233,40 @@ function moveButton(b,key,who=null){
     '<em>'+forecast+'</em></span>'+(ok?'<b aria-label="Vigour after">◆ '+next.energy+'</b>':''),
     'move '+(next?.status==='lost'?'lethal':''),!ok);
 }
+let plate;
+function showKeeper(){
+  const canvas=document.querySelector('#keeper-pose');
+  if(!canvas||typeof Image==='undefined')return;
+  const ctx=canvas.getContext('2d');
+  if(!ctx)return;
+  if(!plate){
+    plate=new Image();
+    plate.onload=showKeeper;
+    plate.src=duelSheet;
+    return;
+  }
+  if(!plate.complete||!plate.naturalWidth)return;
+  const poses={cut:{chest:1,armR:-2,sleeveR:-1},spell:{armL:2,handL:-2},
+    guard:{head:2,armL:-2,armR:2},focus:{head:2},call:{head:-2,handR:-1}};
+  paintLayers(ctx,plate,duelRig,Number(canvas.dataset.slot),{angles:poses[run.state.fight?.last]});
+  canvas.parentElement.classList.add('ready');
+}
 function actor(tile,name,hp,max,cl){
-  return '<div class="actor '+cl+'">'+imageTile(tile)+'<div class="actorname">'+name+'</div>'+
+  const art=tile===null?'<span class="proxy">'+I('leaf')+'</span>':cl==='hero'?
+    '<div class="paper">'+imageTile(tile)+'<canvas aria-hidden="true" width="362" height="543" id="keeper-pose" data-slot="'+tile+'"></canvas></div>':imageTile(tile);
+  return '<div class="actor '+cl+'">'+art+'<div class="actorname">'+name+'</div>'+
     '<div class="health"><span style="width:'+hp/max*100+'%"></span></div><b>'+hp+' / '+max+'</b></div>';
 }
 function battle(s){
   const b=s.fight,foe=nameOf(b.boss),p=living(s,storyData),m=intent(b),e=b.lastEvent;
   const info=b.knot?'Knot · '+answer(b).map(v=>names[v]).join(' → ')+' or '+b.knot+' more hits':
     b.open?'Opening · hit now for ×1.6':DUELS[b.boss][0];
-  const answerLine=e?.key==='call'?replies[s.history[e.who-1].portrait]:null;
+  const answerLine=e?.key==='call'?(replies[s.history[e.who-1].portrait]??'You left a light for us. Here I am.'):null;
   const event=e?[names[e.key]+' dealt '+e.hit,(e.delta>0?'+':'')+e.delta+' life',...e.notes].join(' · '):
     (s.mode==='watch'?lines.boss[b.boss].before[1]:'Visitor duel · No cost or succession');
   let html='<section class="duel"><div class="arena"><div class="fightbar">'+
     btn('exit','Retreat','bare')+sub(s.mode+' · '+rn(b.act)+' · '+b.turn+'/'+LIMIT)+btn('rules','Rules','bare')+'</div>'+
-    '<div class="fighters">'+actor(p.portrait,p.name,b.hp,b.max,'hero')+'<div class="vs">'+I('sword')+'</div>'+
+    '<div class="fighters">'+actor(b.steward?null:p.portrait,b.steward?.name??p.name,b.hp,b.max,'hero')+'<div class="vs">'+I('sword')+'</div>'+
     actor(bossPic(b.boss),foe,b.foe,b.total,'foe')+'</div>'+
     '<div class="turnlog" role="status">'+(answerLine?'<div class="callreply">“'+(e.who===1&&p.id!==2?'Your sleeve is caught. Let me.':answerLine)+'”</div>':'')+event+'</div></div><section class="actions">'+
     '<div class="omen">'+sub('Phase '+rn(b.phase)+' · '+info)+'<h2>'+m.name+' <b>−'+m.damage+'</b></h2>'+
@@ -254,19 +281,23 @@ function battle(s){
     if(b.relic)html+=btn('play:relic',relicInfo(b.relic)[0],'slim',!canAct(b,'relic'));
     html+='</div>';
   }
+  if(b.training) html+=note(b.training.name+' · '+(b.practised?'Used':b.training.trigger+' → '+b.training.benefit));
   return html+note('Numbers show this turn’s result. ◆ is vigour left after the move.')+'</section></section>';
 }
 function succession(s){
   const last=s.history.at(-1),next=living(s,storyData),l=s.line;
-  const end=last.act===5;
+  const end=last.act===5,others=claimants(s);
   return '<section class="duel"><div class="arena succession">'+sub(end?'A cycle closes':'Victory · Act '+rn(last.act))+
     '<h1>'+last.name+'’s last watch</h1><div class="passing">'+imageTile(last.portrait,'departed')+I('arrow')+
     imageTile(next.portrait)+'</div><p>'+last.ending+'</p><p class="quote">'+last.after+'</p></div>'+
-    '<section class="actions">'+sub('Generation '+next.id)+'<h2>'+next.name+' inherits</h2>'+
+    '<section class="actions">'+sub('Generation '+next.id)+'<h2>'+next.name+(others.length?' or a branch heir':' inherits')+'</h2>'+
     line('Family steel',itemTier(l.inventory.weapon))+line('Silver','+'+s.result.silver+' · '+l.money+' held')+
     (last.prize?line('Relic',relicInfo(last.prize)[0]):line('Record',nameOf(last.boss)))+
     line('House honour',last.deeds[0])+
-    '<h3>Choose one teacher</h3>'+s.history.slice().reverse().map(h=>btn('inherit:'+h.id,
+    (last.home?'<p class="quote">'+(others.length?'The heir':next.name)+' · “'+last.home.scene[0]+'”<br>'+last.name+' · “'+last.home.scene[1]+'”</p>':'')+
+    (others.length?'<h3>Call a pledged line</h3>'+note('Choose a new keeper. The last keeper teaches first. You can change teachers later.')+
+      others.map(b=>btn('branch:'+b.branchOrigin,b.name+' · '+FORM[b.role].title,'slim')).join('')+
+      '<h3>Or keep '+next.name+' and choose a teacher</h3>':'<h3>Choose one teacher</h3>')+s.history.slice().reverse().map(h=>btn('inherit:'+h.id,
     h.name+' · '+ECHO[h.role].passive+I('arrow'),h===last?'primary':'slim')).join('')+
     note('You can now call a fallen keeper into the next fight. Change teachers in the tree for free.')+'</section></section>';
 }
@@ -291,6 +322,7 @@ function draw(){
   let main=s.fight?battle(s):s.pending?succession(s):'<div class="home">'+titleScene(s)+
     '<div class="panel">'+({Lineage:lineage,Market:market,Map:board,Journal:journal})[tab](s)+tabs()+'</div></div>';
   app.innerHTML='<main>'+main+'</main>'+(run.warning?'<div class="warning">'+run.warning+'</div>':'');
+  if(s.fight)showKeeper();
   if(!s.pending&&s.result){
     const r=s.result;
     if(r.type==='lost') showDialog('The inn is still lit','<p>'+r.turns+' turns. No heir was lost. All supplies restored.</p>'+
@@ -318,14 +350,84 @@ function journey(target){
   }
   throw Error('Unknown town');
 }
+function familyChapter(s,id) {
+  const h=keeperPage(storyData,id), actor=family().find(a=>a.id===id);
+  if(!h||!actor)throw Error('Unknown story');
+  const q=h.quest,dead=!!actor.cause,r=s.personal??{},result=dead?actor.home?.choice:r.choice;
+  let html=sub('Generation '+id+' · '+h.name)+'<p>'+h.birth+'</p>'+note(h.persona)+'<p>'+h.turningPoint+'</p>';
+  const personal=dead?actor.home:rememberHome(h,r);
+  if(dead||r.begun)html+='<h3>Confession</h3><p>'+h.secret+'</p>';
+  html+='<h3>'+q.name+'</h3>'+note(q.task);
+  if(result!=null)html+='<p>'+q.choices[result].label+' → '+q.choices[result].change+'</p>';
+  if(dead){
+    if(result==null)html+=note('Left unfinished at succession.');
+    html+=note(h.lastBeat)+'<p>'+h.death+'</p>'+sub('At the handover')+
+      '<p class="quote">“'+h.scene[0]+'”<br>“'+h.scene[1]+'”</p>'+
+      line('Partner',personal?.partner?.name??'—')+line('Branch',personal?.branch?.name??'—')+
+      line('Art',personal?.skill?.name??'—');
+    return showDialog(h.name,html);
+  }
+  if(result==null){
+    const target=r.begun?q.finish:q.start;
+    html+=btn('htravel:'+target,'Visit '+storyData.cities[target-1]+' · '+rn(h.act),'slim');
+    if(s.line.town===target&&s.line.era===h.act){
+      if(!r.begun)html+=btn('invest','Examine the first clue','primary');
+      else html+=note('Choose once. Both paths unlock training.')+
+        q.choices.map((c,i)=>btn('resolve:'+i,c.label,'slim')).join('');
+    }
+    return showDialog('Personal story',html);
+  }
+  html+='<h3>Training</h3>'+note('One art per fight. Change freely outside combat. Each unused point of healing or vigour from an art grants 1 or 2 shield respectively against the next hit.');
+  h.branches.forEach((br,a)=>{
+    html+=sub(br.name)+note(br.trigger);
+    html+=br.leaves.map((v,b)=>btn('train:'+a+':'+b,v.benefit,'slim '+(a===r.path&&b===r.leaf?'selected':''))).join('');
+  });
+  html+='<h3>Household</h3><p>'+h.partner.name+', '+h.partner.detail+'</p>';
+  if(!h.partner.fixed)html+=r.married?btn('promise:no','Release the pledge','slim'):
+    s.alliance===h.partner.house?btn('promise:yes','Agree to these terms together','slim'):
+    btn('clan','Meet through '+clanLabel(h.partner.house),'slim');
+  html+=note('Optional. No extra stats for a marriage. The oath goes to '+h.successor+'.')+
+    '<h3>'+h.ward.name+'</h3><p>'+h.ward.detail+' · '+FORM[h.ward.role].title+'</p>'+
+    note('Choose an adult branch heir to revisit this life’s final duel. After eight lives this line can take the oath.')+
+    ['child','student','none'].map(k=>btn('pledge:'+k,
+      ({child:'Name as adult child',student:'Take a sworn student',none:'Leave the branch open'})[k],
+      'slim '+((r.link??'none')===k?'selected':''))).join('');
+  showDialog('Personal story',html+btn('close','Back to the tree','primary'));
+}
+
+function streetSheet(s) {
+  const world=storyData.house, t=s.line.town;
+  const n=world.npcs[t-1],same=keeperPage(storyData,s.history.length+1)?.id===n.id;
+  let h=sub(n.role)+'<h3>'+n.name+'</h3><p class="quote">“'+n.line+'”</p>'+note(n.meeting);
+  if(same)h+=note('Your own entry in the guild ledger. The counter is staffed by a deputy.');
+  const known=s.history.length>=5?5:Math.min(s.history.length+1,s.line.era);
+  for(const e of world.enemies.filter(a=>a.town===t)) {
+    h+='<h3>'+e.name+'</h3><p>'+e.appearance+'</p>'+note(e.tell[1]+' · '+e.tell[3]);
+    if(known>=2)h+='<p>'+e.origin+'</p>';
+    if(known>=3)h+=note(e.reason);
+    if(known>=4)h+='<details><summary>Return note</summary><p>'+e.returnScene+'</p></details>';
+  }
+  for(const entry of s.history) {
+    const q=keeperPage(storyData,entry.id)?.quest;
+    if(entry.home?.change&&q?.finish===t)h+=hd(q.name)+note(entry.name+' · '+entry.home.change);
+  }
+  if(s.personal?.choice!=null){
+    const q=keeperPage(storyData,s.history.length+1).quest;
+    if(q.finish===t)h+=hd(q.name)+note(q.choices[s.personal.choice].change);
+  }
+  showDialog(storyData.cities[t-1],h+note('Road journal. More pages become readable as the family advances.'));
+}
+
 function openSheet(action,id,s){
   const l=s.line,actorNow=living(s,storyData);
   switch(action){
+    case 'personal':return familyChapter(s,+id);
+    case 'street':return streetSheet(s);
     case 'members':return showDialog('The house',family().reverse().map(p=>btn('member:'+p.id,
       imageTile(p.portrait,'tiny')+p.id+' · '+p.name+' · '+(p.cause?ECHO[p.role].name:'Living'),'slim')).join(''));
     case 'details':{
       const p=family().find(a=>a.id===+id),form=FORM[p.role],e=ECHO[p.role];
-      return showDialog(p.name,'<p>'+storyData.cast[p.portrait].bio+'</p>'+line('Class',form.title)+note(form.cost)+
+      return showDialog(p.name,'<p>'+(p.detail??storyData.cast[p.portrait].bio)+'</p>'+line('Class',form.title)+note(form.cost)+
         line('Marriage alliance',clanLabel(p.cause?p.clan:s.alliance))+
         line('Gift',e.passive)+line('Call',e.name)+note('Deal '+e.damage+
           (e.block?', block '+e.block:'')+(e.expose?', expose a weakness':'')+
@@ -341,9 +443,11 @@ function openSheet(action,id,s){
         blade.owners.map(p=>line(p.id+' · '+p.name,(p.mark?nameOf(p.mark):'Living')+' · '+(p.level===null?'plain':'+'+p.level))).join('')+
         btn('smith','Visit the smith','primary'));
     }
-    case 'clan':return showDialog('Marriage alliances',note('One household gift at a time. Change freely before a duel. Your decision enters the tree at succession.')+
-      storyData.clans.map((c,i)=>btn('ally:'+i,c.name+' · '+c.gift,'slim '+(s.alliance===i?'selected':''))+
-        note(lines.clans[i].habit[1]+' '+lines.clans[i].person[1])).join('')+btn('ally:none','Remain unbound','link'));
+    case 'clan':return showDialog('House alliances',note(s.personal?.married?
+      'Release the pledge in your personal story before changing houses.':
+      'Choose one household gift. A marriage is a separate decision in your personal story.')+
+      storyData.clans.map((c,i)=>btn('ally:'+i,c.name+' · '+c.gift,'slim '+(s.alliance===i?'selected':''),s.personal?.married&&s.alliance!==i)+
+        note(lines.clans[i].habit[1]+' '+lines.clans[i].person[1])).join('')+btn('ally:none','Remain unbound','link',s.personal?.married));
     case 'help':return showDialog('The first watch','<p>Every threshold victory costs one life. Call a fallen keeper during your next fight. Their lesson stays with you.</p>'+
       note('In Map, pick a town and era separately. A guest can scout or read a memory. Only a victory in the current act passes the watch.')+
       note('In Market, tap a vendor to travel. Before your first duel, 48 silver buys a new edge. Shopping is optional.')+
@@ -363,7 +467,8 @@ function openSheet(action,id,s){
     case 'exit':return showDialog('Leave this duel?',note('Only the current attempt ends. Supplies return to the house.')+btn('retreat','Return to the inn','primary'));
     case 'memory':return showDialog('Last watch · '+s.history[+id-1].name,
       note('Recover a margin note or take a harder oath. Your heir and purse stay safe.')+
-      btn('replay:'+id,'Read the memory','primary')+SCARS.map(([n,x],i)=>
+      btn('replay:'+id,'Read the memory','primary')+
+      (s.history[+id-1].home?.branch?btn('steward:'+id,'Replay as '+s.history[+id-1].home.branch.name+' · '+s.history[+id-1].home.branch.className,'slim'):'')+SCARS.map(([n,x],i)=>
       btn('replay:'+id+':'+i,n+(s.badges.includes(s.history[+id-1].act+'/'+i)?' · recorded':''),'slim')+note(x)).join(''));
     case 'quest':{
       const q=available(l,lines).find(a=>a.i===id);
@@ -410,6 +515,24 @@ function respond(code){
   if(openSheet(op,id,s)!==false)return;
   hideDialog();
   switch(op){
+    case 'branch':act('inherit',{id:s.history.length,origin:+id});tab='Lineage';selected=s.history.length+1;break;
+    case 'steward':act('seek',{memory:+id,steward:s.history[+id-1].home.branch.id});break;
+    case 'htravel':
+    case 'invest':case 'resolve':case 'train':case 'promise':case 'pledge':{
+      const h=keeperPage(storyData,s.history.length+1);
+      if(op==='htravel'){journey(+id);act('travel',{town:+id,era:h.act});}
+      else {
+        const payload={id:h.id};
+        if(op==='resolve')payload.choice=+id;
+        if(op==='train'){payload.path=+id;payload.leaf=+arg;}
+        if(op==='promise'){payload.accept=id==='yes';payload.agreed=payload.accept;}
+        if(op==='pledge')payload.link=id==='none'?null:id;
+        act(op,payload);
+      }
+      draw();familyChapter(run.state,h.generation);
+      if(op==='train'||op==='pledge')sheet.querySelector?.('.selected')?.scrollIntoView?.({block:'center'});
+      return;
+    }
     case 'export':{
       const a=document.createElement('a');
       a.href=URL.createObjectURL(new Blob([run.snapshot()],{type:'application/json'}));

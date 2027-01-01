@@ -2,7 +2,7 @@
 
 ## Reference environment
 
-Node 20 or later, local file output and no runtime dependencies. Tested with Node 24. The reference client uses ordinary buttons, native dialogs and local storage. The build combines reviewed source modules in an explicit order, inlines two WebP files and emits a single HTML. The offline build makes no requests. A native application, platform saves, purchase service, production analytics, accessibility audit and store listing are future work.
+Node 20 or later, local file output and no runtime dependencies. Tested with Node 24. The reference client uses ordinary buttons, native dialogs and local storage. The build combines reviewed source modules in an explicit order, inlines three WebP files and emits a single HTML. The offline build makes no requests. A native application, platform saves, purchase service, production analytics, accessibility audit and store listing are future work.
 
 | Entry | Contract |
 | --- | --- |
@@ -10,6 +10,7 @@ Node 20 or later, local file output and no runtime dependencies. Tested with Nod
 | `story/<world>.json` | Stable local identifiers, casts, cities, original turn tells, named items and act outcomes |
 | `lore/<world>.js` | Story entries, encounter text, choices and flag predicates. Both old language slots currently contain English. |
 | `game/rules.mjs` | Eight profiles, eight calls, 24 clan bonuses, 24 boss rows and knots, eight feat conditions |
+| `game/house.mjs` | [Households](households.md), personal training, memory stewards and branch succession |
 | `game/duel.mjs` | `startDuel`, `intent`, `answer`, `canAct`, `advance`. Forecast and commit use the same pure resolver. |
 | `reader/route.mjs` and `reader/market.mjs` | Lower-level helpers. They do not enforce an active battle lock. Client writes pass through `command`. |
 | `game/campaign.mjs` | One reducer validates revision, world, pending receipt, live battle and reward boundaries |
@@ -103,6 +104,8 @@ These unaided trials begin with no teacher, equipment, partner, calls or tonics.
 The automated renderer is a Node harness with stubbed elements. It proves that controls and commands agree. It cannot certify layout, screen-reader output, tap behaviour, frame rate, app lifecycle or the browser’s file-storage policy. The device table remains open until observed.
 
 ## Art pipeline
+
+Open `dist/RID-Atlas.html` for the full illustrated cast and layer controls. Run `node tools/cutouts.mjs --split dist/layers` with ImageMagick 7 to unpack 704 PNGs. See [rig import and review](households.md#art-and-rig-handoff).
 
 Build `dist/art-manifest.json`. A queue entry has a stable ID, region, label, brief, status, reference path and zero-based tile. There are 144 requests, including 64 character portraits, 24 bosses, 40 city scenes, eight weapons and eight panoramas. 69 have prototype references, including all 64 keeper portraits. Each keeper links to an 11-layer cutout rig. The Japanese set includes three bosses, a blade and a panorama. A separate line item is needed for every additional partner, alternate outfit, animation and commercial asset. The current illustrations are AI-generated concept art for an original project. Review anatomy, setting, cultural details and source rights before a commercial release.
 

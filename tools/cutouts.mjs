@@ -117,7 +117,7 @@ if(process.argv[2]==='--split'){
     const pixels=run([rig.file,'-depth','8','rgba:-']), [stride]=rig.size;
     for(const hero of rig.heroes){
       const dir=join(folder,hero.id);mkdirSync(dir,{recursive:true});
-      writeFileSync(join(dir,'rig.json'),JSON.stringify(hero,null,2));
+      writeFileSync(join(dir,'rig.json'),JSON.stringify({...hero,cell:rig.cell,draw:rig.draw},null,2));
       for(const p of hero.layers){
         const [x,y,w,h]=p.rect,raw=Buffer.alloc(w*h*4);
         for(let j=0;j<h;j++)pixels.copy(raw,4*j*w,4*((j+y)*stride+x),4*((j+y)*stride+x+w));

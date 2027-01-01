@@ -1,0 +1,950 @@
+{
+  "id": "azt",
+  "area": "Mexico",
+  "gate": "The Steps",
+  "title": "The Name on the Sole",
+  "cities": [
+    "Sandal Market",
+    "Water Garden",
+    "House of Paint",
+    "Ember Square",
+    "High Terrace"
+  ],
+  "curse": [
+    "Scorched Heart",
+    "Repeated attacks give no healing and cost 4 health. Overkill never counts.",
+    "Recovery through offence",
+    "No recovery on guard."
+  ],
+  "witness": "Xolotl, dusk dog. Guides the sun, yet turns each evening towards the workshop of a sandal maker who fixed his strap.",
+  "continuity": "Two Threads and the nahual apprentice are distinct. The apprentice remembers the gestures, Xolotl the way. Hold the master’s name until V ends.",
+  "heroes": [
+    {
+      "id": "azt.keeper.1",
+      "name": "Cuauhtli",
+      "portrait": 0,
+      "generation": 1,
+      "cycle": 1,
+      "act": 1,
+      "role": 3,
+      "form": [
+        "Scout",
+        "+17 on the opening attack",
+        "−8 health",
+        "Guarding on turn one forfeits the bonus."
+      ],
+      "bio": "Counts every step aloud for the next carrier.",
+      "birth": "Born to water carriers, he counted steps to avoid spills. Given an ember, he heard the whole column join his count.",
+      "persona": "Diligent, fears losing step. Wants shorter stages despite senior carriers calling him weak.",
+      "secret": "Skips a number where a stranger once carried him.",
+      "turningPoint": "Olin missed a heel beat. The line stopped. A strap was tied at the back. Furious at first, Cuauhtli stooped to fix his own sandal.",
+      "watch": "The fifth sun dims. A painted bat dives into the flame again and again. You cup a hand over the lamp.",
+      "boss": "mic",
+      "opponent": "Lord of Mictlan",
+      "lastBeat": "He sheds a sandal to feel the stone.",
+      "death": "You win one extra step from the Lord of Mictlan. You die. Your daughter sees a heel print below the last stair.",
+      "successor": "Xochitl",
+      "partner": {
+        "id": "azt.keeper.1.partner",
+        "name": "Atl",
+        "detail": "a water seller, wants breaks for sellers too.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "azt.keeper.1.ward",
+        "name": "Olin",
+        "detail": "keeps time with heels.",
+        "role": 4,
+        "className": "Singer"
+      },
+      "scene": [
+        "Why stop counting?",
+        "To hear if you’d carry on."
+      ],
+      "quest": {
+        "id": "azt.keeper.1.personal",
+        "name": "Missed count",
+        "start": 1,
+        "finish": 2,
+        "task": "Carry a full bowl. Find the dry step.",
+        "choices": [
+          {
+            "label": "Credit the helper",
+            "change": "carriers pair up."
+          },
+          {
+            "label": "Make a stop",
+            "change": "water on the steps."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "azt.keeper.1.0",
+          "name": "Dry step",
+          "when": 0,
+          "trigger": "Open with a cut",
+          "leaves": [
+            {
+              "id": "azt.keeper.1.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "azt.keeper.1.0.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        },
+        {
+          "id": "azt.keeper.1.1",
+          "name": "Helper’s stride",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "azt.keeper.1.1.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "azt.keeper.1.1.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.keeper.2",
+      "name": "Xochitl",
+      "portrait": 1,
+      "generation": 2,
+      "cycle": 1,
+      "act": 2,
+      "role": 4,
+      "form": [
+        "Singer",
+        "+6 attack after guarding",
+        "−1 both attacks",
+        "Two guards in a row lose the bonus."
+      ],
+      "bio": "A painter who can fold wings into a picture and return them alive.",
+      "birth": "Born in the rains, she dried pictures under her arms until a butterfly escaped. She learnt to let paintings go.",
+      "persona": "Decisive, fears trapping wings forever. A master wants a still mural, she promised birds a morning.",
+      "secret": "One wing beats in her first bird picture.",
+      "turningPoint": "Malina painted a nest in a blank space. That night Xochitl had to level the picture carefully. An egg was rolling out.",
+      "watch": "You sew sandals in your sleep. A jaguar lets you rest your aching feet against his flank. At dawn thread clings to his whiskers.",
+      "boss": "iti",
+      "opponent": "Obsidian Butterfly",
+      "lastBeat": "She pricks an air hole in the roll.",
+      "death": "The Obsidian Butterfly cuts the straps. A drawing of folded wings stills her. Dying, you ask your son to find the maker.",
+      "successor": "Mixtli",
+      "partner": {
+        "id": "azt.keeper.2.partner",
+        "name": "Acatl",
+        "detail": "a brush maker, wants one margin left free.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "azt.keeper.2.ward",
+        "name": "Malina",
+        "detail": "draws nests.",
+        "role": 5,
+        "className": "Healer"
+      },
+      "scene": [
+        "How do I know the paint is dry?",
+        "It asks to go outside."
+      ],
+      "quest": {
+        "id": "azt.keeper.2.personal",
+        "name": "Half a flight",
+        "start": 2,
+        "finish": 3,
+        "task": "Align two painted shadows on water. Hold out a palm.",
+        "choices": [
+          {
+            "label": "Finish the wing",
+            "change": "release."
+          },
+          {
+            "label": "Divide the picture",
+            "change": "two families carry a wing each."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "azt.keeper.2.0",
+          "name": "Folded wings",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "azt.keeper.2.0.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "azt.keeper.2.0.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        },
+        {
+          "id": "azt.keeper.2.1",
+          "name": "Wet paint",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "azt.keeper.2.1.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "azt.keeper.2.1.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.keeper.3",
+      "name": "Mixtli",
+      "portrait": 2,
+      "generation": 3,
+      "cycle": 1,
+      "act": 3,
+      "role": 1,
+      "form": [
+        "Duelist",
+        "+4 strike",
+        "−7 health",
+        "Third and later consecutive strikes cost 3 health."
+      ],
+      "bio": "Guards an empty stall. Knows customers by the wear on their soles.",
+      "birth": "Born under a market awning, he crawled among sandals and knew traders by gait before faces. Set his seat at a lost stall.",
+      "persona": "Stubborn, fears missing Mother’s footfall. The court wants the vacancy rented.",
+      "secret": "Renews a bare print under the counter with his foot every day.",
+      "turningPoint": "Teca proved three people wore one pair. Mixtli widened his bench. It can seat all three.",
+      "watch": "Star beings sit on the steps and point back. A workshop-sized hole hangs in the sky. Nobody knows why the market keeps a stall vacant.",
+      "boss": "mic",
+      "opponent": "Lord of Mictlan",
+      "lastBeat": "He makes room for company.",
+      "death": "You wrest the awl that bound the lower book from the Lord of Mictlan. You die. Your daughter finds the maker’s mark, a reed over water.",
+      "successor": "Citlali",
+      "partner": {
+        "id": "azt.keeper.3.partner",
+        "name": "Cozca",
+        "detail": "a cord seller, shares only legal stalls.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "azt.keeper.3.ward",
+        "name": "Teca",
+        "detail": "recalls strap patterns.",
+        "role": 2,
+        "className": "Invoker"
+      },
+      "scene": [
+        "Whose feet are you watching for?",
+        "The ones that stop here."
+      ],
+      "quest": {
+        "id": "azt.keeper.3.personal",
+        "name": "Rent for a void",
+        "start": 3,
+        "finish": 4,
+        "task": "Take an impression. Walk backwards through the crowd.",
+        "choices": [
+          {
+            "label": "Mark the spot",
+            "change": "guarded stall."
+          },
+          {
+            "label": "Rent to travellers",
+            "change": "fresh witnesses nightly."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "azt.keeper.3.0",
+          "name": "Claimed vacancy",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "azt.keeper.3.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "azt.keeper.3.0.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        },
+        {
+          "id": "azt.keeper.3.1",
+          "name": "Other gait",
+          "when": 6,
+          "trigger": "Attack an opening",
+          "leaves": [
+            {
+              "id": "azt.keeper.3.1.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "azt.keeper.3.1.1",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.keeper.4",
+      "name": "Citlali",
+      "portrait": 3,
+      "generation": 4,
+      "cycle": 1,
+      "act": 4,
+      "role": 2,
+      "form": [
+        "Invoker",
+        "+6 spell",
+        "−10 health",
+        "Casting twice in succession costs 4 health."
+      ],
+      "bio": "Makes sparks by ear. Must now work by touch.",
+      "birth": "Born at a fire feast, she chose kindling by ear. When friction fell silent she felt the wood against her wrist.",
+      "persona": "Proud, fears help. Wants to teach without sound while elders await a song.",
+      "secret": "Once lit the festive fire from a kitchen.",
+      "turningPoint": "Ixtli felt a dance through a floor that carried no music. Citlali knew the pulse in her wrist and took off her sandals.",
+      "watch": "Hot wood. Stinging smoke. No fire, no rasp, no song to bring the carriers up.",
+      "boss": "iti",
+      "opponent": "Obsidian Butterfly",
+      "lastBeat": "She warms her son’s hands between hers.",
+      "death": "You close the wings around a spark and die. Your son takes the upper book down and lays the two together.",
+      "successor": "Tonau",
+      "partner": {
+        "id": "azt.keeper.4.partner",
+        "name": "Yaotl",
+        "detail": "a cook, asks her to value his fire.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "azt.keeper.4.ward",
+        "name": "Ixtli",
+        "detail": "feels tremors underfoot.",
+        "role": 3,
+        "className": "Scout"
+      },
+      "scene": [
+        "What do I sing without sound?",
+        "Your hand. Here’s verse one."
+      ],
+      "quest": {
+        "id": "azt.keeper.4.personal",
+        "name": "Kitchen sun",
+        "start": 4,
+        "finish": 5,
+        "task": "Match heat in two ovens. Pass the rhythm through wood.",
+        "choices": [
+          {
+            "label": "Call the cook",
+            "change": "her mural."
+          },
+          {
+            "label": "Share embers",
+            "change": "paired watch."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "azt.keeper.4.0",
+          "name": "Wood rhythm",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "azt.keeper.4.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "azt.keeper.4.0.1",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            }
+          ]
+        },
+        {
+          "id": "azt.keeper.4.1",
+          "name": "Kitchen heat",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "azt.keeper.4.1.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "azt.keeper.4.1.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.keeper.5",
+      "name": "Tonau",
+      "portrait": 4,
+      "generation": 5,
+      "cycle": 1,
+      "act": 5,
+      "role": 7,
+      "form": [
+        "Daredevil",
+        "+4 damage below half health",
+        "−7 health",
+        "Start at 3 vigour instead of 4."
+      ],
+      "bio": "Youngest bearer of the lower book. Records the people who carried it before him.",
+      "birth": "Born on blank sheets, he carried the book on tiptoe to spare its corner. First to enter those who lent him a shoulder.",
+      "persona": "Hasty, dreads becoming the last picture. Fights painters for room for helpers.",
+      "secret": "Erased his own outline. Each morning it returns in the margin.",
+      "turningPoint": "Tochi bound the book with green grass. In spring it took root in the upper volume. Tonau pretended he could not read the order to cut them apart.",
+      "watch": "Cipactli stirs. Something weightless steps onto its back. Among the carriers you find the eldest, a barefoot cobbler.",
+      "boss": "cip",
+      "opponent": "Cipactli",
+      "lastBeat": "He asks them to raise the book above his head.",
+      "death": "You call the maker by his pet name, Two Threads. A jaguar paw supports your feet. “Heavy,” grumbles Cipactli and sleeps. You die. The fire holds. Four sandals appear at market for the price of two.",
+      "successor": "Nenetl",
+      "partner": {
+        "id": "azt.keeper.5.partner",
+        "name": "Metztli",
+        "detail": "a binder, insists on uncut margins.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "azt.keeper.5.ward",
+        "name": "Tochi",
+        "detail": "binds with grass.",
+        "role": 0,
+        "className": "Warden"
+      },
+      "scene": [
+        "What do I carry when the book is full?",
+        "Whoever struggles to carry it."
+      ],
+      "quest": {
+        "id": "azt.keeper.5.personal",
+        "name": "Free margin",
+        "start": 5,
+        "finish": 1,
+        "task": "Stand books edge to edge. Trace beyond the border.",
+        "choices": [
+          {
+            "label": "Unroll down",
+            "change": "room for hands."
+          },
+          {
+            "label": "Concertina fold",
+            "change": "one page apiece."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "azt.keeper.5.0",
+          "name": "Page edge",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "azt.keeper.5.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "azt.keeper.5.0.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        },
+        {
+          "id": "azt.keeper.5.1",
+          "name": "Helping hand",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "azt.keeper.5.1.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "azt.keeper.5.1.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.keeper.6",
+      "name": "Nenetl",
+      "portrait": 5,
+      "generation": 6,
+      "cycle": 2,
+      "act": 1,
+      "role": 6,
+      "form": [
+        "Hunter",
+        "+9 on a weakness hit",
+        "−7 health",
+        "Skipping an opening drains 1 vigour."
+      ],
+      "bio": "Reads the direction of a procession from a scrap of featherwork.",
+      "birth": "Born in a water garden, she collected floating feathers. Recreating a lost procession earned her a workshop place.",
+      "persona": "Attentive, fears fading. Keeps a mosaic outside despite palace demands.",
+      "secret": "Reversed one fragment to show those walking upstream.",
+      "turningPoint": "Itzel saw a blue streak in a green feather. Nenetl walked the beds until she found where sky once touched water.",
+      "watch": "Hosts without end.",
+      "boss": "mic",
+      "opponent": "Lord of Mictlan",
+      "lastBeat": "",
+      "death": "The Lord of Mictlan makes way. She dies before a feather reaches the water.",
+      "successor": "Icnoyotl",
+      "partner": {
+        "id": "azt.keeper.6.partner",
+        "name": "Tepetl",
+        "detail": "a boatman, wants empty boats included.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "azt.keeper.6.ward",
+        "name": "Itzel",
+        "detail": "knows dozens of greens.",
+        "role": 7,
+        "className": "Daredevil"
+      },
+      "scene": [
+        "Where should I see you from?",
+        "Water. I still have both wings there."
+      ],
+      "quest": {
+        "id": "azt.keeper.6.personal",
+        "name": "Colour of current",
+        "start": 1,
+        "finish": 3,
+        "task": "Turn it in sunlight. Retrace the march to market.",
+        "choices": [
+          {
+            "label": "Reverse the whole",
+            "change": "a way back."
+          },
+          {
+            "label": "Lend it to boat crews",
+            "change": "a floating march."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "azt.keeper.6.0",
+          "name": "Mosaic",
+          "when": 6,
+          "trigger": "Attack an opening",
+          "leaves": [
+            {
+              "id": "azt.keeper.6.0.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "azt.keeper.6.0.1",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            }
+          ]
+        },
+        {
+          "id": "azt.keeper.6.1",
+          "name": "Upstream feather",
+          "when": 3,
+          "trigger": "Focus directly after an attack",
+          "leaves": [
+            {
+              "id": "azt.keeper.6.1.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "azt.keeper.6.1.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.keeper.7",
+      "name": "Icnoyotl",
+      "portrait": 6,
+      "generation": 7,
+      "cycle": 2,
+      "act": 2,
+      "role": 0,
+      "form": [
+        "Warden",
+        "+16 health",
+        "−2 to both attacks",
+        "A second consecutive guard restores no vigour."
+      ],
+      "bio": "Reinforces the planting beds where night eats at the roots.",
+      "birth": "Born on a planting bed his father was still building, he walked narrow banks. After a flood one root bound the neighbourhood plots.",
+      "persona": "Slow to praise, fears bare earth. Neighbours demand the root cut to split the harvest.",
+      "secret": "Old boundary markers lie under the last ear.",
+      "turningPoint": "Coatl tied roots the way the cobbler tied sandals. For the first time in years Icnoyotl slept without checking the bank.",
+      "watch": "Cuts straps cleanly.",
+      "boss": "iti",
+      "opponent": "Obsidian Butterfly",
+      "lastBeat": "",
+      "death": "He folds the butterfly’s wings and dies. A stalk rises from the grain next year.",
+      "successor": "Yaretzi",
+      "partner": {
+        "id": "azt.keeper.7.partner",
+        "name": "Chalchi",
+        "detail": "a grower, keeps an ear for seed.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "azt.keeper.7.ward",
+        "name": "Coatl",
+        "detail": "ties roots.",
+        "role": 1,
+        "className": "Duelist"
+      },
+      "scene": [
+        "Which grain should I save?",
+        "The one you want for breakfast."
+      ],
+      "quest": {
+        "id": "azt.keeper.7.personal",
+        "name": "Under roots",
+        "start": 2,
+        "finish": 5,
+        "task": "Locate markers by water level. Give each neighbour a grain.",
+        "choices": [
+          {
+            "label": "Restore boundaries",
+            "change": "separate landings."
+          },
+          {
+            "label": "Sow together",
+            "change": "common store."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "azt.keeper.7.0",
+          "name": "Common root",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "azt.keeper.7.0.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "azt.keeper.7.0.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        },
+        {
+          "id": "azt.keeper.7.1",
+          "name": "Spring seed",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "azt.keeper.7.1.0",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            },
+            {
+              "id": "azt.keeper.7.1.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "azt.keeper.8",
+      "name": "Yaretzi",
+      "portrait": 7,
+      "generation": 8,
+      "cycle": 2,
+      "act": 3,
+      "role": 5,
+      "form": [
+        "Healer",
+        "+6 health on the first guard of a sequence",
+        "−2 strike",
+        "No stored healing at full health."
+      ],
+      "bio": "Releases eagles before dawn. Trusts only news that flies back.",
+      "birth": "Born before sunrise to bird catchers, she saw her first eagle return her own message. Since then she checks both sides of each feather.",
+      "persona": "Sceptical, fears empty skies. Withholds orders until council releases another bird.",
+      "secret": "She baited the first return. It proved nothing.",
+      "turningPoint": "Ama braided a loop so light that wind took it. Yaretzi followed it till dusk and saw where to go at dawn.",
+      "watch": "Hosts without end.",
+      "boss": "mic",
+      "opponent": "Lord of Mictlan",
+      "lastBeat": "",
+      "death": "She defeats the Lord of Mictlan and dies opening her glove. The eagle returns it to market.",
+      "successor": "Next branch",
+      "partner": {
+        "id": "azt.keeper.8.partner",
+        "name": "Temoc",
+        "detail": "a handler, wants retired birds freed.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "azt.keeper.8.ward",
+        "name": "Ama",
+        "detail": "braids light tethers.",
+        "role": 6,
+        "className": "Hunter"
+      },
+      "scene": [
+        "How many do we wait for?",
+        "All. We only need one for proof."
+      ],
+      "quest": {
+        "id": "azt.keeper.8.personal",
+        "name": "Headwind",
+        "start": 3,
+        "finish": 1,
+        "task": "Send two signs. Locate the terrace feeder.",
+        "choices": [
+          {
+            "label": "Remove bait",
+            "change": "honest trial."
+          },
+          {
+            "label": "Declare the stop",
+            "change": "bird post."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "azt.keeper.8.0",
+          "name": "Second eagle",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "azt.keeper.8.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "azt.keeper.8.0.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        },
+        {
+          "id": "azt.keeper.8.1",
+          "name": "Headwind",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "azt.keeper.8.1.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "azt.keeper.8.1.1",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "azt.town.1",
+      "name": "Quetzal",
+      "role": "Merchant",
+      "town": 1,
+      "meeting": "Sells sandals singly. Match two odd pairs and she reserves small straps for a dog.",
+      "line": "That customer pays in tracks."
+    },
+    {
+      "id": "azt.keeper.6",
+      "name": "Nenetl",
+      "role": "Forge and workshop",
+      "town": 2,
+      "meeting": "Sorts feathers and refits obsidian with a knapper. Bring mosaic scrap for the procession’s direction.",
+      "line": "Turn it to water. Different colour already."
+    },
+    {
+      "id": "azt.town.3",
+      "name": "Tenoch",
+      "role": "Local authority",
+      "town": 3,
+      "meeting": "The chief keeper selects images for the book. Let him carry it and he permits the porters’ hands.",
+      "line": "Somehow the picture weighs more from here."
+    },
+    {
+      "id": "azt.town.4",
+      "name": "Xochin",
+      "role": "Road companion",
+      "town": 4,
+      "meeting": "A guide reads smoke. Share dry fuel and she leads upwind.",
+      "line": "Cough quietly. I’m listening to wood."
+    },
+    {
+      "id": "azt.town.5",
+      "name": "Tecapatl",
+      "role": "Resident",
+      "town": 5,
+      "meeting": "Sweeps steps before the march and destroys tracks. Ask him to keep to the centre to save a print.",
+      "line": "No such track this morning. I’d stake my broom."
+    }
+  ],
+  "enemies": [
+    {
+      "id": "cam",
+      "name": "Camazotz",
+      "town": 1,
+      "appearance": "Bat of the dark house.",
+      "origin": "A travelling K’iche’ storyteller brought his painted bat. When the roll tore, its shadow stayed on the other half. He dives at torches to see whether a shadow follows.",
+      "reason": "Needs fire to see his shadow.",
+      "returnScene": "Hold both pieces to one ember. Wings meet on the wall.",
+      "tell": [
+        "Lunge",
+        "Stops mid-step",
+        "Physical rush",
+        "Guard and strike the flank."
+      ]
+    },
+    {
+      "id": "cha",
+      "name": "Chaneque",
+      "town": 2,
+      "appearance": "Small keepers of a spring.",
+      "origin": "They taught a gardener to move a spring if he never counted them aloud. A tax collector drove them under separate stones. They now stalk anyone counting steps.",
+      "reason": "Water and path sink together.",
+      "returnScene": "Walk the last stretch quietly. Water sounds under the bed.",
+      "tell": [
+        "Shell",
+        "Head drops",
+        "Armoured charge",
+        "Guard, then strike low."
+      ]
+    },
+    {
+      "id": "cih",
+      "name": "Cihuateteo",
+      "town": 3,
+      "appearance": "Escort the sun west.",
+      "origin": "In this tale they trade places to keep a familiar face before the sun. One saw her own noon footprint in the west. They halt processions to count shadows.",
+      "reason": "Sunset draws closer daily.",
+      "returnScene": "Stand up a pole. Its shadow marks the former sunset.",
+      "tell": [
+        "Call",
+        "Sudden hush",
+        "Assault on focus",
+        "Keep vigour to cast after guarding."
+      ]
+    },
+    {
+      "id": "ahu",
+      "name": "Ahuizotl",
+      "town": 4,
+      "appearance": "A hand tips its tail.",
+      "origin": "He swapped lost objects underwater to start quarrels. One day he hauled up a boundary stone with his own print. He tugs the straps of anyone who remembers the shore.",
+      "reason": "Cannot find the lakeshore.",
+      "returnScene": "Trail a line from land. Back comes a stone with a wet handprint.",
+      "tell": [
+        "Grasp",
+        "Gap at your feet closes",
+        "Point-blank hit",
+        "Guard and break free with magic."
+      ]
+    },
+    {
+      "id": "nah",
+      "name": "Jaguar Nahual",
+      "town": 5,
+      "appearance": "Repairs sandals by day.",
+      "origin": "The cobbler’s apprentice sewed for people with his left and dogs with his right. At night both paws bore one awl’s scars. He follows the lower book comparing steps to pictures.",
+      "reason": "His hands look unfamiliar at work.",
+      "returnScene": "Leave Xolotl a knot. Paw and heel prints appear by dawn.",
+      "tell": [
+        "Mimic",
+        "A familiar face",
+        "Copies the last attack",
+        "Guard breaks the copy. Change attack."
+      ]
+    },
+    {
+      "id": "tzi",
+      "name": "Tzitzimime",
+      "town": 3,
+      "appearance": "Stars sit on the lowest step.",
+      "origin": "Each had a step where her first shadow fell. Carriers polished them with their soles until stars showed. When reflections moved ahead of the sky, they came down to look.",
+      "reason": "Nothing to hold above.",
+      "returnScene": "Dust a shining step. One star rises in the reflection.",
+      "tell": [
+        "Lunge",
+        "Stops mid-step",
+        "Physical rush",
+        "Guard and strike the flank."
+      ]
+    }
+  ],
+  "source": "[Florentine Codex VII, 6v](https://florentinecodex.getty.edu/es/book/7/folio/6v) for Xolotl’s transformations. [UNAM](https://e1.portalacademico.cch.unam.mx/alumno/historiademexico1/unidad2/culturamexica/cosmovisionyreligion) for the Fifth Sun. Camazotz is from the K’iche’ Popol Vuh and appears as a picture from a visiting storyteller. Chaneque vary regionally. The books and cobbler are inventions."
+}

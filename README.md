@@ -14,7 +14,7 @@ She smiles. “Well. I’ve had less to worry about.”
 
 ---
 
-[Read the prologue](docs/prologue.md) · [Browse shops and balance](docs/economy.md) · [Read the ending — spoilers](docs/finale.md)
+[Read the prologue](docs/prologue.md) · [Meet all 64 keepers](docs/cast/README.md) · [Browse shops and balance](docs/economy.md) · [Read the ending — spoilers](docs/finale.md)
 
 ![Lantern Town, Japan](client/art/lanterns.webp)
 
@@ -26,11 +26,15 @@ With Node 20 or newer, run `npm run check` at the repository root. No dependency
 
 Choose **Face Nine-Tailed Fox**. Watch the forecast under each move. Guard the heavy strike, then decide whether to cut or cast a seal. After victory choose a teacher. Call the keeper you just lost into the next fight. To return to the first fight, select Kenji’s portrait and **Return to the last fight**.
 
+Open `dist/RID-Atlas.html` for the separate, spoiler-rich art and story viewer. Browse all eight families, inspect the eleven layers of a figure, switch to town records or read a creature’s story. Rebuild with `node tools/gallery.mjs`. For the state model and PNG export see [Households and figures](docs/households.md).
+
 The illustrated chapter is the Japanese campaign, including all five watches, two rematches, the first succession into another cycle, family calls, shop purchases and memories. The shared headless rules cover all eight houses. [Balance checks](balance/check.mjs) run the same turn resolver. The art worklist builds to `dist/art-manifest.json`.
 
-## Forty lives
+## Forty founding lives
 
 In **RID**, a turn-based mobile RPG, you play a family across five generations. In the first act you make a promise. In the second you live with what it cost. By the fifth you may be the only person left who knows what the promise meant.
+
+The five founding lives lead into three more written lives in each house. A keeper can choose a spouse, name an adult child or student and leave behind a personal decision that the next generation can read in town. After eight lives a pledged branch may take the watch.
 
 Each victory at a threshold ends the keeper’s life. The heir starts again with the family’s gifts, its curse and its dead. Call an ancestor into battle, or step into the fight that killed them. From the other side of the field you can see what they missed.
 
@@ -69,7 +73,7 @@ The receipt is a charm. Each discovery improves the first spell you cast after g
 
 - Each world link above opens a campaign book with its towns, cast, five watches, boss histories, relics, marriage alliances, side stories and sources.
 - `lore/` contains the eight gameplay scripts. Supply an empty `LORE_NEW` before loading them. Both text slots currently use English.
-- `story/` contains the cast, room for alternate heirs, towns, boss encounters, travel rules and relics. `balance/` holds the numerical prototype.
+- `story/` contains the cast, households, alternate heirs, towns, boss encounters, travel rules and relics. `balance/` holds the numerical prototype.
 - [Market and workshop](reader/market.mjs) models purchases, upgrades, refits, relic restoration, recycling and eight charm investigations across time.
 - [Travel and succession](reader/route.mjs) implements the story state transitions. [Campaign](game/campaign.mjs) validates transitions and settles outcomes from [duels](game/duel.mjs).
 - From the project root run `node --test` with Node 20 or newer. Run `python3 balance/simulate.py` with Python 3.10 or newer to reproduce the earlier 2,880 standard encounters. Those are a historical baseline, separate from the current boss checks.

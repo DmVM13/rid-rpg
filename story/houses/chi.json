@@ -1,0 +1,950 @@
+{
+  "id": "chi",
+  "area": "China",
+  "gate": "The Wall",
+  "title": "Room for a Second Brush",
+  "cities": [
+    "Lantern Gate",
+    "Well Town",
+    "Tea Pass",
+    "Five Flavours",
+    "Upper Wall"
+  ],
+  "curse": [
+    "Split Signature",
+    "Empowered actions drain 1 vigour. Guard breaks the chain.",
+    "Strong alternating sequences",
+    "Expensive to sustain."
+  ],
+  "witness": "Meng Po makes the soup that lets the dead forget before rebirth. She never forgets who asked for no onions.",
+  "continuity": "Liang passes on a way of keeping count. Meilin reads gestures. Jian carries answers. Xue teaches the other hand. Wen seats two writers at equal height. Hold the second hand until V.",
+  "heroes": [
+    {
+      "id": "chi.keeper.1",
+      "name": "Liang",
+      "portrait": 0,
+      "generation": 1,
+      "cycle": 1,
+      "act": 1,
+      "role": 0,
+      "form": [
+        "Warden",
+        "+16 health",
+        "−2 to both attacks",
+        "A second consecutive guard restores no vigour."
+      ],
+      "bio": "Counts rice and quietly lists those left unfed.",
+      "birth": "Born in a rice store, he played with measures. Joined the watch when he saw the smallest went to porters.",
+      "persona": "Thrifty, fears shortages. Demands night rations against a clerk who counts extra mouths.",
+      "secret": "Lists his own shadow as a worker and shares its ration.",
+      "turningPoint": "Qiu halved a handful and bit through the odd grain. Liang entered a half for the first time. Qiu got the other.",
+      "watch": "Three hundred lights burn. A shadow asks for a second entry. Gratefully it pushes away the extra rice.",
+      "boss": "nia",
+      "opponent": "Nian",
+      "lastBeat": "He wipes soup off the red list.",
+      "death": "You turn Nian with a red register. Dying, you see it ate blank lines around each name. Your daughter hides the leaf in her lining.",
+      "successor": "Meilin",
+      "partner": {
+        "id": "chi.keeper.1.partner",
+        "name": "Su",
+        "detail": "a cook, wants porters served first.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "chi.keeper.1.ward",
+        "name": "Qiu",
+        "detail": "splits a handful evenly.",
+        "role": 2,
+        "className": "Invoker"
+      },
+      "scene": [
+        "Wash two bowls?",
+        "Three. The clerk stayed for dinner."
+      ],
+      "quest": {
+        "id": "chi.keeper.1.personal",
+        "name": "Second queue",
+        "start": 1,
+        "finish": 2,
+        "task": "Swap ladles. Count bowls at dusk.",
+        "choices": [
+          {
+            "label": "Admit the trick",
+            "change": "paid night work."
+          },
+          {
+            "label": "Invite the clerk to queue",
+            "change": "a common pot."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "chi.keeper.1.0",
+          "name": "Double measure",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "chi.keeper.1.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "chi.keeper.1.0.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        },
+        {
+          "id": "chi.keeper.1.1",
+          "name": "Night ration",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "chi.keeper.1.1.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "chi.keeper.1.1.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.keeper.2",
+      "name": "Meilin",
+      "portrait": 1,
+      "generation": 2,
+      "cycle": 1,
+      "act": 2,
+      "role": 6,
+      "form": [
+        "Hunter",
+        "+9 on a weakness hit",
+        "−7 health",
+        "Skipping an opening drains 1 vigour."
+      ],
+      "bio": "Reads a farewell and knows which hand waved.",
+      "birth": "Born above a gate full of waving hands, she copied gestures until a neighbour recognised her husband in an exercise. She began identifying writers.",
+      "persona": "Perceptive, fears betraying confidences. Court demands a fugitive’s identity from a signature.",
+      "secret": "Two people wrote it. One held the other’s wrist.",
+      "turningPoint": "Rong felt a trembling hand through paper. Meilin set down a warm cup. The page went still.",
+      "watch": "A stranger’s hand writes through yours in dreams. A hopping corpse wedges a folded address under the desk. It stops rocking at last.",
+      "boss": "xia",
+      "opponent": "Xiangliu",
+      "lastBeat": "She tucks one corner under a stone.",
+      "death": "You divert Xiangliu’s nine streams into separate moats and die. Your son finds a letter in the dry well in the same hand.",
+      "successor": "Jian",
+      "partner": {
+        "id": "chi.keeper.2.partner",
+        "name": "Jun",
+        "detail": "a stone cutter, asks her never to copy his farewell.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "chi.keeper.2.ward",
+        "name": "Rong",
+        "detail": "knows kin by touch.",
+        "role": 0,
+        "className": "Warden"
+      },
+      "scene": [
+        "How did he wave?",
+        "Both hands. That’s why he dropped the letter."
+      ],
+      "quest": {
+        "id": "chi.keeper.2.personal",
+        "name": "Fourth finger",
+        "start": 2,
+        "finish": 3,
+        "task": "Press the letter to wet stone. Find doubled pressure.",
+        "choices": [
+          {
+            "label": "Show both hands",
+            "change": "case reopened."
+          },
+          {
+            "label": "Ask for a new letter",
+            "change": "a well replies."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "chi.keeper.2.0",
+          "name": "Steady wrist",
+          "when": 6,
+          "trigger": "Attack an opening",
+          "leaves": [
+            {
+              "id": "chi.keeper.2.0.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "chi.keeper.2.0.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        },
+        {
+          "id": "chi.keeper.2.1",
+          "name": "Fourth finger",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "chi.keeper.2.1.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "chi.keeper.2.1.1",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.keeper.3",
+      "name": "Jian",
+      "portrait": 2,
+      "generation": 3,
+      "cycle": 1,
+      "act": 3,
+      "role": 1,
+      "form": [
+        "Duelist",
+        "+4 strike",
+        "−7 health",
+        "Third and later consecutive strikes cost 3 health."
+      ],
+      "bio": "Escorts caravans to villages missing from the register.",
+      "birth": "Born on the tea road, he slept on six chests and knew every stop by taste. Bringing every mule home won him a caravan.",
+      "persona": "Restless, dreads stopping. Refuses to strike an unregistered village from his route.",
+      "secret": "Carries one chest empty each trip for return letters.",
+      "turningPoint": "Bo led in a mule refusing to turn. Jian took down chest six and heard someone inside finishing one more line.",
+      "watch": "A fox points back along a paved road. Six tea chests came that way yesterday. Today nobody knows why anyone paved a field.",
+      "boss": "nia",
+      "opponent": "Nian",
+      "lastBeat": "He sets an empty chest beside the desk.",
+      "death": "You beat Nian defending the letters. You die at the desk. Your daughter pulls up a second chair.",
+      "successor": "Xue",
+      "partner": {
+        "id": "chi.keeper.3.partner",
+        "name": "Ying",
+        "detail": "a tea picker, insists on a rest day.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "chi.keeper.3.ward",
+        "name": "Bo",
+        "detail": "knows every mule.",
+        "role": 3,
+        "className": "Scout"
+      },
+      "scene": [
+        "Why carry air?",
+        "Feel how heavy it comes back."
+      ],
+      "quest": {
+        "id": "chi.keeper.3.personal",
+        "name": "Sixth chest",
+        "start": 3,
+        "finish": 4,
+        "task": "Weigh the load at the pass. Scatter tea over paving.",
+        "choices": [
+          {
+            "label": "Prove the road",
+            "change": "merchants return."
+          },
+          {
+            "label": "Keep a secret post",
+            "change": "villagers choose visitors."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "chi.keeper.3.0",
+          "name": "Hollow chest",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "chi.keeper.3.0.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "chi.keeper.3.0.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        },
+        {
+          "id": "chi.keeper.3.1",
+          "name": "Tea road",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "chi.keeper.3.1.0",
+              "fx": 2,
+              "benefit": "Heal 8"
+            },
+            {
+              "id": "chi.keeper.3.1.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.keeper.4",
+      "name": "Xue",
+      "portrait": 3,
+      "generation": 4,
+      "cycle": 1,
+      "act": 4,
+      "role": 2,
+      "form": [
+        "Invoker",
+        "+6 spell",
+        "−10 health",
+        "Casting twice in succession costs 4 health."
+      ],
+      "bio": "Teaches both hands to sign. The right forgot first.",
+      "birth": "Born in a downpour, she learnt signs from both sides of pages hung to dry. Opened a school behind a mirror.",
+      "persona": "Demanding, fears losing script. Refuses an inspector’s order to expel left-handed pupils.",
+      "secret": "Assembles her late signatures from pupils’ strokes.",
+      "turningPoint": "Lin wrote two names at once. One was Mother’s. Xue did not know the other, yet her right hand lifted to wave.",
+      "watch": "Strokes fall out of signs by noon. Firecrackers go mute. Your mother’s proverb loses its last word.",
+      "boss": "xia",
+      "opponent": "Xiangliu",
+      "lastBeat": "She rubs ink from left palm to right.",
+      "death": "Your mirror makes each head drink its own poison. Xiangliu yields and you die. Your son finds a tiny brush inside Meng Po’s ring.",
+      "successor": "Wen",
+      "partner": {
+        "id": "chi.keeper.4.partner",
+        "name": "Shen",
+        "detail": "a mirror maker, wants to learn left-handed too.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "chi.keeper.4.ward",
+        "name": "Lin",
+        "detail": "writes with twin brushes.",
+        "role": 4,
+        "className": "Singer"
+      },
+      "scene": [
+        "Which hand held me?",
+        "Both. My teeth had the bag."
+      ],
+      "quest": {
+        "id": "chi.keeper.4.personal",
+        "name": "Awkward hand",
+        "start": 4,
+        "finish": 5,
+        "task": "Give the inspector a mirror and brush. Turn the board to light.",
+        "choices": [
+          {
+            "label": "Reveal your signature",
+            "change": "a common seal."
+          },
+          {
+            "label": "Hand out mirrors",
+            "change": "outdoor class."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "chi.keeper.4.0",
+          "name": "Left hand",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "chi.keeper.4.0.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "chi.keeper.4.0.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        },
+        {
+          "id": "chi.keeper.4.1",
+          "name": "Reverse script",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "chi.keeper.4.1.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "chi.keeper.4.1.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.keeper.5",
+      "name": "Wen",
+      "portrait": 4,
+      "generation": 5,
+      "cycle": 1,
+      "act": 5,
+      "role": 4,
+      "form": [
+        "Singer",
+        "+6 attack after guarding",
+        "−1 both attacks",
+        "Two guards in a row lose the bonus."
+      ],
+      "bio": "Keeps two chairs by the gate. Different elbows wear them smooth.",
+      "birth": "Born beside a guard desk, he grew up between chairs hearing arguments over debts. He carried both seats to the gate.",
+      "persona": "Peaceable, fears becoming a judge. The captain wants the uninvited seat removed.",
+      "secret": "Cut his name into the second backrest hoping someone would invite him to sit.",
+      "turningPoint": "Jing offered to fix the rocking chair. Wen declined. In the dark it was the only way to know when somebody sat beside him.",
+      "watch": "Hundun fills the breach. There’s no face to paint. You sit at an empty desk and put two brushes on it.",
+      "boss": "hun",
+      "opponent": "Hundun",
+      "lastBeat": "He leaves room for another pair of knees.",
+      "death": "You weather seven gusts without adding a single feature. You write his name. Hundun settles behind the wall. You die. A brush from beyond the page completes your name.",
+      "successor": "Lan",
+      "partner": {
+        "id": "chi.keeper.5.partner",
+        "name": "Zhen",
+        "detail": "a lacquerer, refuses to cover old scratches.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "chi.keeper.5.ward",
+        "name": "Jing",
+        "detail": "fixes chairs without nails.",
+        "role": 6,
+        "className": "Hunter"
+      },
+      "scene": [
+        "Who gets the second one?",
+        "Whoever is still standing."
+      ],
+      "quest": {
+        "id": "chi.keeper.5.personal",
+        "name": "Elbow polish",
+        "start": 5,
+        "finish": 1,
+        "task": "Strip the lacquer. Compare wear against the desk.",
+        "choices": [
+          {
+            "label": "Move the desk",
+            "change": "seated travellers write."
+          },
+          {
+            "label": "Face the chairs",
+            "change": "guards listen."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "chi.keeper.5.0",
+          "name": "Second chair",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "chi.keeper.5.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "chi.keeper.5.0.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        },
+        {
+          "id": "chi.keeper.5.1",
+          "name": "Lacquer shine",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "chi.keeper.5.1.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "chi.keeper.5.1.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.keeper.6",
+      "name": "Lan",
+      "portrait": 5,
+      "generation": 6,
+      "cycle": 2,
+      "act": 1,
+      "role": 5,
+      "form": [
+        "Healer",
+        "+6 health on the first guard of a sequence",
+        "−2 strike",
+        "No stored healing at full health."
+      ],
+      "bio": "Takes recipes as payment and searches for Meng Po’s fifth flavour.",
+      "birth": "Born over an apothecary, she traded remedies for household recipes learnt by taste. Meng Po’s empty bowl finally stumped her.",
+      "persona": "Inquisitive, fears forgetting home. Seeks a fifth ingredient the cooks will only sell.",
+      "secret": "Omits the onion she hates from every maternal recipe.",
+      "turningPoint": "Dan named all but one ingredient. Lan stepped outside. The scent they could never reproduce came from next door.",
+      "watch": "Appears twice in one year.",
+      "boss": "nia",
+      "opponent": "Nian",
+      "lastBeat": "",
+      "death": "Nian retreats. Lan dies warming her hands on a bowl with a key steeping in it.",
+      "successor": "Hao",
+      "partner": {
+        "id": "chi.keeper.6.partner",
+        "name": "Qiong",
+        "detail": "a cook, wants failures recorded too.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "chi.keeper.6.ward",
+        "name": "Dan",
+        "detail": "knows herbs in steam.",
+        "role": 7,
+        "className": "Daredevil"
+      },
+      "scene": [
+        "Add onion?",
+        "Your dinner. Your call."
+      ],
+      "quest": {
+        "id": "chi.keeper.6.personal",
+        "name": "Fifth taste",
+        "start": 1,
+        "finish": 3,
+        "task": "Make two broths. Let a long-lost traveller smell them.",
+        "choices": [
+          {
+            "label": "Restore onion",
+            "change": "family recipe."
+          },
+          {
+            "label": "Leave water",
+            "change": "guests name their ingredients."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "chi.keeper.6.0",
+          "name": "Scent of home",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "chi.keeper.6.0.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "chi.keeper.6.0.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        },
+        {
+          "id": "chi.keeper.6.1",
+          "name": "Plain water",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "chi.keeper.6.1.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "chi.keeper.6.1.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.keeper.7",
+      "name": "Hao",
+      "portrait": 6,
+      "generation": 7,
+      "cycle": 2,
+      "act": 2,
+      "role": 7,
+      "form": [
+        "Daredevil",
+        "+4 damage below half health",
+        "−7 health",
+        "Start at 3 vigour instead of 4."
+      ],
+      "bio": "Knows ancestors by tapping the wall. One has changed the reply.",
+      "birth": "Born behind an unfinished tower, he tapped a trowel before he spoke. A wall he had just laid answered him.",
+      "persona": "Suspicious, fears a dead brick. Defies an order to demolish the wall.",
+      "secret": "A hollow brick holds a list of unpaid masons.",
+      "turningPoint": "Song found a hollow under their home. Hao passed her the trowel. A rhythm she had never heard answered from inside.",
+      "watch": "Nine heads spoil the water.",
+      "boss": "xia",
+      "opponent": "Xiangliu",
+      "lastBeat": "",
+      "death": "He diverts Xiangliu and dies. An entire crew answers from the wall.",
+      "successor": "Yue",
+      "partner": {
+        "id": "chi.keeper.7.partner",
+        "name": "Fang",
+        "detail": "a well inspector, wants to see where the crack starts.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "chi.keeper.7.ward",
+        "name": "Song",
+        "detail": "finds cavities.",
+        "role": 1,
+        "className": "Duelist"
+      },
+      "scene": [
+        "What if they stop tapping?",
+        "Take the day off. Might be their holiday."
+      ],
+      "quest": {
+        "id": "chi.keeper.7.personal",
+        "name": "Tomorrow’s bucket",
+        "start": 2,
+        "finish": 5,
+        "task": "Lower the signed bucket. Tap its date on brick.",
+        "choices": [
+          {
+            "label": "Open the cache",
+            "change": "back pay."
+          },
+          {
+            "label": "Keep the list inside",
+            "change": "new masons tap answers."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "chi.keeper.7.0",
+          "name": "Trowel echo",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "chi.keeper.7.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "chi.keeper.7.0.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        },
+        {
+          "id": "chi.keeper.7.1",
+          "name": "Hollow brick",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "chi.keeper.7.1.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "chi.keeper.7.1.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chi.keeper.8",
+      "name": "Yue",
+      "portrait": 7,
+      "generation": 8,
+      "cycle": 2,
+      "act": 3,
+      "role": 3,
+      "form": [
+        "Scout",
+        "+17 on the opening attack",
+        "−8 health",
+        "Guarding on turn one forfeits the bonus."
+      ],
+      "bio": "Delivers her own letters to the past. One came back unopened.",
+      "birth": "Born in a postal coach, she received a letter from herself before learning to write. She joined the post to catch herself returning.",
+      "persona": "Ironic, fears opened envelopes. Her chief demands a future postmark.",
+      "secret": "Wrote the request outside, leaving the refusal inside to her successor.",
+      "turningPoint": "Min held the envelope to light and said nothing. Yue knew at last whom she trusted to answer. She gave Min the return stamp too.",
+      "watch": "Appears twice in one year.",
+      "boss": "nia",
+      "opponent": "Nian",
+      "lastBeat": "",
+      "death": "After the second victory over Nian she dies holding an unbroken seal. An empty envelope rides back.",
+      "successor": "Next branch",
+      "partner": {
+        "id": "chi.keeper.8.partner",
+        "name": "Lei",
+        "detail": "a driver, wants his future left untold.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "chi.keeper.8.ward",
+        "name": "Min",
+        "detail": "holds letters to light.",
+        "role": 5,
+        "className": "Healer"
+      },
+      "scene": [
+        "What if I never reply?",
+        "Then the letter’s finally yours."
+      ],
+      "quest": {
+        "id": "chi.keeper.8.personal",
+        "name": "Keep sealed",
+        "start": 3,
+        "finish": 1,
+        "task": "Mirror two postmarks. Deliver a day before posting.",
+        "choices": [
+          {
+            "label": "Return intact",
+            "change": "box for refusals."
+          },
+          {
+            "label": "Add a blank page",
+            "change": "a revisable reply."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "chi.keeper.8.0",
+          "name": "Unbroken seal",
+          "when": 0,
+          "trigger": "Open with a cut",
+          "leaves": [
+            {
+              "id": "chi.keeper.8.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "chi.keeper.8.0.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        },
+        {
+          "id": "chi.keeper.8.1",
+          "name": "Letter to self",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "chi.keeper.8.1.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "chi.keeper.8.1.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "chi.town.1",
+      "name": "Bao",
+      "role": "Merchant",
+      "town": 1,
+      "meeting": "Trades rice at dusk. Show an empty bowl and he weighs the shadow for a refund.",
+      "line": "Your shadow bought for two again."
+    },
+    {
+      "id": "chi.keeper.7",
+      "name": "Hao",
+      "role": "Forge and workshop",
+      "town": 2,
+      "meeting": "Fits bucket hoops, seeks a missing brick. Tap a digger’s signature to return a bucket.",
+      "line": "Dull sound. Someone listening, then."
+    },
+    {
+      "id": "chi.town.3",
+      "name": "Cao",
+      "role": "Local authority",
+      "town": 3,
+      "meeting": "The pass chief wants tax on tea from a lost village. Brew it to put the village in his own register.",
+      "line": "Nobody to bill. Decent tea."
+    },
+    {
+      "id": "chi.town.4",
+      "name": "Yun",
+      "role": "Road companion",
+      "town": 4,
+      "meeting": "A wandering cook seeks the taste of home. Share water and she leads to the kitchen with two voices.",
+      "line": "We boiled water like this. Where’s it from?"
+    },
+    {
+      "id": "chi.town.5",
+      "name": "Xiao",
+      "role": "Resident",
+      "town": 5,
+      "meeting": "Mends brushes. Find a short hair and he gives a pupil a brush for writing from the other side.",
+      "line": "Which side of a brush is left-handed?"
+    }
+  ],
+  "enemies": [
+    {
+      "id": "egu",
+      "name": "Hungry Ghost",
+      "town": 1,
+      "appearance": "A throat like a needle.",
+      "origin": "He sifted grain for a living until each kernel matched. None fit his throat now. He knocks bowls away hoping for crumbs.",
+      "reason": "Rice loses flavour.",
+      "returnScene": "Crush one grain on the rim. A clean bowl remains at the gate.",
+      "tell": [
+        "Lunge",
+        "Stops mid-step",
+        "Physical rush",
+        "Guard and strike the flank."
+      ]
+    },
+    {
+      "id": "jia",
+      "name": "Hopping Corpse",
+      "town": 2,
+      "appearance": "Rigid knees force a hop.",
+      "origin": "The former postman knew the burial road by pace. Forced to hop, he lands on a shop sill once halfway down, knocking its sign loose.",
+      "reason": "The graveyard draws near.",
+      "returnScene": "Unfold the propping address. The sign shows the distance to the old gate.",
+      "tell": [
+        "Grasp",
+        "Gap at your feet closes",
+        "Point-blank hit",
+        "Guard and break free with magic."
+      ]
+    },
+    {
+      "id": "shu",
+      "name": "Water Ghost",
+      "town": 3,
+      "appearance": "Catches sleeves.",
+      "origin": "In life she drew buckets with a long sleeve. She once drew up the moon and sewed its reflection into her lining. Now every sleeve looks like hers.",
+      "reason": "The well gave up its last glint.",
+      "returnScene": "Free the moon into a bowl. One star returns to the well.",
+      "tell": [
+        "Mimic",
+        "A familiar face",
+        "Copies the last attack",
+        "Guard breaks the copy. Change attack."
+      ]
+    },
+    {
+      "id": "hul",
+      "name": "Fox",
+      "town": 4,
+      "appearance": "Changes hands more often than skins.",
+      "origin": "She kept a pass inn and copied farewells for people unable to write. All addresses now lead home to her. Every guest gets a letter seemingly from themselves.",
+      "reason": "She’s running out of addresses.",
+      "returnScene": "Give her a blank envelope. She signs with her own paw for once.",
+      "tell": [
+        "Mimic",
+        "A familiar face",
+        "Copies the last attack",
+        "Guard breaks the copy. Change attack."
+      ]
+    },
+    {
+      "id": "bai",
+      "name": "White Bone Demon",
+      "town": 5,
+      "appearance": "Three faces for sale.",
+      "origin": "She traded disguises for rice. Buyers returned them worn, creased with happiness. She can no longer tell her laugh from theirs in a mirror.",
+      "reason": "She lost her own fourth face.",
+      "returnScene": "Ask for the deposit without a mirror. One face laughs first.",
+      "tell": [
+        "Glamour",
+        "Shadow moves alone",
+        "Decoy blunts strikes",
+        "Guard, then cast."
+      ]
+    },
+    {
+      "id": "niu",
+      "name": "Ox-Head",
+      "town": 3,
+      "appearance": "Presents a pass to the underworld.",
+      "origin": "At a desk where petitioners begged a minute for farewells he filed a leg to keep the clerk busy with a rocking inkstone. The desk vanished, leaving a file and a queue.",
+      "reason": "Seal and office have vanished.",
+      "returnScene": "Bring Wen’s second chair. The line moves both ways for the first time.",
+      "tell": [
+        "Shell",
+        "Head drops",
+        "Armoured charge",
+        "Guard, then strike low."
+      ]
+    }
+  ],
+  "source": "[Zhuangzi, chapter 7](https://wuecampus2.uni-wuerzburg.de/moodle/pluginfile.php/2555505/mod_resource/content/1/Zhuangzi%20Excerps.pdf) for Hundun. Classic of Mountains and Seas for Xiangliu. Journey to the West, chapter 27, for White Bone. Meng Po and Nian come from other popular traditions. The second clerk and Meng Po’s marriage are original."
+}

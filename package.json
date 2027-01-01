@@ -1,12 +1,12 @@
 {
   "name": "rid-eight-thresholds",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "engines": { "node": ">=20" },
   "scripts": {
     "test": "node --test",
-    "build": "node tools/build.mjs && node tools/manifest.mjs",
-    "balance": "node balance/check.mjs",
-    "check": "node --test && node tools/build.mjs && node tools/manifest.mjs && node balance/check.mjs"
+    "build": "node tools/build.mjs && node tools/manifest.mjs && node tools/gallery.mjs",
+    "balance": "node balance/check.mjs && node balance/house.mjs",
+    "check": "node --test && node tools/build.mjs && node tools/manifest.mjs && node tools/gallery.mjs && node balance/check.mjs && node balance/house.mjs"
   }
 }

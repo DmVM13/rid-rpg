@@ -9,5 +9,7 @@ export function load(id) {
   if (!worlds.includes(id)) throw new Error('Unknown world');
   const context = {LORE_NEW:{}};
   runInNewContext(read('lore/'+id+'.js'),context,{filename:id+'.js',timeout:1000});
-  return {story:JSON.parse(read('story/'+id+'.json')),lore:context.LORE_NEW[id]};
+  const story=JSON.parse(read('story/'+id+'.json'));
+  story.house=JSON.parse(read('story/houses/'+id+'.json'));
+  return {story,lore:context.LORE_NEW[id]};
 }

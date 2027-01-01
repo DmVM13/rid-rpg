@@ -1,0 +1,950 @@
+{
+  "id": "egy",
+  "area": "Egypt",
+  "gate": "The Gate",
+  "title": "The Hour of Birds",
+  "cities": [
+    "West Quay",
+    "Reed Court",
+    "Potters’ Town",
+    "City of Scales",
+    "East Gate"
+  ],
+  "curse": [
+    "Blank Cartouche",
+    "Repeat an attack outside an opening and lose 1 vigour.",
+    "Best weakness reward",
+    "Timing dependent."
+  ],
+  "witness": "Herefhaf, the backward-facing ferryman. He knows everyone by the back of their head.",
+  "continuity": "The four scribes are the four keepers before Senmut. Whatever their trade, each takes the same brush. Nebamun holds it sideways like an oar. Senu and Iset keep their own voices.",
+  "heroes": [
+    {
+      "id": "egy.keeper.1",
+      "name": "Hori",
+      "portrait": 0,
+      "generation": 1,
+      "cycle": 1,
+      "act": 1,
+      "role": 6,
+      "form": [
+        "Hunter",
+        "+9 on a weakness hit",
+        "−7 health",
+        "Skipping an opening drains 1 vigour."
+      ],
+      "bio": "A clerk weighs every royal seal separately.",
+      "birth": "Born in a clerk’s boat, he counted sandbags. On his first day at court he weighed a seal and earned a reprimand for curiosity.",
+      "persona": "Insolently polite, fears signing an injustice. Demands separate weighings for hearts and orders against court rules.",
+      "secret": "The reprimand props up the scales.",
+      "turningPoint": "Ipu heard the pan change pitch as the judge entered. Hori turned the seal over for the first time. Lead lay under the wax.",
+      "watch": "A heart is weighed once. Today the pan stays down even when empty. You record the weight of nothing.",
+      "boss": "amm",
+      "opponent": "Devourer of Hearts",
+      "lastBeat": "He writes his daughter instructions on a wrapper.",
+      "death": "You give the Devourer the royal order to weigh. It’s heavier. You die. Your daughter wraps the forbidden lines around a brush.",
+      "successor": "Merit",
+      "partner": {
+        "id": "egy.keeper.1.partner",
+        "name": "Tenet",
+        "detail": "a seal cutter, insists on breaking faulty ones.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "egy.keeper.1.ward",
+        "name": "Ipu",
+        "detail": "hears copper lie.",
+        "role": 3,
+        "className": "Scout"
+      },
+      "scene": [
+        "How heavy is nothing?",
+        "One order lighter today."
+      ],
+      "quest": {
+        "id": "egy.keeper.1.personal",
+        "name": "Wobbly table",
+        "start": 1,
+        "finish": 2,
+        "task": "Remove the papyrus. Exchange empty pans.",
+        "choices": [
+          {
+            "label": "Read the reprimand",
+            "change": "public hearing."
+          },
+          {
+            "label": "Level the table",
+            "change": "honest market scales."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "egy.keeper.1.0",
+          "name": "Weight of law",
+          "when": 6,
+          "trigger": "Attack an opening",
+          "leaves": [
+            {
+              "id": "egy.keeper.1.0.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "egy.keeper.1.0.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        },
+        {
+          "id": "egy.keeper.1.1",
+          "name": "Empty pan",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "egy.keeper.1.1.0",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            },
+            {
+              "id": "egy.keeper.1.1.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.2",
+      "name": "Merit",
+      "portrait": 1,
+      "generation": 2,
+      "cycle": 1,
+      "act": 2,
+      "role": 2,
+      "form": [
+        "Invoker",
+        "+6 spell",
+        "−10 health",
+        "Casting twice in succession costs 4 health."
+      ],
+      "bio": "Gives clay servants a day off. In return they work by night.",
+      "birth": "Born when the river laid clay in the yard, she made Father a helper. It copied one error seven times and asked for leave.",
+      "persona": "Restless, fears turning care into an order. Bargains with a supervisor for rest.",
+      "secret": "Inscribed her first servant with “obey forever”.",
+      "turningPoint": "Sati made a nail-sized key. Merit caught a servant outside that night, just as sheepish about a late walk as she used to be.",
+      "watch": "You dream of clay hands. A shabti pulls beside you. When the rope bites he takes your place.",
+      "boss": "phr",
+      "opponent": "Nameless Pharaoh",
+      "lastBeat": "She leaves wet clay beside the brush.",
+      "death": "You return the seal and defeat the Pharaoh’s claim to a title. You die leaving your son two humble trades, oarsman and laundress.",
+      "successor": "Nebamun",
+      "partner": {
+        "id": "egy.keeper.2.partner",
+        "name": "Rahotep",
+        "detail": "a potter, wants a cold kiln day.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "egy.keeper.2.ward",
+        "name": "Sati",
+        "detail": "models tiny keys.",
+        "role": 7,
+        "className": "Daredevil"
+      },
+      "scene": [
+        "Do they really get tired?",
+        "Of us. Especially us."
+      ],
+      "quest": {
+        "id": "egy.keeper.2.personal",
+        "name": "Seventh impression",
+        "start": 2,
+        "finish": 3,
+        "task": "Collect seven tablets. Let the servant erase one word.",
+        "choices": [
+          {
+            "label": "Erase “forever”",
+            "change": "rotating watch."
+          },
+          {
+            "label": "Erase “obey”",
+            "change": "independent workshop."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "egy.keeper.2.0",
+          "name": "Seventh print",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "egy.keeper.2.0.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "egy.keeper.2.0.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        },
+        {
+          "id": "egy.keeper.2.1",
+          "name": "Cold kiln",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "egy.keeper.2.1.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "egy.keeper.2.1.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.3",
+      "name": "Nebamun",
+      "portrait": 2,
+      "generation": 3,
+      "cycle": 1,
+      "act": 3,
+      "role": 3,
+      "form": [
+        "Scout",
+        "+17 on the opening attack",
+        "−8 health",
+        "Guarding on turn one forfeits the bonus."
+      ],
+      "bio": "Hears the difference between an empty boat and one full of shadows.",
+      "birth": "Born at a rope jetty, he slept under rowers’ benches and learnt to tell shadows from people by the creak.",
+      "persona": "Taciturn, fears an empty splash. Wants a missing man’s wages back from the crew.",
+      "secret": "His share bought his daughter an oar.",
+      "turningPoint": "Khai brought a worn oar. Nebamun paid three coins, recognised the answering callus on his own hand and added a fourth.",
+      "watch": "Apep turns from the sun and points back with his tail. A whole landing is gone. The crew split the pay one fewer way without complaint.",
+      "boss": "amm",
+      "opponent": "Devourer of Hearts",
+      "lastBeat": "He moves aside for an unseen rower.",
+      "death": "You wrest the oarsman Senu’s name board from the Devourer. You die. Your daughter dries it with the wage rolls.",
+      "successor": "Tia",
+      "partner": {
+        "id": "egy.keeper.3.partner",
+        "name": "Henut",
+        "detail": "a ropemaker, defends the last landing.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "egy.keeper.3.ward",
+        "name": "Khai",
+        "detail": "rows by ear.",
+        "role": 0,
+        "className": "Warden"
+      },
+      "scene": [
+        "Where does your share go?",
+        "On the seat that doesn’t creak."
+      ],
+      "quest": {
+        "id": "egy.keeper.3.personal",
+        "name": "Borrowed oar",
+        "start": 3,
+        "finish": 4,
+        "task": "Repeat the stroke at an empty seat. Trace the payroll.",
+        "choices": [
+          {
+            "label": "Return it",
+            "change": "crew pools a refund."
+          },
+          {
+            "label": "Assume the debt",
+            "change": "daughter keeps accounts."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "egy.keeper.3.0",
+          "name": "Dry seat",
+          "when": 0,
+          "trigger": "Open with a cut",
+          "leaves": [
+            {
+              "id": "egy.keeper.3.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "egy.keeper.3.0.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        },
+        {
+          "id": "egy.keeper.3.1",
+          "name": "Stroke for two",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "egy.keeper.3.1.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "egy.keeper.3.1.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.4",
+      "name": "Tia",
+      "portrait": 3,
+      "generation": 4,
+      "cycle": 1,
+      "act": 4,
+      "role": 5,
+      "form": [
+        "Healer",
+        "+6 health on the first guard of a sequence",
+        "−2 strike",
+        "No stored healing at full health."
+      ],
+      "bio": "Restores scraped names. Keeps her own on a slip beneath her tongue.",
+      "birth": "Born in a linen loft, she studied a scribe through cloth. Restoring a workshop sign earned a hundred orders overnight.",
+      "persona": "Secretive, fears an empty mouth. Wants credit while a supervisor claims the finds.",
+      "secret": "Scraped her name off a contract for practice and lost her wages.",
+      "turningPoint": "Bent read the slip through linen. Now she and Tia say the name together nightly. Either may stumble.",
+      "watch": "The papyrus counts eleven hours. A bird opens its beak without singing. Ink runs uphill out of your name.",
+      "boss": "phr",
+      "opponent": "Nameless Pharaoh",
+      "lastBeat": "She puts the slip in her son’s palm.",
+      "death": "You beat the Pharaoh with his seal. He yields Iset a space in his inscription. You die. Your son inherits six names.",
+      "successor": "Senmut",
+      "partner": {
+        "id": "egy.keeper.4.partner",
+        "name": "Paser",
+        "detail": "a weaver, wants the patch visible.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "egy.keeper.4.ward",
+        "name": "Bent",
+        "detail": "reads through linen.",
+        "role": 2,
+        "className": "Invoker"
+      },
+      "scene": [
+        "Can we talk now?",
+        "One moment. Ink’s drying."
+      ],
+      "quest": {
+        "id": "egy.keeper.4.personal",
+        "name": "Under the tongue",
+        "start": 4,
+        "finish": 5,
+        "task": "Moisten the slip. Transfer its imprint to flax.",
+        "choices": [
+          {
+            "label": "Show court",
+            "change": "wages back."
+          },
+          {
+            "label": "Sign the linen",
+            "change": "restorers form a guild."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "egy.keeper.4.0",
+          "name": "Invisible thread",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "egy.keeper.4.0.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "egy.keeper.4.0.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        },
+        {
+          "id": "egy.keeper.4.1",
+          "name": "Scraped line",
+          "when": 3,
+          "trigger": "Focus directly after an attack",
+          "leaves": [
+            {
+              "id": "egy.keeper.4.1.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "egy.keeper.4.1.1",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.5",
+      "name": "Senmut",
+      "portrait": 4,
+      "generation": 5,
+      "cycle": 1,
+      "act": 5,
+      "role": 0,
+      "form": [
+        "Warden",
+        "+16 health",
+        "−2 to both attacks",
+        "A second consecutive guard restores no vigour."
+      ],
+      "bio": "Counts every stroke and claims berths for the untitled.",
+      "birth": "Born at a rowing shift change, he collected titles like shells until a dignitary displaced a laundress.",
+      "persona": "Commanding, fears resembling court. Fights the pilot over workers’ seats.",
+      "secret": "Bought his own berth with a title.",
+      "turningPoint": "Hemu counted strokes made from the towpath. Senmut ran out of fingers and had to borrow passengers’ hands.",
+      "watch": "You enter yourself last. Four scribes and before them the two who hauled the boat and washed the cloth. The sun catches in a serpent’s jaws.",
+      "boss": "apo",
+      "opponent": "Apep",
+      "lastBeat": "He washes the title off the prow.",
+      "death": "You recite all seven. Apep cannot swallow so many words and releases the sun. You die. Your daughter wakes to birdsong. The date seller is late.",
+      "successor": "Ankhesen",
+      "partner": {
+        "id": "egy.keeper.5.partner",
+        "name": "Nubet",
+        "detail": "a steward, refuses an honorary seat.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "egy.keeper.5.ward",
+        "name": "Hemu",
+        "detail": "times strokes.",
+        "role": 5,
+        "className": "Healer"
+      },
+      "scene": [
+        "Save your seat?",
+        "Hold the boat. They’re still coming."
+      ],
+      "quest": {
+        "id": "egy.keeper.5.personal",
+        "name": "Ahead of the line",
+        "start": 5,
+        "finish": 1,
+        "task": "Assign berths by strokes. Inspect the last tag.",
+        "choices": [
+          {
+            "label": "Row",
+            "change": "the laundress boards first."
+          },
+          {
+            "label": "Swap tags",
+            "change": "passengers tow."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "egy.keeper.5.0",
+          "name": "Cost of a seat",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "egy.keeper.5.0.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "egy.keeper.5.0.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        },
+        {
+          "id": "egy.keeper.5.1",
+          "name": "Even pull",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "egy.keeper.5.1.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "egy.keeper.5.1.1",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.6",
+      "name": "Ankhesen",
+      "portrait": 5,
+      "generation": 6,
+      "cycle": 2,
+      "act": 1,
+      "role": 1,
+      "form": [
+        "Duelist",
+        "+4 strike",
+        "−7 health",
+        "Third and later consecutive strikes cost 3 health."
+      ],
+      "bio": "Files down the weights used against debtors’ hearts.",
+      "birth": "Born in a measures shop, she cast a weight from filings. Enough to cheat a whole market.",
+      "persona": "Sharp, fears debtors’ judgement. Wants old cases reopened despite the treasurer.",
+      "secret": "Filed true weights too when her father’s heart lay there.",
+      "turningPoint": "Renen tested weights by ear. Ankhesen plugged her ears and still heard every counterfeit hit the table.",
+      "watch": "Waits by the scales.",
+      "boss": "amm",
+      "opponent": "Devourer of Hearts",
+      "lastBeat": "",
+      "death": "She defeats the Devourer and dies. Both pans are still at last.",
+      "successor": "Pepi",
+      "partner": {
+        "id": "egy.keeper.6.partner",
+        "name": "Djedu",
+        "detail": "a caster, wants fair measures for enemies.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "egy.keeper.6.ward",
+        "name": "Renen",
+        "detail": "spots filed edges.",
+        "role": 6,
+        "className": "Hunter"
+      },
+      "scene": [
+        "Lift my finger off the pan?",
+        "Yes. Even for me."
+      ],
+      "quest": {
+        "id": "egy.keeper.6.personal",
+        "name": "Copper dust",
+        "start": 1,
+        "finish": 3,
+        "task": "Cast a weight. Weigh it against the debt book.",
+        "choices": [
+          {
+            "label": "Confess",
+            "change": "rehearings."
+          },
+          {
+            "label": "Give it to debtors",
+            "change": "their own office."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "egy.keeper.6.0",
+          "name": "Copper filings",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "egy.keeper.6.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "egy.keeper.6.0.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        },
+        {
+          "id": "egy.keeper.6.1",
+          "name": "Counterweight",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "egy.keeper.6.1.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "egy.keeper.6.1.1",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.7",
+      "name": "Pepi",
+      "portrait": 6,
+      "generation": 7,
+      "cycle": 2,
+      "act": 2,
+      "role": 7,
+      "form": [
+        "Daredevil",
+        "+4 damage below half health",
+        "−7 health",
+        "Start at 3 vigour instead of 4."
+      ],
+      "bio": "Catches snakes for hire. Billed Apep for ruined baskets.",
+      "birth": "Born to a basket maker, he caught his first snake looking for coins in Father’s sleeve. Now charges in advance.",
+      "persona": "Boaster, fears an empty basket rustling. Wants Apep to pay despite clerks laughing.",
+      "secret": "Unwove the damaged baskets himself to free the snakes.",
+      "turningPoint": "Nakht left an exit in the trap. Three snakes moved in for the night. Pepi added rent to the bill.",
+      "watch": "An empty cartouche gleams.",
+      "boss": "phr",
+      "opponent": "Nameless Pharaoh",
+      "lastBeat": "",
+      "death": "He wins his argument with Pharaoh and dies pointing at a blank signature line.",
+      "successor": "Nofret",
+      "partner": {
+        "id": "egy.keeper.7.partner",
+        "name": "Tuya",
+        "detail": "a charmer, wants every snake released.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "egy.keeper.7.ward",
+        "name": "Nakht",
+        "detail": "builds traps with exits.",
+        "role": 4,
+        "className": "Singer"
+      },
+      "scene": [
+        "Did they pay?",
+        "In skin. Last year’s too."
+      ],
+      "quest": {
+        "id": "egy.keeper.7.personal",
+        "name": "Snake bill",
+        "start": 2,
+        "finish": 5,
+        "task": "Collect tally reeds. Compare holes with shed skin.",
+        "choices": [
+          {
+            "label": "Waive it",
+            "change": "free releases."
+          },
+          {
+            "label": "Demand a hearing",
+            "change": "Pharaoh sees the bill."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "egy.keeper.7.0",
+          "name": "Slough",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "egy.keeper.7.0.0",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            },
+            {
+              "id": "egy.keeper.7.0.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        },
+        {
+          "id": "egy.keeper.7.1",
+          "name": "Empty basket",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "egy.keeper.7.1.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "egy.keeper.7.1.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "egy.keeper.8",
+      "name": "Nofret",
+      "portrait": 7,
+      "generation": 8,
+      "cycle": 2,
+      "act": 3,
+      "role": 4,
+      "form": [
+        "Singer",
+        "+6 attack after guarding",
+        "−1 both attacks",
+        "Two guards in a row lose the bonus."
+      ],
+      "bio": "Saves pupils’ errors to recognise their hands decades later.",
+      "birth": "Born beside a school, she let her brother correct her hand until its one distinction vanished. She kept her pupils’ drafts ever after.",
+      "persona": "Gentle, fears perfection. Defies an archivist burning errors.",
+      "secret": "Slips her crooked bird into every fair copy.",
+      "turningPoint": "Seshet made a flock of one mistake. Nofret erased the only perfect bird lest the class follow it instead of studying.",
+      "watch": "Waits by the scales.",
+      "boss": "amm",
+      "opponent": "Devourer of Hearts",
+      "lastBeat": "",
+      "death": "Having beaten the Devourer she dies over an exercise. Crooked birds fill the margins.",
+      "successor": "Next branch",
+      "partner": {
+        "id": "egy.keeper.8.partner",
+        "name": "Ameni",
+        "detail": "an archivist, wants proof one mistake matters.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "egy.keeper.8.ward",
+        "name": "Seshet",
+        "detail": "draws birds from memory.",
+        "role": 1,
+        "className": "Duelist"
+      },
+      "scene": [
+        "The foot’s crooked again.",
+        "Now I know you."
+      ],
+      "quest": {
+        "id": "egy.keeper.8.personal",
+        "name": "Limping bird",
+        "start": 3,
+        "finish": 1,
+        "task": "Sort pages by birds’ feet. Find a shared flaw.",
+        "choices": [
+          {
+            "label": "Open the archive",
+            "change": "pupils find kin."
+          },
+          {
+            "label": "Return drafts",
+            "change": "school by correspondence."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "egy.keeper.8.0",
+          "name": "Bird foot",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "egy.keeper.8.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "egy.keeper.8.0.1",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            }
+          ]
+        },
+        {
+          "id": "egy.keeper.8.1",
+          "name": "Pupil’s copy",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "egy.keeper.8.1.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "egy.keeper.8.1.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "egy.town.1",
+      "name": "Huy",
+      "role": "Merchant",
+      "town": 1,
+      "meeting": "Sells dates on birdsong time. Invite him upstairs and he leaves the stall open for rowers.",
+      "line": "Without song I’m working yesterday."
+    },
+    {
+      "id": "egy.town.2",
+      "name": "Bek",
+      "role": "Forge and workshop",
+      "town": 2,
+      "meeting": "Grinds stone blades and gauges floods with reeds. Count down to find a submerged stair.",
+      "line": "Water adds. I subtract."
+    },
+    {
+      "id": "egy.town.3",
+      "name": "Kenamon",
+      "role": "Local authority",
+      "town": 3,
+      "meeting": "The governor counts clay workers as property. Show their rota to win a workshop holiday.",
+      "line": "Who signed on behalf of clay?"
+    },
+    {
+      "id": "egy.town.4",
+      "name": "Maya",
+      "role": "Road companion",
+      "town": 4,
+      "meeting": "Preserves her father’s knots. Tie a test knot on your sleeve and she helps compare the rolls.",
+      "line": "Undo this one yourself. I’ll watch."
+    },
+    {
+      "id": "egy.town.5",
+      "name": "Ibi",
+      "role": "Resident",
+      "town": 5,
+      "meeting": "Keeps nests above the gate. Put a feather in the reeds for a record of the first song.",
+      "line": "People were late. Birds were punctual."
+    }
+  ],
+  "enemies": [
+    {
+      "id": "sca",
+      "name": "Scarabs",
+      "town": 1,
+      "appearance": "Roll fist-sized balls.",
+      "origin": "They began with a worker’s thumbprint in clay. Each took one sign off a nearby tablet. No ball can roll alone now without breaking the inscription.",
+      "reason": "The ground crumbles behind them.",
+      "returnScene": "Draw a shared furrow. A payroll line emerges at dawn.",
+      "tell": [
+        "Lunge",
+        "Stops mid-step",
+        "Physical rush",
+        "Guard and strike the flank."
+      ]
+    },
+    {
+      "id": "ush",
+      "name": "Shabti",
+      "town": 2,
+      "appearance": "A clay servant waits for orders.",
+      "origin": "Made from clay left after a bowl, he was given no trade. He took the last verb he heard. In the tomb it was “stand”.",
+      "reason": "His master has lost every verb.",
+      "returnScene": "Say “rest”. For once a mould in Merit’s workshop stays empty.",
+      "tell": [
+        "Mimic",
+        "A familiar face",
+        "Copies the last attack",
+        "Guard breaks the copy. Change attack."
+      ]
+    },
+    {
+      "id": "mum",
+      "name": "Restless Mummy",
+      "town": 3,
+      "appearance": "Wears another name.",
+      "origin": "A sailmaker signed each corner in life. Two rolls got switched at burial. She turns every boat whose seam she recognises back to the quay.",
+      "reason": "Her own is still called at the quay.",
+      "returnScene": "Lift an old corner. The bow turns to her family home.",
+      "tell": [
+        "Call",
+        "Sudden hush",
+        "Assault on focus",
+        "Keep vigour to cast after guarding."
+      ]
+    },
+    {
+      "id": "cob",
+      "name": "Tomb Cobra",
+      "town": 4,
+      "appearance": "Basks on a slab for millennia.",
+      "origin": "She guarded a carved sun and polished every ray with her scales except the scribe’s sleeping spot. Now she looks under his painted hand for warmth.",
+      "reason": "It no longer holds heat.",
+      "returnScene": "Lay a warm shard on the ray. A reed print develops.",
+      "tell": [
+        "Grasp",
+        "Gap at your feet closes",
+        "Point-blank hit",
+        "Guard and break free with magic."
+      ]
+    },
+    {
+      "id": "sha",
+      "name": "Jackal",
+      "town": 5,
+      "appearance": "Sniffs the embalmer’s tracks.",
+      "origin": "He walked a craftsman home for a drop of oil left at the door. An apprentice mixed seven oils. The trail split seven ways. He lunges at scented sleeves.",
+      "reason": "Scents end beyond the dune.",
+      "returnScene": "Wet flax with the original oil. A dune route opens.",
+      "tell": [
+        "Shell",
+        "Head drops",
+        "Armoured charge",
+        "Guard, then strike low."
+      ]
+    },
+    {
+      "id": "sob",
+      "name": "Crocodile Guard",
+      "town": 3,
+      "appearance": "Takes fish as toll.",
+      "origin": "He took office because the toll fed night rowers. When fish turned hollow he gave up dinner and signed for everyone. Now he fears the inspector most.",
+      "reason": "The river offers empty scales.",
+      "returnScene": "Show him unweighted scales. He signs an empty line at last.",
+      "tell": [
+        "Shell",
+        "Head drops",
+        "Armoured charge",
+        "Guard, then strike low."
+      ]
+    }
+  ],
+  "source": "Book of the Dead, spell 125, for judgement. [Brooklyn Museum, Amduat](https://opencollection.brooklynmuseum.org/objects/118223) for the twelve-hour journey. The workers, decree and seven-name rule are original."
+}

@@ -125,6 +125,10 @@ dialog:focus{outline:none}
 .fightbar{position:absolute;top:3%;width:91%}
 .fighters{display:grid;align-items:center;grid-template-columns:1fr 45px 1fr;width:100%;margin:20px 0}
 .actor{min-width:0}
+.paper canvas,.paper.ready .tile{display:none}
+.paper.ready canvas{display:block;margin:auto;width:100%;max-height:42svh;object-fit:contain;filter:drop-shadow(0 4px 7px #010a10bd)}
+@media(max-width:720px){.paper.ready canvas{height:min(37vw,18svh)}}
+@media(max-height:720px) and (max-width:720px){.paper.ready canvas{height:min(32vw,14svh)}}
 .actor .tile{border:2px solid #ebc48c;border-radius:50% 50% 8px 8px;outline:1px solid #ebc48c9c;outline-offset:4px}
 .actorname{font-size:clamp(18px,2.2vw,28px);text-shadow:0 2px 5px black;margin:14px 0 8px}
 .actor b{font-size:14px;font-variant-numeric:tabular-nums}
@@ -227,3 +231,8 @@ dialog:focus{outline:none}
   .portrait{width:65px}
   .pair .link{font-size:13px}
 }
+
+.proxy{display:grid;place-items:center;max-width:144px;aspect-ratio:1;margin:auto;border:1px solid var(--gold);border-radius:50%;background:#09151ca8;color:var(--gold)}
+.proxy svg{width:40%;height:auto}
+dialog details{border-block:1px solid var(--line);margin-block:10px}
+dialog summary{min-height:44px;padding:10px 0;cursor:pointer;color:var(--gold)}

@@ -1,0 +1,950 @@
+{
+  "id": "gre",
+  "area": "Greece",
+  "gate": "The Pass",
+  "title": "The Trial of Echo",
+  "cities": [
+    "Stone Market",
+    "Nine Wells",
+    "Spring Theatre",
+    "High Court",
+    "Underpeak"
+  ],
+  "curse": [
+    "Court Toll",
+    "First free spell takes 5 health. Choose the spear when near death.",
+    "Immediate free spell",
+    "Free vigour still costs life."
+  ],
+  "witness": "Tiresias remembers every deposition, even a retracted one.",
+  "continuity": "Melita leaves home after Kleia’s birth in III. Shield time runs backwards. She reaches court before I. Lykaon sees his grandson’s wife in bronze. Conceal her name through the duel in III.",
+  "heroes": [
+    {
+      "id": "gre.keeper.1",
+      "name": "Lykaon",
+      "portrait": 0,
+      "generation": 1,
+      "cycle": 1,
+      "act": 1,
+      "role": 0,
+      "form": [
+        "Warden",
+        "+16 health",
+        "−2 to both attacks",
+        "A second consecutive guard restores no vigour."
+      ],
+      "bio": "A court guard who stands as long as the accused must.",
+      "birth": "Born in a court queue, he carried water to defendants as a boy. He earned a spear by striking nobody in a brawl.",
+      "persona": "Reserved, afraid of recognising innocence too late. Demands seats for defendants while the judge counts benches.",
+      "secret": "Once coached a witness so his mother could go home.",
+      "turningPoint": "Myron brought testimony of a lame man overtaking a rider. Lykaon walked it in court and asked for the horse.",
+      "watch": "People call to their dead. The mountain answers in familiar voices. It speaks your name before you can.",
+      "boss": "med",
+      "opponent": "Medusa’s Sister",
+      "lastBeat": "He rests his spear by an empty place.",
+      "death": "You turn the polished shield on Medusa’s immortal sister. She yields. You die and your daughter sees a woman reflected behind an empty shoulder.",
+      "successor": "Ariadne",
+      "partner": {
+        "id": "gre.keeper.1.partner",
+        "name": "Daphne",
+        "detail": "a mason, takes the contract only with a vote.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "gre.keeper.1.ward",
+        "name": "Myron",
+        "detail": "recognises a limp.",
+        "role": 4,
+        "className": "Singer"
+      },
+      "scene": [
+        "You can sit down.",
+        "As soon as the last woman sits."
+      ],
+      "quest": {
+        "id": "gre.keeper.1.personal",
+        "name": "Tired knees",
+        "start": 1,
+        "finish": 2,
+        "task": "Stand through a hearing. Match sandal prints to the roll.",
+        "choices": [
+          {
+            "label": "Seat everyone",
+            "change": "longer hearings."
+          },
+          {
+            "label": "Move judges outside",
+            "change": "shorter speeches."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "gre.keeper.1.0",
+          "name": "Standing right",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "gre.keeper.1.0.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "gre.keeper.1.0.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        },
+        {
+          "id": "gre.keeper.1.1",
+          "name": "Footstone",
+          "when": 3,
+          "trigger": "Focus directly after an attack",
+          "leaves": [
+            {
+              "id": "gre.keeper.1.1.0",
+              "fx": 2,
+              "benefit": "Heal 8"
+            },
+            {
+              "id": "gre.keeper.1.1.1",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.keeper.2",
+      "name": "Ariadne",
+      "portrait": 1,
+      "generation": 2,
+      "cycle": 1,
+      "act": 2,
+      "role": 2,
+      "form": [
+        "Invoker",
+        "+6 spell",
+        "−10 health",
+        "Casting twice in succession costs 4 health."
+      ],
+      "bio": "Knows every spring by taste. Her lover forgot her after one sip.",
+      "birth": "Born in drought, she received a sip from a different spring each birthday. Fell for the man who made her laugh with her mouth full of water.",
+      "persona": "Tender, dreads a second introduction. Wants his memories back against his wishes.",
+      "secret": "Pointed out the spring herself after a quarrel.",
+      "turningPoint": "Euna caught the first rain. Damon asked to drink first. Ariadne could have switched jugs with one hand. She held it in both.",
+      "watch": "You dream of nine throats sharing one thirst. Lamia offers you a cup. She drinks first to prove it safe.",
+      "boss": "hyd",
+      "opponent": "Hydra",
+      "lastBeat": "For once she drinks from her palm without testing.",
+      "death": "You check the Hydra with a bronze lid over the spring. As you die someone beneath asks you to open it. Your son inherits the key.",
+      "successor": "Nestor",
+      "partner": {
+        "id": "gre.keeper.2.partner",
+        "name": "Damon",
+        "detail": "a basket maker, wants the choice to remember.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "gre.keeper.2.ward",
+        "name": "Euna",
+        "detail": "remembers rains.",
+        "role": 6,
+        "className": "Hunter"
+      },
+      "scene": [
+        "What did he call you?",
+        "Excuse me, lady. Such manners!"
+      ],
+      "quest": {
+        "id": "gre.keeper.2.personal",
+        "name": "Aftertaste",
+        "start": 2,
+        "finish": 3,
+        "task": "Fill three cups. Let him choose by smell.",
+        "choices": [
+          {
+            "label": "Pour them out",
+            "change": "a fresh date."
+          },
+          {
+            "label": "Seal the sample",
+            "change": "a witness in the spring case."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "gre.keeper.2.0",
+          "name": "Clear water",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "gre.keeper.2.0.0",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            },
+            {
+              "id": "gre.keeper.2.0.1",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            }
+          ]
+        },
+        {
+          "id": "gre.keeper.2.1",
+          "name": "Second sip",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "gre.keeper.2.1.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "gre.keeper.2.1.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.keeper.3",
+      "name": "Nestor",
+      "portrait": 2,
+      "generation": 3,
+      "cycle": 1,
+      "act": 3,
+      "role": 6,
+      "form": [
+        "Hunter",
+        "+9 on a weakness hit",
+        "−7 health",
+        "Skipping an opening drains 1 vigour."
+      ],
+      "bio": "An actor with both halves of a wedding scene and no partner.",
+      "birth": "Born backstage, his first cry was taken up by the chorus to save the play. His wife laughed first when he swapped their real wedding vows.",
+      "persona": "Vain, dreads applause instead of an answer. The troupe wants to sell his wife’s role. He plays both.",
+      "secret": "Left a blank on the bill for publicity. Now paint will not stick.",
+      "turningPoint": "Timon knew every answer to a proposal except the one from the empty box. “Perhaps.” Nestor dropped his mask.",
+      "watch": "A satyr points back at an empty theatre. The playbill gives your wife a part. No one remembers a wedding or a play.",
+      "boss": "med",
+      "opponent": "Medusa’s Sister",
+      "lastBeat": "He leaves the mask facing the audience.",
+      "death": "You best the Gorgon again. She shows your wedding dance in the shield. You die on the first step. Your daughter records her mother’s name, Melita.",
+      "successor": "Kleia",
+      "partner": {
+        "id": "gre.keeper.3.partner",
+        "name": "Melita",
+        "detail": "actress and wife, wants her own billing.",
+        "fixed": true,
+        "house": null
+      },
+      "ward": {
+        "id": "gre.keeper.3.ward",
+        "name": "Timon",
+        "detail": "prompts from the back.",
+        "role": 2,
+        "className": "Invoker"
+      },
+      "scene": [
+        "How did she say yes?",
+        "Left eyebrow. Watch."
+      ],
+      "quest": {
+        "id": "gre.keeper.3.personal",
+        "name": "Two tickets",
+        "start": 3,
+        "finish": 4,
+        "task": "Issue the same seat twice. Search the empty box.",
+        "choices": [
+          {
+            "label": "Halt the play",
+            "change": "patrons search for her."
+          },
+          {
+            "label": "Double the role",
+            "change": "the house learns her gestures."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "gre.keeper.3.0",
+          "name": "Empty box",
+          "when": 6,
+          "trigger": "Attack an opening",
+          "leaves": [
+            {
+              "id": "gre.keeper.3.0.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "gre.keeper.3.0.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        },
+        {
+          "id": "gre.keeper.3.1",
+          "name": "Other part",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "gre.keeper.3.1.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "gre.keeper.3.1.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.keeper.4",
+      "name": "Kleia",
+      "portrait": 3,
+      "generation": 4,
+      "cycle": 1,
+      "act": 4,
+      "role": 1,
+      "form": [
+        "Duelist",
+        "+4 strike",
+        "−7 health",
+        "Third and later consecutive strikes cost 3 health."
+      ],
+      "bio": "Keeps the faces of the accused in polished shields.",
+      "birth": "Born on opening night, she played with masks. A woman resembling her in bronze drew her to chasing metal.",
+      "persona": "Suspicious, fears confusing a reflection with a person. The court wants acquitted faces melted.",
+      "secret": "The eyes on her first shield are Mother’s. She invented the rest.",
+      "turningPoint": "Phylla found a dent from the inside. Kleia put her thumb there. Someone took her hand through the metal.",
+      "watch": "The gorge falls mute. A woman’s lips move on the cliff. The court grants her an hour. The sundial skips it.",
+      "boss": "hyd",
+      "opponent": "Hydra",
+      "lastBeat": "She puts down her hammer and takes the ninth shield.",
+      "death": "You turn nine voices of the Hydra off nine shields. The last cracks the lid. You die over the open spring. Your son inherits one more question.",
+      "successor": "Demophon",
+      "partner": {
+        "id": "gre.keeper.4.partner",
+        "name": "Nikon",
+        "detail": "a bronze caster, wants a shared hallmark.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "gre.keeper.4.ward",
+        "name": "Phylla",
+        "detail": "reads impact marks.",
+        "role": 5,
+        "className": "Healer"
+      },
+      "scene": [
+        "Did you see her eyes?",
+        "Yes. I see them in you now."
+      ],
+      "quest": {
+        "id": "gre.keeper.4.personal",
+        "name": "Dent",
+        "start": 4,
+        "finish": 5,
+        "task": "Compare two profiles in slant light. Locate a hammer mark.",
+        "choices": [
+          {
+            "label": "Restore the likeness",
+            "change": "return the shield."
+          },
+          {
+            "label": "Expose the mark",
+            "change": "court mirrors checked."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "gre.keeper.4.0",
+          "name": "Dent",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "gre.keeper.4.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "gre.keeper.4.0.1",
+              "fx": 1,
+              "benefit": "2 vigour"
+            }
+          ]
+        },
+        {
+          "id": "gre.keeper.4.1",
+          "name": "Angle of return",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "gre.keeper.4.1.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "gre.keeper.4.1.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.keeper.5",
+      "name": "Demophon",
+      "portrait": 4,
+      "generation": 5,
+      "cycle": 1,
+      "act": 5,
+      "role": 7,
+      "form": [
+        "Daredevil",
+        "+4 damage below half health",
+        "−7 health",
+        "Start at 3 vigour instead of 4."
+      ],
+      "bio": "Maps seven ascents for witnesses who never made it to court.",
+      "birth": "Born in a mountain hut, he marked a spring on his first ascent. On the second he found a tax collector there.",
+      "persona": "Cautious, fears his own maps. Wants free passage for witnesses despite tolls.",
+      "secret": "The seventh trail on maps for sale leads to his door.",
+      "turningPoint": "Andron claimed a reward for an eighth trail. Demophon followed him back to the same door. For the first time a map said “home”.",
+      "watch": "Typhon rises beneath the mountain. A hundred throats make one rasp. You ask what he hears when he stops.",
+      "boss": "tyf",
+      "opponent": "Typhon",
+      "lastBeat": "He rolls the map blank side out.",
+      "death": "On the seventh ascent you withstand Typhon’s breath. “The gods fled. You came back seven times.” He shuts the door from inside. You die. In the valley Melita speaks her grandson’s name first. The mountain repeats it.",
+      "successor": "Iona",
+      "partner": {
+        "id": "gre.keeper.5.partner",
+        "name": "Kora",
+        "detail": "a guide, will never sell a shortcut.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "gre.keeper.5.ward",
+        "name": "Andron",
+        "detail": "reads height by wind.",
+        "role": 3,
+        "className": "Scout"
+      },
+      "scene": [
+        "Where’s the seventh path?",
+        "You fetch water on it."
+      ],
+      "quest": {
+        "id": "gre.keeper.5.personal",
+        "name": "Extra mile",
+        "start": 5,
+        "finish": 1,
+        "task": "Walk with one eye shut. Find the doubled marker.",
+        "choices": [
+          {
+            "label": "Move it",
+            "change": "free ascent."
+          },
+          {
+            "label": "Guide the collector",
+            "change": "a shelter replaces the tollhouse."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "gre.keeper.5.0",
+          "name": "Seventh mile",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "gre.keeper.5.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "gre.keeper.5.0.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        },
+        {
+          "id": "gre.keeper.5.1",
+          "name": "Mountain shoulder",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "gre.keeper.5.1.0",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            },
+            {
+              "id": "gre.keeper.5.1.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.keeper.6",
+      "name": "Iona",
+      "portrait": 5,
+      "generation": 6,
+      "cycle": 2,
+      "act": 1,
+      "role": 5,
+      "form": [
+        "Healer",
+        "+6 health on the first guard of a sequence",
+        "−2 strike",
+        "No stored healing at full health."
+      ],
+      "bio": "Lodges people the oracles dismissed and compares dreams over breakfast.",
+      "birth": "Born in a crowded inn, she slept among guests who woke sharing a dream. She eventually bought the house.",
+      "persona": "Curious, fears prophecy. Oracles threaten to close her free hall.",
+      "secret": "Compiled the first prophecy from complaints about breakfast.",
+      "turningPoint": "Clio chalked a dream on the wall. Iona recognised her first inn under a different name. By dawn she had unearthed the deed.",
+      "watch": "An immortal carries a wedding in her eyes.",
+      "boss": "med",
+      "opponent": "Medusa’s Sister",
+      "lastBeat": "",
+      "death": "The Gorgon lowers her eyes. Iona dies to surf a day inland.",
+      "successor": "Ajax",
+      "partner": {
+        "id": "gre.keeper.6.partner",
+        "name": "Lysander",
+        "detail": "a cook, declines temple orders.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "gre.keeper.6.ward",
+        "name": "Clio",
+        "detail": "draws dreams in chalk.",
+        "role": 1,
+        "className": "Duelist"
+      },
+      "scene": [
+        "What does the sea mean?",
+        "Less salt at bedtime."
+      ],
+      "quest": {
+        "id": "gre.keeper.6.personal",
+        "name": "Bitter olives",
+        "start": 1,
+        "finish": 3,
+        "task": "Switch plates. Compare sea dreams at dawn.",
+        "choices": [
+          {
+            "label": "Publish the recipe",
+            "change": "oracles seek the cook."
+          },
+          {
+            "label": "Change the menu",
+            "change": "guests sleep soundly."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "gre.keeper.6.0",
+          "name": "Prophetic sleep",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "gre.keeper.6.0.0",
+              "fx": 2,
+              "benefit": "Heal 8"
+            },
+            {
+              "id": "gre.keeper.6.0.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        },
+        {
+          "id": "gre.keeper.6.1",
+          "name": "Salt under tongue",
+          "when": 3,
+          "trigger": "Focus directly after an attack",
+          "leaves": [
+            {
+              "id": "gre.keeper.6.1.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "gre.keeper.6.1.1",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.keeper.7",
+      "name": "Ajax",
+      "portrait": 6,
+      "generation": 7,
+      "cycle": 2,
+      "act": 2,
+      "role": 3,
+      "form": [
+        "Scout",
+        "+17 on the opening attack",
+        "−8 health",
+        "Guarding on turn one forfeits the bonus."
+      ],
+      "bio": "A runner carries an unsigned pardon, afraid of arriving too late.",
+      "birth": "Born between court gongs, he chased riders into a postal job. His first order reached a locked hall.",
+      "persona": "Impatient, fears delay. Wants to outrun a sentence the clerk refuses to seal.",
+      "secret": "Wrote the pardon himself before any charge.",
+      "turningPoint": "Daphnis outran him barefoot and left the letter. “You want to see them take off her irons.” Ajax accepted second place.",
+      "watch": "Her heads interrupt each other.",
+      "boss": "hyd",
+      "opponent": "Hydra",
+      "lastBeat": "",
+      "death": "He seals the Hydra’s spring and dies as the court adjourns.",
+      "successor": "Thalia",
+      "partner": {
+        "id": "gre.keeper.7.partner",
+        "name": "Elara",
+        "detail": "a herald, wants one uninterrupted sentence.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "gre.keeper.7.ward",
+        "name": "Daphnis",
+        "detail": "runs barefoot.",
+        "role": 7,
+        "className": "Daredevil"
+      },
+      "scene": [
+        "Did you make it?",
+        "They waited. That works too."
+      ],
+      "quest": {
+        "id": "gre.keeper.7.personal",
+        "name": "Unsigned",
+        "start": 2,
+        "finish": 5,
+        "task": "Beat the column’s shadow. Find the clerk before the third stroke.",
+        "choices": [
+          {
+            "label": "Seek a signature",
+            "change": "precedent."
+          },
+          {
+            "label": "Ask for time",
+            "change": "a fourth gong."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "gre.keeper.7.0",
+          "name": "Before the gong",
+          "when": 0,
+          "trigger": "Open with a cut",
+          "leaves": [
+            {
+              "id": "gre.keeper.7.0.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "gre.keeper.7.0.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        },
+        {
+          "id": "gre.keeper.7.1",
+          "name": "Fourth stroke",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "gre.keeper.7.1.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "gre.keeper.7.1.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gre.keeper.8",
+      "name": "Thalia",
+      "portrait": 7,
+      "generation": 8,
+      "cycle": 2,
+      "act": 3,
+      "role": 4,
+      "form": [
+        "Singer",
+        "+6 attack after guarding",
+        "−1 both attacks",
+        "Two guards in a row lose the bonus."
+      ],
+      "bio": "Teaches a satyr laughter and earns a lost note each time it works.",
+      "birth": "Born next to professional mourners rehearsing, she learnt every inflection and earned her keep making them laugh.",
+      "persona": "Shameless on stage, fears pity. Wants an honest laugh from a satyr who charges.",
+      "secret": "Pays him in her sad memories.",
+      "turningPoint": "Mira caught Thalia faking a laugh in a mirror. They tried again. On the fourth try both sides of the glass fogged.",
+      "watch": "An immortal carries a wedding in her eyes.",
+      "boss": "med",
+      "opponent": "Medusa’s Sister",
+      "lastBeat": "",
+      "death": "She defeats the Gorgon and dies in a pause. The satyr knows his cue.",
+      "successor": "Next branch",
+      "partner": {
+        "id": "gre.keeper.8.partner",
+        "name": "Euphemos",
+        "detail": "a flautist, wants one sad duet.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "gre.keeper.8.ward",
+        "name": "Mira",
+        "detail": "hears a false laugh.",
+        "role": 0,
+        "className": "Warden"
+      },
+      "scene": [
+        "What got him laughing?",
+        "My fee."
+      ],
+      "quest": {
+        "id": "gre.keeper.8.personal",
+        "name": "Costly note",
+        "start": 3,
+        "finish": 1,
+        "task": "Trade roles with the satyr. Perform a failed joke.",
+        "choices": [
+          {
+            "label": "Give the choir the note",
+            "change": "the square sings."
+          },
+          {
+            "label": "Reclaim the memory",
+            "change": "he comes for free."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "gre.keeper.8.0",
+          "name": "Satyr’s pause",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "gre.keeper.8.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "gre.keeper.8.0.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        },
+        {
+          "id": "gre.keeper.8.1",
+          "name": "Crooked mode",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "gre.keeper.8.1.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "gre.keeper.8.1.1",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "gre.town.1",
+      "name": "Philon",
+      "role": "Merchant",
+      "town": 1,
+      "meeting": "Sets the fare after crossing. Bring a witness for a ticket for Echo.",
+      "line": "One way or will you argue on the way back?"
+    },
+    {
+      "id": "gre.town.2",
+      "name": "Xanthe",
+      "role": "Forge and workshop",
+      "town": 2,
+      "meeting": "Forges bronze, fears a third reflection. Tilt the shield to make space for a true face.",
+      "line": "I know two. Nobody summoned her."
+    },
+    {
+      "id": "gre.town.3",
+      "name": "Mnesios",
+      "role": "Local authority",
+      "town": 3,
+      "meeting": "Governs through actors. Give the mask to the accused for a defence in person.",
+      "line": "I answer for the applause. Today the words are yours."
+    },
+    {
+      "id": "gre.town.4",
+      "name": "Doris",
+      "role": "Road companion",
+      "town": 4,
+      "meeting": "Hunts a night lost by the oracle. Show an undated slab and she guides you to a missed hearing.",
+      "line": "I can hear tomorrow. Point me to yesterday."
+    },
+    {
+      "id": "gre.town.5",
+      "name": "Theron",
+      "role": "Resident",
+      "town": 5,
+      "meeting": "Counts echoes with pebbles. Return the seventh and he saves Demophon’s question for an heir.",
+      "line": "Six stones. Somehow eight questions."
+    }
+  ],
+  "enemies": [
+    {
+      "id": "ker",
+      "name": "Ker",
+      "town": 1,
+      "appearance": "She circles those about to fall.",
+      "origin": "She knew when a fighter would fall by the spear’s shadow. The court made her testify in advance. People punished deeds yet undone. Now she attacks spears.",
+      "reason": "She can’t see where she will land.",
+      "returnScene": "Lay yours across the shadow. Tomorrow’s date vanishes from a court stone.",
+      "tell": [
+        "Call",
+        "Sudden hush",
+        "Assault on focus",
+        "Keep vigour to cast after guarding."
+      ]
+    },
+    {
+      "id": "sat",
+      "name": "Satyrs",
+      "town": 2,
+      "appearance": "Twelve share a cup.",
+      "origin": "Twelve brothers broke eleven wedding cups and pooled funds for a thick one. A stranger’s eyebrow dented it. Now laughter must travel round with the wine.",
+      "reason": "Laughter dies beyond the vines.",
+      "returnScene": "Mime a toast. Two actors appear at the bottom.",
+      "tell": [
+        "Lunge",
+        "Stops mid-step",
+        "Physical rush",
+        "Guard and strike the flank."
+      ]
+    },
+    {
+      "id": "lam",
+      "name": "Lamia",
+      "town": 3,
+      "appearance": "A former queen with a travel cup.",
+      "origin": "In exile the queen paid for beds with court tales. Her last lacks the voice of the servant who tasted water first. Now she tests every sip herself.",
+      "reason": "Voices have dried up in her palace.",
+      "returnScene": "Let her pick the spring. A second lip print appears on the cup.",
+      "tell": [
+        "Glamour",
+        "Shadow moves alone",
+        "Decoy blunts strikes",
+        "Guard, then cast."
+      ]
+    },
+    {
+      "id": "har",
+      "name": "Harpy",
+      "town": 4,
+      "appearance": "Steals bread on the wing.",
+      "origin": "She served the wind for stale market heels until a baker gave her fresh bread. She flies to his window daily. It shifts a floor each time.",
+      "reason": "She must reach a mouth she could still recall yesterday.",
+      "returnScene": "Tie a ribbon round bread. It marks a window in the air over the square.",
+      "tell": [
+        "Lunge",
+        "Stops mid-step",
+        "Physical rush",
+        "Guard and strike the flank."
+      ]
+    },
+    {
+      "id": "cyc",
+      "name": "Cyclops",
+      "town": 5,
+      "appearance": "Knows his sheep by touch.",
+      "origin": "He traded a forge for sheep when sparks hurt his eye. He counted them by wool knots. One spring only knots returned. He checks every wool cloak now.",
+      "reason": "Wool comes away with nothing underneath.",
+      "returnScene": "Offer a sleeve. A single bell rings in the flock.",
+      "tell": [
+        "Shell",
+        "Head drops",
+        "Armoured charge",
+        "Guard, then strike low."
+      ]
+    },
+    {
+      "id": "min",
+      "name": "Minotaur",
+      "town": 3,
+      "appearance": "Walks straight on a winding road.",
+      "origin": "He drew doors to imagined rooms on maze walls. He set a guest cup in the smallest. When the dead ends went, every painted door opened on the arena.",
+      "reason": "The maze lost its dead ends and every hiding place.",
+      "returnScene": "Stand Kleia’s shield in a passage. He sets a second cup behind it.",
+      "tell": [
+        "Mimic",
+        "A familiar face",
+        "Copies the last attack",
+        "Guard breaks the copy. Change attack."
+      ]
+    }
+  ],
+  "source": "[Odyssey XI](https://beta.perseus.tufts.edu/urn%3Acts%3AgreekLit%3Atlg0012.tlg002.pope1726watson1858-eng2/book%3A11/) for Tiresias. [Hesiod’s Theogony](https://www.theoi.com/Text/HesiodTheogony.html) for the Gorgons, Hydra and Typhon. Melita’s case is original."
+}

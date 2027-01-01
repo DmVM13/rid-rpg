@@ -1,0 +1,950 @@
+{
+  "id": "jap",
+  "area": "Japan",
+  "gate": "The Bridge",
+  "title": "Rain on Tuesday",
+  "cities": [
+    "Lantern Town",
+    "Lower Baths",
+    "Tengu Port",
+    "Seal Court",
+    "Six Planks"
+  ],
+  "curse": [
+    "Unreturned Bow",
+    "Taking a heavy turn without guarding costs 3 health.",
+    "Powerful counter",
+    "Casting after guarding forfeits the strike bonus."
+  ],
+  "witness": "Kudan gets one true prediction per life. Each time it returns with the same ink stain on its cheek.",
+  "continuity": "Each unanswered bow adds one stride. Kenji’s shadow plays with the Fox. Rain lets Ayame see it. Haruto can reject conscription and choose the bridge freely.",
+  "heroes": [
+    {
+      "id": "jap.keeper.1",
+      "name": "Kenji",
+      "portrait": 0,
+      "generation": 1,
+      "cycle": 1,
+      "act": 1,
+      "role": 1,
+      "form": [
+        "Duelist",
+        "+4 strike",
+        "−7 health",
+        "Third and later consecutive strikes cost 3 health."
+      ],
+      "bio": "Knows every angle of a bow. Once mistook his own shadow for a guest.",
+      "birth": "Born in a lamplighter’s closet, he earned a wick for each exact bow. He spent his first hundred lighting a stranger home. She was his shadow.",
+      "persona": "Formal, dreads discourtesy. Wants to separate respect from submission in defiance of court.",
+      "secret": "Let an apprentice take the blame for his first missed bow.",
+      "turningPoint": "Itsuki asked to hold the lantern. Two hands inside the glass failed to match his own. Kenji politely thanked both.",
+      "watch": "A hundred lanterns bow. One more goes out. The bridge grows.",
+      "boss": "kit",
+      "opponent": "Nine-Tailed Fox",
+      "lastBeat": "He slips off his sandals so the pupil can see his knees shake.",
+      "death": "You catch the Fox bowing twice. You die. Your daughter inherits a scroll where raindrops map the city.",
+      "successor": "Ayame",
+      "partner": {
+        "id": "jap.keeper.1.partner",
+        "name": "Nao",
+        "detail": "an umbrella maker, wants bows at home to be optional.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "jap.keeper.1.ward",
+        "name": "Itsuki",
+        "detail": "mends wicks in wind.",
+        "role": 7,
+        "className": "Daredevil"
+      },
+      "scene": [
+        "What if I miss my bow?",
+        "Smile. I always forgot that part."
+      ],
+      "quest": {
+        "id": "jap.keeper.1.personal",
+        "name": "Angle of guilt",
+        "start": 1,
+        "finish": 2,
+        "task": "Hang a wick from the eaves. Bow from the apprentice’s spot.",
+        "choices": [
+          {
+            "label": "Apologise publicly",
+            "change": "the apprentice takes first light."
+          },
+          {
+            "label": "Give up the badge",
+            "change": "the apprentice opens a school."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "jap.keeper.1.0",
+          "name": "Low bow",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "jap.keeper.1.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "jap.keeper.1.0.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        },
+        {
+          "id": "jap.keeper.1.1",
+          "name": "Hundred wicks",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "jap.keeper.1.1.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "jap.keeper.1.1.1",
+              "fx": 0,
+              "benefit": "9 shield"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.keeper.2",
+      "name": "Ayame",
+      "portrait": 1,
+      "generation": 2,
+      "cycle": 1,
+      "act": 2,
+      "role": 5,
+      "form": [
+        "Healer",
+        "+6 health on the first guard of a sequence",
+        "−2 strike",
+        "No stored healing at full health."
+      ],
+      "bio": "Paints maps meant to be read underwater.",
+      "birth": "Born under a leak, she traced coastlines around puddles on the mat. A washer mistook her first map for a dirty towel and improved it.",
+      "persona": "Inventive, fears a dry summer. Wants poor streets marked while a patron pays for blank space.",
+      "secret": "Already spent his money on paper for another map.",
+      "turningPoint": "Emi felt her way to the street a patron paid to leave blank. Ayame realised she could draw a route nobody saw.",
+      "watch": "You dream of carrying your shadow on a pole. A kappa offers to swap. From his end you see both banks.",
+      "boss": "gas",
+      "opponent": "Bone Giant",
+      "lastBeat": "She folds a dry corner for her son to hold.",
+      "death": "You part the giant’s bones by addressing each in turn. You die. Addresses appear on the underside of the paper.",
+      "successor": "Taro",
+      "partner": {
+        "id": "jap.keeper.2.partner",
+        "name": "Sota",
+        "detail": "a bathkeeper, wants private pools off public maps.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "jap.keeper.2.ward",
+        "name": "Emi",
+        "detail": "reads maps blind.",
+        "role": 3,
+        "className": "Scout"
+      },
+      "scene": [
+        "Where’s home on the map?",
+        "Touch it. There, it’s wet now."
+      ],
+      "quest": {
+        "id": "jap.keeper.2.personal",
+        "name": "Street in a tub",
+        "start": 2,
+        "finish": 3,
+        "task": "Dip the map in both baths. Align the steaming outlines.",
+        "choices": [
+          {
+            "label": "Draw the street in public",
+            "change": "ferry service."
+          },
+          {
+            "label": "Use the back",
+            "change": "residents gain a refuge."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "jap.keeper.2.0",
+          "name": "Wet outline",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "jap.keeper.2.0.0",
+              "fx": 2,
+              "benefit": "Heal 8"
+            },
+            {
+              "id": "jap.keeper.2.0.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        },
+        {
+          "id": "jap.keeper.2.1",
+          "name": "Dry bank",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "jap.keeper.2.1.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "jap.keeper.2.1.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.keeper.3",
+      "name": "Taro",
+      "portrait": 2,
+      "generation": 3,
+      "cycle": 1,
+      "act": 3,
+      "role": 3,
+      "form": [
+        "Scout",
+        "+17 on the opening attack",
+        "−8 health",
+        "Guarding on turn one forfeits the bonus."
+      ],
+      "bio": "Delivers letters to vanished addresses and takes replies as payment.",
+      "birth": "Born at a post station, he took three days to deliver a letter across the street because the recipient asked him to wait for a reply. That became his rate.",
+      "persona": "Patient, fears an empty bag. Port officials order unclaimed mail burnt.",
+      "secret": "Answered one of his mother’s letters himself to close a route.",
+      "turningPoint": "Kai felt straw under the wax on Taro’s letter. A matching broken end stuck from Father’s hat. Dinner was quiet.",
+      "watch": "Ninety lights tonight. A tengu points back to ten jetties. The town insists there have never been boats.",
+      "boss": "kit",
+      "opponent": "Nine-Tailed Fox",
+      "lastBeat": "For once he leaves without a return address.",
+      "death": "You win the map from the Fox and die pinning it to the rail. Your daughter seals each missing street.",
+      "successor": "Yuki",
+      "partner": {
+        "id": "jap.keeper.3.partner",
+        "name": "Aki",
+        "detail": "a boatwoman, wants a letter from him for once.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "jap.keeper.3.ward",
+        "name": "Kai",
+        "detail": "recognises seals by touch.",
+        "role": 1,
+        "className": "Duelist"
+      },
+      "scene": [
+        "Why two goodbyes?",
+        "I never dared to mail the second."
+      ],
+      "quest": {
+        "id": "jap.keeper.3.personal",
+        "name": "Unscheduled letter",
+        "start": 3,
+        "finish": 4,
+        "task": "Match rain holes in envelopes. Deliver to the old pier.",
+        "choices": [
+          {
+            "label": "Own the forgery",
+            "change": "residents answer."
+          },
+          {
+            "label": "Attach the draft",
+            "change": "unfinished letters accepted."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "jap.keeper.3.0",
+          "name": "Return trip",
+          "when": 0,
+          "trigger": "Open with a cut",
+          "leaves": [
+            {
+              "id": "jap.keeper.3.0.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "jap.keeper.3.0.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        },
+        {
+          "id": "jap.keeper.3.1",
+          "name": "Clean seal",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "jap.keeper.3.1.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "jap.keeper.3.1.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.keeper.4",
+      "name": "Yuki",
+      "portrait": 3,
+      "generation": 4,
+      "cycle": 1,
+      "act": 4,
+      "role": 2,
+      "form": [
+        "Invoker",
+        "+6 spell",
+        "−10 health",
+        "Casting twice in succession costs 4 health."
+      ],
+      "bio": "Reads brush pressure. Always lays a second sheet underneath.",
+      "birth": "Born above a paper shop, she traced her father’s impressions. Restoring a deleted marriage clause made her a court calligrapher.",
+      "persona": "Precise, fears clean pages. Court forbids second sheets under verdicts.",
+      "secret": "Kept an impression of her son’s refusal to serve the bridge.",
+      "turningPoint": "Hina darned paper with a golden hair. “If I can’t change the writing, let me change the seam.” Yuki slid the needle over.",
+      "watch": "The bell is struck 108 times. You hear 107. Tuesday vanishes from the page.",
+      "boss": "gas",
+      "opponent": "Bone Giant",
+      "lastBeat": "She turns the sheet over and waits for her son to decide.",
+      "death": "You defeat the giant by returning each bone to its address. You die drying the sheets. Your son sews them face in.",
+      "successor": "Haruto",
+      "partner": {
+        "id": "jap.keeper.4.partner",
+        "name": "Daichi",
+        "detail": "a binder, wants his unwritten letters unread.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "jap.keeper.4.ward",
+        "name": "Hina",
+        "detail": "darns paper.",
+        "role": 0,
+        "className": "Warden"
+      },
+      "scene": [
+        "You knew I refused?",
+        "I even knew where your brush paused."
+      ],
+      "quest": {
+        "id": "jap.keeper.4.personal",
+        "name": "Clean verdict",
+        "start": 4,
+        "finish": 5,
+        "task": "Rub charcoal over the undersheet. Show him privately.",
+        "choices": [
+          {
+            "label": "Erase on request",
+            "change": "he comes willingly."
+          },
+          {
+            "label": "Give him the original",
+            "change": "he returns with terms."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "jap.keeper.4.0",
+          "name": "Brush pressure",
+          "when": 2,
+          "trigger": "Cast a spell",
+          "leaves": [
+            {
+              "id": "jap.keeper.4.0.0",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            },
+            {
+              "id": "jap.keeper.4.0.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        },
+        {
+          "id": "jap.keeper.4.1",
+          "name": "Undersheet",
+          "when": 3,
+          "trigger": "Focus directly after an attack",
+          "leaves": [
+            {
+              "id": "jap.keeper.4.1.0",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            },
+            {
+              "id": "jap.keeper.4.1.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.keeper.5",
+      "name": "Haruto",
+      "portrait": 4,
+      "generation": 5,
+      "cycle": 1,
+      "act": 5,
+      "role": 0,
+      "form": [
+        "Warden",
+        "+16 health",
+        "−2 to both attacks",
+        "A second consecutive guard restores no vigour."
+      ],
+      "bio": "A carpenter hopes to give back the strides the bridge stole.",
+      "birth": "Born to the knock of repairs, he notched a stick for each day on the bridge. When he ran out of stick he quit and learnt joinery.",
+      "persona": "Gruff, fears ageing in transit. Wants a shorter bridge at the boat crews’ expense.",
+      "secret": "Installed the first extra plank himself for double pay.",
+      "turningPoint": "Gen laid a path home in old nails. Exactly six. Haruto walked around them barefoot all evening.",
+      "watch": "Rain reveals eight roads. Eight heads bend over them. One more strip of paper leads nowhere.",
+      "boss": "oro",
+      "opponent": "Yamata no Orochi",
+      "lastBeat": "He measures in Kudan’s little steps.",
+      "death": "Seven heads bow in defeat. The eighth asks who you are. You name your predecessors. It bows too. You die. At dawn your daughter leads Kudan across six planks.",
+      "successor": "Sakiko",
+      "partner": {
+        "id": "jap.keeper.5.partner",
+        "name": "Suzu",
+        "detail": "a ferrier, demands work for her crew.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "jap.keeper.5.ward",
+        "name": "Gen",
+        "detail": "saves old nails.",
+        "role": 6,
+        "className": "Hunter"
+      },
+      "scene": [
+        "Will six boards hold?",
+        "You and the calf. Leave the chest."
+      ],
+      "quest": {
+        "id": "jap.keeper.5.personal",
+        "name": "Borrowed stride",
+        "start": 5,
+        "finish": 1,
+        "task": "Find the notch underneath. Fit the stick.",
+        "choices": [
+          {
+            "label": "Refund the crews",
+            "change": "rebuilt landing."
+          },
+          {
+            "label": "Give them boards",
+            "change": "travellers’ house."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "jap.keeper.5.0",
+          "name": "Calf stride",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "jap.keeper.5.0.0",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            },
+            {
+              "id": "jap.keeper.5.0.1",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            }
+          ]
+        },
+        {
+          "id": "jap.keeper.5.1",
+          "name": "Sixth plank",
+          "when": 5,
+          "trigger": "Guard or focus while injured",
+          "leaves": [
+            {
+              "id": "jap.keeper.5.1.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "jap.keeper.5.1.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.keeper.6",
+      "name": "Sakiko",
+      "portrait": 5,
+      "generation": 6,
+      "cycle": 2,
+      "act": 1,
+      "role": 4,
+      "form": [
+        "Singer",
+        "+6 attack after guarding",
+        "−1 both attacks",
+        "Two guards in a row lose the bonus."
+      ],
+      "bio": "Recognises visitors in steam. Serves cold tea to those in hiding.",
+      "birth": "Born in a teahouse, she saw a guest remove a borrowed face in her first cup’s steam. She served the next cup cold. Fugitives followed.",
+      "persona": "Wry, fears a family informer. The port wants a guest list.",
+      "secret": "Keeps steam portraits on lids despite her oath.",
+      "turningPoint": "Asa heard a crack in a cup. Sakiko poured tea for two in it. They drank fast while it held.",
+      "watch": "An address under every tail.",
+      "boss": "kit",
+      "opponent": "Nine-Tailed Fox",
+      "lastBeat": "",
+      "death": "She outwits the Fox and dies at the counter. Tea cools for both.",
+      "successor": "Ren",
+      "partner": {
+        "id": "jap.keeper.6.partner",
+        "name": "Riku",
+        "detail": "a potter, requires guest consent for lids.",
+        "fixed": false,
+        "house": 2
+      },
+      "ward": {
+        "id": "jap.keeper.6.ward",
+        "name": "Asa",
+        "detail": "knows clay by sound.",
+        "role": 2,
+        "className": "Invoker"
+      },
+      "scene": [
+        "See me in the cup?",
+        "I see you’ve overfilled it again."
+      ],
+      "quest": {
+        "id": "jap.keeper.6.personal",
+        "name": "Cold reception",
+        "start": 1,
+        "finish": 3,
+        "task": "Chill three lids. Find the guest without steam.",
+        "choices": [
+          {
+            "label": "Break the set",
+            "change": "guests safe."
+          },
+          {
+            "label": "Distribute lids",
+            "change": "guests reclaim faces."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "jap.keeper.6.0",
+          "name": "Cold cup",
+          "when": 4,
+          "trigger": "Cut directly after guard",
+          "leaves": [
+            {
+              "id": "jap.keeper.6.0.0",
+              "fx": 2,
+              "benefit": "Heal 8"
+            },
+            {
+              "id": "jap.keeper.6.0.1",
+              "fx": 7,
+              "benefit": "+2 base spell for this duel"
+            }
+          ]
+        },
+        {
+          "id": "jap.keeper.6.1",
+          "name": "Trapped steam",
+          "when": 3,
+          "trigger": "Focus directly after an attack",
+          "leaves": [
+            {
+              "id": "jap.keeper.6.1.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "jap.keeper.6.1.1",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.keeper.7",
+      "name": "Ren",
+      "portrait": 6,
+      "generation": 7,
+      "cycle": 2,
+      "act": 2,
+      "role": 7,
+      "form": [
+        "Daredevil",
+        "+4 damage below half health",
+        "−7 health",
+        "Start at 3 vigour instead of 4."
+      ],
+      "bio": "Forges swords for duels in which neither side strikes first. Impatient by nature.",
+      "birth": "Born at the forge, he struck before a signal and lost his teacher’s friendship. Ever since he makes blunted points to be held still.",
+      "persona": "Impatient, fears another’s pause. Must prove patience can win a duel to the guild.",
+      "secret": "Sets tea for the teacher every Thursday at the baths. Never waits long enough.",
+      "turningPoint": "Shin counted a thousand, restarted and spotted strange sandals. Ren never turned. This time the teacher waited.",
+      "watch": "Built from unburied bones.",
+      "boss": "gas",
+      "opponent": "Bone Giant",
+      "lastBeat": "",
+      "death": "The Giant scatters. Ren dies with steel sheathed. The cup is empty.",
+      "successor": "Midori",
+      "partner": {
+        "id": "jap.keeper.7.partner",
+        "name": "Mio",
+        "detail": "a polisher, will not take steel from angry hands.",
+        "fixed": false,
+        "house": 0
+      },
+      "ward": {
+        "id": "jap.keeper.7.ward",
+        "name": "Shin",
+        "detail": "counts drops.",
+        "role": 5,
+        "className": "Healer"
+      },
+      "scene": [
+        "How much longer?",
+        "My first question too. Spare us my second."
+      ],
+      "quest": {
+        "id": "jap.keeper.7.personal",
+        "name": "Before the spark",
+        "start": 2,
+        "finish": 5,
+        "task": "Temper two blades. Stand still until the last drop falls.",
+        "choices": [
+          {
+            "label": "Bow first",
+            "change": "teacher takes tea."
+          },
+          {
+            "label": "Set steel down",
+            "change": "a pupil judges."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "jap.keeper.7.0",
+          "name": "Late strike",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "jap.keeper.7.0.0",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            },
+            {
+              "id": "jap.keeper.7.0.1",
+              "fx": 2,
+              "benefit": "Heal 8"
+            }
+          ]
+        },
+        {
+          "id": "jap.keeper.7.1",
+          "name": "Still steel",
+          "when": 1,
+          "trigger": "Guard a heavy blow",
+          "leaves": [
+            {
+              "id": "jap.keeper.7.1.0",
+              "fx": 6,
+              "benefit": "+1 base cut for this duel"
+            },
+            {
+              "id": "jap.keeper.7.1.1",
+              "fx": 4,
+              "benefit": "4 shield and heal 4"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "jap.keeper.8",
+      "name": "Midori",
+      "portrait": 7,
+      "generation": 8,
+      "cycle": 2,
+      "act": 3,
+      "role": 6,
+      "form": [
+        "Hunter",
+        "+9 on a weakness hit",
+        "−7 health",
+        "Skipping an opening drains 1 vigour."
+      ],
+      "bio": "Sells routes, keeping the shortest for a sister beyond the river.",
+      "birth": "The sisters were born on opposite sides of midnight. Shortening her sister’s way home made Midori the finest route dealer.",
+      "persona": "Prudent, fears a missed birthday. Sister wants to sell the one path reserved for her.",
+      "secret": "The long way passes their old quarrel site. Midori still avoids it.",
+      "turningPoint": "Nana got lost on a road without turns. Midori met her sister halfway, out searching for the girl. They went on together.",
+      "watch": "An address under every tail.",
+      "boss": "kit",
+      "opponent": "Nine-Tailed Fox",
+      "lastBeat": "",
+      "death": "After this cycle’s Fox rematch she dies under two lamps. Her sister leads for once.",
+      "successor": "Next branch",
+      "partner": {
+        "id": "jap.keeper.8.partner",
+        "name": "Iori",
+        "detail": "a gardener, wants one road without a price.",
+        "fixed": false,
+        "house": 1
+      },
+      "ward": {
+        "id": "jap.keeper.8.ward",
+        "name": "Nana",
+        "detail": "remembers every detour.",
+        "role": 4,
+        "className": "Singer"
+      },
+      "scene": [
+        "How will I find you?",
+        "The long way. More to see."
+      ],
+      "quest": {
+        "id": "jap.keeper.8.personal",
+        "name": "Two birthdays",
+        "start": 3,
+        "finish": 1,
+        "task": "Walk both ways. Leave two lamps where they quarrelled.",
+        "choices": [
+          {
+            "label": "Sell together",
+            "change": "night market."
+          },
+          {
+            "label": "Walk the long road",
+            "change": "sisters share dinner."
+          }
+        ]
+      },
+      "branches": [
+        {
+          "id": "jap.keeper.8.0",
+          "name": "Long road",
+          "when": 6,
+          "trigger": "Attack an opening",
+          "leaves": [
+            {
+              "id": "jap.keeper.8.0.0",
+              "fx": 1,
+              "benefit": "2 vigour"
+            },
+            {
+              "id": "jap.keeper.8.0.1",
+              "fx": 5,
+              "benefit": "1 vigour and heal 5"
+            }
+          ]
+        },
+        {
+          "id": "jap.keeper.8.1",
+          "name": "Short shadow",
+          "when": 7,
+          "trigger": "Switch between cut and spell without a pause",
+          "leaves": [
+            {
+              "id": "jap.keeper.8.1.0",
+              "fx": 0,
+              "benefit": "9 shield"
+            },
+            {
+              "id": "jap.keeper.8.1.1",
+              "fx": 3,
+              "benefit": "5 shield and 1 vigour"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "npcs": [
+    {
+      "id": "jap.town.1",
+      "name": "Fumi",
+      "role": "Merchant",
+      "town": 1,
+      "meeting": "Sells wicks, collects abandoned shadows. Give her a blank receipt to release a lamp without questions.",
+      "line": "A wick for an evening or a memory?"
+    },
+    {
+      "id": "jap.keeper.7",
+      "name": "Ren",
+      "role": "Forge and workshop",
+      "town": 2,
+      "meeting": "Tempers steel on Thursdays. Hold it still in steam to reveal the missing temper line.",
+      "line": "You shake. Steel can wait."
+    },
+    {
+      "id": "jap.town.3",
+      "name": "Masako",
+      "role": "Local authority",
+      "town": 3,
+      "meeting": "The harbour chief denies boats to avoid tax on vanished trips. Show the timetable to open her night till.",
+      "line": "Here’s your ticket. Naturally there is no boat."
+    },
+    {
+      "id": "jap.town.4",
+      "name": "Issei",
+      "role": "Road companion",
+      "town": 4,
+      "meeting": "A former courier lost in fog. Sew a letter to his sleeve and he leads you by paper rustle.",
+      "line": "Keep left. My past is on the right."
+    },
+    {
+      "id": "jap.town.5",
+      "name": "Kiku",
+      "role": "Resident",
+      "town": 5,
+      "meeting": "Tests the bridge with a water pot. Add a board for ballast and she gives it to a homeless family.",
+      "line": "The heaviest loads always come marked fragile."
+    }
+  ],
+  "enemies": [
+    {
+      "id": "hit",
+      "name": "Soul Light",
+      "town": 1,
+      "appearance": "A flame the size of a persimmon.",
+      "origin": "In life he lit the last lamp and came home by the kitchen to let his family sleep. He tries every kitchen now. Sky hangs where his window belonged.",
+      "reason": "Its own window is gone.",
+      "returnScene": "Set out a cold cup. A persimmon glow fills the base.",
+      "tell": [
+        "Glamour",
+        "Shadow moves alone",
+        "Decoy blunts strikes",
+        "Guard, then cast."
+      ]
+    },
+    {
+      "id": "kap",
+      "name": "Kappa",
+      "town": 2,
+      "appearance": "Bows carefully to save its water.",
+      "origin": "He charged a reflected cloud per crossing and kept them on his head to show fish rain in drought. Now he bows dangerously low to compare his water with the blank river.",
+      "reason": "The river loses the sky.",
+      "returnScene": "Hold a wet chart above him. One real cloud crosses it.",
+      "tell": [
+        "Grasp",
+        "Gap at your feet closes",
+        "Point-blank hit",
+        "Guard and break free with magic."
+      ]
+    },
+    {
+      "id": "yur",
+      "name": "Ghost",
+      "town": 3,
+      "appearance": "Opens an unaddressed letter.",
+      "origin": "She could tell a quarrel by a fold at the post office. Died old with ten sealed reconciliations. She opens the same one because dinner still scents it.",
+      "reason": "The post survives the street.",
+      "returnScene": "Enclose an unaddressed reply. Rice perfumes the pier.",
+      "tell": [
+        "Mimic",
+        "A familiar face",
+        "Copies the last attack",
+        "Guard breaks the copy. Change attack."
+      ]
+    },
+    {
+      "id": "ten",
+      "name": "Tengu",
+      "town": 4,
+      "appearance": "A sword master sweeps with one wing.",
+      "origin": "The first lesson was to leave two prints on wet planks. His finest pupil came back backwards, pursued by another pair of his own feet. The master sweeps after each lesson now.",
+      "reason": "Hides the pupils’ trail.",
+      "returnScene": "Walk the dry edge barefoot. A wing reveals old fencing marks.",
+      "tell": [
+        "Lunge",
+        "Stops mid-step",
+        "Physical rush",
+        "Guard and strike the flank."
+      ]
+    },
+    {
+      "id": "tsu",
+      "name": "Earth Spider",
+      "town": 5,
+      "appearance": "Weaves dreams.",
+      "origin": "He netted lost dreams under the baths for the price of the last image. When sleepers lost their endings he began casting at people still awake.",
+      "reason": "The thread shrinks at dawn.",
+      "returnScene": "Tell him how your dream ended. At dawn the thread to shore grows.",
+      "tell": [
+        "Call",
+        "Sudden hush",
+        "Assault on focus",
+        "Keep vigour to cast after guarding."
+      ]
+    },
+    {
+      "id": "oni",
+      "name": "Oni",
+      "town": 3,
+      "appearance": "Carries a pouch of beans.",
+      "origin": "He agreed to pound a district’s doors every winter for beans. Last winter only doors remained. He carries his pay hoping to recognise a host by the throw.",
+      "reason": "Wants a house still willing to drive him out.",
+      "returnScene": "Toss a bean over your shoulder. Familiar laughter comes through a door.",
+      "tell": [
+        "Lunge",
+        "Stops mid-step",
+        "Physical rush",
+        "Guard and strike the flank."
+      ]
+    }
+  ],
+  "source": "Kojiki and [Kokugakuin](https://www2.kokugakuin.ac.jp/ijcc/wp/glossary/def_Y.html) for Orochi. The [night parade](https://www.ndl.go.jp/en/imagebank/theme/100yagyoemaki) and [Kudan](https://www.jstage.jst.go.jp/article/nihonbungaku/54/11/54_KJ00009683185/_article/-char/en) belong to distinct traditions. The bridge and forecast are fictional."
+}

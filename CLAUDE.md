@@ -2,10 +2,12 @@
 
 You are continuing an original turn-based mobile RPG. The owner’s priority is a production implementation that preserves the family fantasy. Keep repository content and engineering notes in English. Owner-facing progress can be Ukrainian.
 
+Start with [the 64 keepers](docs/cast/README.md) and [household rules, regional spoilers and art handoff](docs/households.md). The eight primary people per house each have a personal quest and two training branches. Secondary heirs can steward memories and take the main oath from generation nine. Protect the distinction between a keeper’s numeric generation and their content ID.
+
 ## First ten minutes
 
 1. Inspect the working tree and recent changes. Preserve owner edits. Read [production design](docs/production.md), [engineering](docs/engineering.md), [fair commerce](docs/launch.md) and the [Japanese chapter](docs/jap.md).
-2. From the root run `npm run check` with Node 20+. No install step, credentials or backend are needed. Keep the baseline output. Open `dist/RID-Playtest.html` locally and review the generated art worklist in `dist/art-manifest.json`.
+2. From the root run `npm run check` with Node 20+. No install step, credentials or backend are needed. Keep the baseline output. Open `dist/RID-Playtest.html` locally and `dist/RID-Atlas.html`. Review the generated art worklist in `dist/art-manifest.json`.
 3. Play a first victory, select Kenji’s lesson, call him as Ayame, replay I, leave a lamp and inspect the changed port. Reload once on the inheritance receipt. Repeat on a small touch viewport. The automated markup tests cannot confirm device behaviour.
 4. Start with ticket P0.1 below unless the owner gives another priority. Edit the source under `client/` or `game/`, never just the generated bundle. Finish a working increment, its tests and an evidence note.
 
@@ -27,7 +29,7 @@ You are continuing an original turn-based mobile RPG. The owner’s priority is 
 | P0.3 | Separate presentation from Japanese content | Move hard-coded words and voice lines into catalogues. Allow a campaign descriptor to select art, language and local interactions. Generic UI must not show Japanese facts in another world. |
 | P0.4 | Second distinct campaign | Implement the Egyptian twelve-hour boat route and its three relic actions, test 25 town/era combinations and all five victories. Use only reviewed local art. Keep a labelled development fallback out of release. |
 | P1.1 | Remaining six regions | For each, deliver the local exploration mechanic, three active relics, ordinary road encounters, era changes and the family memorial before considering it playable. |
-| P1.2 | Branching tree and item ledger | Add distinct partner identities, an alternate heir or pledged student and item transfer records. Preserve past links through migration and reforge. |
+| P1.2 | Branching tree and item ledger | Extend the existing household records with partner and branch art, visual kinship links and a separate item transfer ledger. Preserve past links through migration and reforge. |
 | P1.3 | Wider endgame | Connect the eight-house ring to the client. Enable the 3/8/15-stamp cosmetic or story rewards and separate exhibition mode. No mandatory stamp gate. |
 | P1.4 | Native delivery | Choose and document a runtime after profiling the reference. Set up reproducible Android and iOS development builds, lifecycle tests, localisation, crash reporting controls and content review. |
 | P2 | Commercial experiment | Implement the approved business model only in a sandbox first. Measure actual retention and cost per heir. Verify restore, cancellation, revocation, offline use and isolation of gameplay. |
