@@ -16,6 +16,16 @@ She smiles. “Well. I’ve had less to worry about.”
 
 [Read the prologue](docs/prologue.md) · [Browse shops and balance](docs/economy.md) · [Read the ending — spoilers](docs/finale.md)
 
+![Lantern Town, Japan](client/art/lanterns.webp)
+
+## Play the reference chapter
+
+With Node 20 or newer, run `npm run check` at the repository root. No dependency installation, account or secret is required. Open `dist/RID-Playtest.html` in a modern browser. Reopen the same file in the same browser to resume if local storage is enabled. The decision log can be exported under the information icon.
+
+Choose **Face Nine-Tailed Fox**. Watch the forecast under each move. Guard the heavy strike, then decide whether to cut or cast a seal. After victory choose a teacher. Call the keeper you just lost into the next fight. To return to the first fight, select Kenji’s portrait and **Return to the last fight**.
+
+The illustrated chapter is the Japanese campaign, including all five watches, two rematches, the first succession into another cycle, family calls, shop purchases and memories. The shared headless rules cover all eight houses. [Balance checks](balance/check.mjs) run the same turn resolver. The art worklist builds to `dist/art-manifest.json`.
+
 ## Forty lives
 
 In **RID**, a turn-based mobile RPG, you play a family across five generations. In the first act you make a promise. In the second you live with what it cost. By the fifth you may be the only person left who knows what the promise meant.
@@ -59,7 +69,7 @@ The receipt is a charm. Each discovery improves the first spell you cast after g
 - `lore/` contains the eight gameplay scripts. Supply an empty `LORE_NEW` before loading them. Both text slots currently use English.
 - `story/` contains the cast, room for alternate heirs, towns, boss encounters, travel rules and relics. `balance/` holds the numerical prototype.
 - [Market and workshop](reader/market.mjs) models purchases, upgrades, refits, relic restoration, recycling and eight charm investigations across time.
-- [Travel and succession](reader/route.mjs) implements the story state transitions. Combat outcomes come from the host game.
-- From the project root run `node --test` with Node 20 or newer. Run `python3 balance/simulate.py` with Python 3.10 or newer to reproduce the 2,880 standard encounters.
+- [Travel and succession](reader/route.mjs) implements the story state transitions. [Campaign](game/campaign.mjs) validates transitions and settles outcomes from [duels](game/duel.mjs).
+- From the project root run `node --test` with Node 20 or newer. Run `python3 balance/simulate.py` with Python 3.10 or newer to reproduce the earlier 2,880 standard encounters. Those are a historical baseline, separate from the current boss checks.
 
-This repository contains the story, game data and rule prototypes for the mobile RPG. Its artwork, client and production combat system are outside this edition.
+This is a playable development build. The other seven illustrated clients, native store releases, external payments, player analytics and device certification are still open.
