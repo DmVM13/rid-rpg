@@ -1,0 +1,851 @@
+{
+  "version": 1,
+  "canvas": [
+    1536,
+    1024
+  ],
+  "tile": [
+    1024,
+    1024
+  ],
+  "grid": [
+    3,
+    2
+  ],
+  "margin": 40,
+  "planks": 154,
+  "worlds": [
+    {
+      "code": "jap",
+      "area": "Japan",
+      "threshold": "The Bridge",
+      "design": "Cedar slats and indigo curtains beneath wet clay tiles. Lantern ribs catch amber light. An extra plank in a doorway suggests a second bow.",
+      "assets": [
+        {
+          "filename": "01-buildings-a.png",
+          "type": "objects",
+          "cells": [
+            "Small town house with red tiled roof",
+            "Wide merchant house with blue-grey roof",
+            "Narrow two-storey inn with a balcony",
+            "Bathhouse with twin steam vents",
+            "Blacksmith's forge with glowing hearth visible inside",
+            "Harbour warehouse on short wooden stilts"
+          ]
+        },
+        {
+          "filename": "02-buildings-b.png",
+          "type": "objects",
+          "cells": [
+            "Large temple hall with curved eaves",
+            "Archive house with paper screens",
+            "Ferryman's hut made of old planks",
+            "Noodle stall with striped awning",
+            "Plain weathered red torii gate",
+            "Wooden watchtower with a roofed lookout"
+          ]
+        },
+        {
+          "filename": "03-nature.png",
+          "type": "objects",
+          "cells": [
+            "Twisted black pine",
+            "Tall cedar",
+            "Cherry tree in bloom with sparse dusty pink petals",
+            "Bamboo clump",
+            "Mossy boulder group",
+            "Reeds with a fallen log"
+          ]
+        },
+        {
+          "filename": "04-props.png",
+          "type": "objects",
+          "cells": [
+            "Lit stone lantern",
+            "Lit paper lantern on a wooden post",
+            "Roadside fox shrine with a small carved stone fox",
+            "Closed wooden chest with black iron corners",
+            "Exactly the same chest open and empty",
+            "Small ferry boat in side view"
+          ]
+        },
+        {
+          "filename": "05-grass.png",
+          "type": "surface",
+          "subject": "Dark wet grass with moss"
+        },
+        {
+          "filename": "06-earth-road.png",
+          "type": "surface",
+          "subject": "Packed earth road with small stones and puddles"
+        },
+        {
+          "filename": "07-town-paving.png",
+          "type": "surface",
+          "subject": "Town paving of worn flat stones"
+        },
+        {
+          "filename": "08-water.png",
+          "type": "surface",
+          "subject": "Lake water at night with short ink wave lines"
+        },
+        {
+          "filename": "09-lower-baths.png",
+          "type": "battle",
+          "town": 2,
+          "city": "Lower Baths",
+          "subject": "Steaming bathhouses behind wet stone. A dry riverbed with pale bones far behind. Two square vents breathe out of time."
+        },
+        {
+          "filename": "10-tengu-port.png",
+          "type": "battle",
+          "town": 3,
+          "city": "Tengu Port",
+          "subject": "Bare masts, harbour fog, a mountain with a shrine high above the moorings. A cut line hangs from an empty berth."
+        },
+        {
+          "filename": "11-seal-court.png",
+          "type": "battle",
+          "town": 4,
+          "city": "Seal Court",
+          "subject": "Temple courtyard and hundreds of narrow hanging paper strips without writing. One blank strand hangs lower than all the rest."
+        },
+        {
+          "filename": "12-six-planks.png",
+          "type": "battle",
+          "town": 5,
+          "city": "Six Planks",
+          "subject": "An old broken bridge over a black flooded river, storm and eight distinct distant whirlpools. Keep the broken span in the distance. The foreground planks remain continuous."
+        }
+      ]
+    },
+    {
+      "code": "sla",
+      "area": "Ukraine",
+      "threshold": "The Ford",
+      "design": "White clay walls, blackened oak, thatch darkened by rain and faded madder paint. Paired bread ovens, displaced fence stakes and the empty ninth coat belong to this river country.",
+      "assets": [
+        {
+          "filename": "01-buildings-a.png",
+          "type": "objects",
+          "cells": [
+            "Whitewashed cottage under a high straw roof with blue door",
+            "Broad village bakehouse with two ovens and twin chimney caps",
+            "Tall timber coaching inn with a carved upper gallery",
+            "Riverside steam house with a tiny shingle vent",
+            "Pitch smithy with a brick hearth and anvil",
+            "Oak granary raised above flood level"
+          ]
+        },
+        {
+          "filename": "02-buildings-b.png",
+          "type": "objects",
+          "cells": [
+            "Timber hall with three stepped wooden domes",
+            "Low clerk’s house with blue shutters and an enclosed porch",
+            "Ferryman's willow-wattle hut with a weathered boat rib over the door",
+            "Market stand under a woven red-and-cream striped cloth",
+            "Two square timber gate posts with a raised crossbar",
+            "Open-sided oak belfry with three bronze bells"
+          ]
+        },
+        {
+          "filename": "03-nature.png",
+          "type": "objects",
+          "cells": [
+            "Split willow with low trailing branches",
+            "Slender black poplar",
+            "Sour cherry with thin pale blossom",
+            "Clump of red guelder rose berries",
+            "Lichen-covered granite slabs",
+            "River sedge threaded through a fallen willow"
+          ]
+        },
+        {
+          "filename": "04-props.png",
+          "type": "objects",
+          "cells": [
+            "Lit pierced clay oil lantern",
+            "Lit tin lantern on a forked oak post",
+            "Roadside carved oak shelter with a white woven towel across the lintel",
+            "Closed painted dowry chest with red rosette cuts",
+            "Same dowry chest open with plain linen lining",
+            "Shallow oak punt with a single pole in side view"
+          ]
+        },
+        {
+          "filename": "05-grass.png",
+          "type": "surface",
+          "subject": "Flattened wet meadow grass and dark moss"
+        },
+        {
+          "filename": "06-earth-road.png",
+          "type": "surface",
+          "subject": "Clay cart road with pebbles and shallow puddles"
+        },
+        {
+          "filename": "07-town-paving.png",
+          "type": "surface",
+          "subject": "Worn grey cobbles with damp clay joints"
+        },
+        {
+          "filename": "08-water.png",
+          "type": "surface",
+          "subject": "Muted river ripples with fine diagonal ink cuts"
+        },
+        {
+          "filename": "09-pitch-town.png",
+          "type": "battle",
+          "town": 2,
+          "city": "Pitch Town",
+          "subject": "Pitch sheds, cedar smoke under cold rain and two tar cauldrons behind the distant landing. A blacksmith's window lights wet boards."
+        },
+        {
+          "filename": "10-fordmarket.png",
+          "type": "battle",
+          "town": 3,
+          "city": "Fordmarket",
+          "subject": "A flooded market with empty coats under the cloth arcade. Nine hooks over a low river gate. Only eight coats remain."
+        },
+        {
+          "filename": "11-bellmakers.png",
+          "type": "battle",
+          "town": 4,
+          "city": "Bellmakers",
+          "subject": "An open timber bell tower, three bronze bells at uneven heights and wet ropes extending into a distant dark gallery."
+        },
+        {
+          "filename": "12-pile-island.png",
+          "type": "battle",
+          "town": 5,
+          "city": "Pile Island",
+          "subject": "An island of oak piles braced against swollen water. A low gate bows under pressure. One roof and a loose brass clasp catch the last amber light."
+        }
+      ]
+    },
+    {
+      "code": "nor",
+      "area": "Scandinavia",
+      "threshold": "The Fjord",
+      "design": "Tarred timber, turf roofs, chalky ice and sparse dull brass. The third winter has sealed a shipyard. Warmth comes from a few inhabited windows.",
+      "assets": [
+        {
+          "filename": "01-buildings-a.png",
+          "type": "objects",
+          "cells": [
+            "Turf-roofed fjord cottage with a low plank door",
+            "Wide fish trader’s hall with a slatted loft and split gable",
+            "Tall two-level travellers’ lodge with carved end boards",
+            "Steaming turf bath hut with a low vent",
+            "Riveter's forge with a glowing fire under a smoke hood",
+            "Shore storehouse on six stone-capped wooden piles"
+          ]
+        },
+        {
+          "filename": "02-buildings-b.png",
+          "type": "objects",
+          "cells": [
+            "Prince's great hall with interlaced gable beams",
+            "Verse keeper's plank archive with a deep roof",
+            "Weatherboard ferry shelter with an oar fixed over the door",
+            "Open soup stall under striped sailcloth",
+            "Heavy plank stockade gate with a sliding latch",
+            "Timber lookout with a small roof and signal horn"
+          ]
+        },
+        {
+          "filename": "03-nature.png",
+          "type": "objects",
+          "cells": [
+            "Bent coastal Scots pine",
+            "Snow-dusted spruce",
+            "Birch with copper leaves",
+            "Crowberry scrub",
+            "Three frost-cracked granite boulders",
+            "Sedged driftwood with a narrow line of ice"
+          ]
+        },
+        {
+          "filename": "04-props.png",
+          "type": "objects",
+          "cells": [
+            "Lit soapstone lamp in a wind shield",
+            "Horn lantern burning on an oar post",
+            "Small carved timber shelter for a memorial ring",
+            "Closed iron-banded sea chest with broad iron hasp",
+            "Same sea chest open with an empty dark interior",
+            "Clinker-built rowing skiff in side view"
+          ]
+        },
+        {
+          "filename": "05-grass.png",
+          "type": "surface",
+          "subject": "Blue-black wet grass with thin rime"
+        },
+        {
+          "filename": "06-earth-road.png",
+          "type": "surface",
+          "subject": "Packed gravel and cold slush"
+        },
+        {
+          "filename": "07-town-paving.png",
+          "type": "surface",
+          "subject": "Low-contrast slate paving with hairline ice"
+        },
+        {
+          "filename": "08-water.png",
+          "type": "surface",
+          "subject": "Deep fjord water with thin broken silver-blue marks"
+        },
+        {
+          "filename": "09-white-yards.png",
+          "type": "battle",
+          "town": 2,
+          "city": "White Yards",
+          "subject": "An unfinished longship with snow on its pale ribs, a low yard of tarred sheds and the single nail still in the keel."
+        },
+        {
+          "filename": "10-princes-hall.png",
+          "type": "battle",
+          "town": 3,
+          "city": "Prince’s Hall",
+          "subject": "A steep turf-roofed hall built into a burial mound. Its giant door stands one finger open. A store of grain is just visible beyond the hinge."
+        },
+        {
+          "filename": "11-windless-bay.png",
+          "type": "battle",
+          "town": 4,
+          "city": "Windless Bay",
+          "subject": "Still black water in the bay beneath a hanging sail without wind. A single narrow ribbon curls above the deck of the distant ship."
+        },
+        {
+          "filename": "12-ice-edge.png",
+          "type": "battle",
+          "town": 5,
+          "city": "Ice Edge",
+          "subject": "The edge of a glacier and a ship-sized gap between a moving black reef and blue ice. Bare footprints end at a vertical wall of frost."
+        }
+      ]
+    },
+    {
+      "code": "gre",
+      "area": "Greece",
+      "threshold": "The Pass",
+      "design": "Chipped limestone, terracotta, faded iron oxide and olive shadows. A court records the missing echo in stone and water. Use Greek post-and-lintel forms.",
+      "assets": [
+        {
+          "filename": "01-buildings-a.png",
+          "type": "objects",
+          "cells": [
+            "Compact limewashed tiled house",
+            "Wide olive merchant’s house with low Doric portico",
+            "Narrow two-storey inn with an upper loggia",
+            "Spring bathhouse with cylindrical vents",
+            "Bronze worker's forge with round clay hearth",
+            "Raised wharf storehouse with large shutters"
+          ]
+        },
+        {
+          "filename": "02-buildings-b.png",
+          "type": "objects",
+          "cells": [
+            "Marble sanctuary with fluted columns and uncarved pediment",
+            "Stone archive with rows of empty tablet niches",
+            "Fisher’s plank shelter with a clay tile roof",
+            "Bread stand under a muted ochre striped canopy",
+            "Square limestone pass gate with bronze lintel",
+            "Narrow square stone watchtower with terracotta cap"
+          ]
+        },
+        {
+          "filename": "03-nature.png",
+          "type": "objects",
+          "cells": [
+            "Crooked olive with silvery leaves",
+            "Tall cypress",
+            "Pink almond in bloom",
+            "Low myrtle",
+            "Cracked pale limestone boulders",
+            "Reeds around a fallen sycamore"
+          ]
+        },
+        {
+          "filename": "04-props.png",
+          "type": "objects",
+          "cells": [
+            "Lit clay oil lamp on a limestone block",
+            "Lit bronze lantern suspended from a plain laurel post",
+            "Roadside miniature shrine with votive bowl",
+            "Closed cedar coffer with green bronze fittings",
+            "Same coffer open with a cedar interior",
+            "Low coastal fishing boat in side view"
+          ]
+        },
+        {
+          "filename": "05-grass.png",
+          "type": "surface",
+          "subject": "Dark olive grass and thyme"
+        },
+        {
+          "filename": "06-earth-road.png",
+          "type": "surface",
+          "subject": "Wet ochre path with limestone grit"
+        },
+        {
+          "filename": "07-town-paving.png",
+          "type": "surface",
+          "subject": "Worn flagstones with faint marble veins"
+        },
+        {
+          "filename": "08-water.png",
+          "type": "surface",
+          "subject": "Dark spring water with short broken ripples"
+        },
+        {
+          "filename": "09-nine-wells.png",
+          "type": "battle",
+          "town": 2,
+          "city": "Nine Wells",
+          "subject": "Nine round wellheads on a limestone terrace. Rain disturbs eight. A ninth circular surface remains as smooth as a mirror."
+        },
+        {
+          "filename": "10-spring-theatre.png",
+          "type": "battle",
+          "town": 3,
+          "city": "Spring Theatre",
+          "subject": "Empty semicircular theatre in the hillside, two adjacent stone seats washed by spring water and a curtain snagged on a side column."
+        },
+        {
+          "filename": "11-high-court.png",
+          "type": "battle",
+          "town": 4,
+          "city": "High Court",
+          "subject": "A high colonnaded court rising through low clouds. Reused chipped stone slabs on the steps and a blank brass voting vessel at the far door."
+        },
+        {
+          "filename": "12-underpeak.png",
+          "type": "battle",
+          "town": 5,
+          "city": "Underpeak",
+          "subject": "A mountainous stone arch stopped by a huge downfallen slab. A warm narrow gap through rock lets a single line of rain blow sideways."
+        }
+      ]
+    },
+    {
+      "code": "egy",
+      "area": "Egypt",
+      "threshold": "The Gate",
+      "design": "Sandstone, mud brick, dark acacia and traces of faded blue glaze along the night river. Flat roofs, palm-rib screens and blank carved relief bands.",
+      "assets": [
+        {
+          "filename": "01-buildings-a.png",
+          "type": "objects",
+          "cells": [
+            "Flat-roofed ochre dwelling with blue door",
+            "Broad grain merchant's house with palm-log screens",
+            "Tall two-storey lodging with an open roof terrace",
+            "Steam room with narrow roof slots",
+            "Copper smithy with a glowing clay crucible inside",
+            "Mud-brick granary on squat river piers"
+          ]
+        },
+        {
+          "filename": "02-buildings-b.png",
+          "type": "objects",
+          "cells": [
+            "Sandstone temple with broad battered pylons",
+            "Papyrus archive with blank recessed bands",
+            "Boatman's reed hut with an arched woven roof",
+            "Flatbread awning stall with striped linen",
+            "River gate with a broad lintel and two recessed doors",
+            "Square watch post capped by a palm mat sunshade"
+          ]
+        },
+        {
+          "filename": "03-nature.png",
+          "type": "objects",
+          "cells": [
+            "Low forked acacia",
+            "Tall date palm",
+            "Flowering tamarisk",
+            "Papyrus stems with brush-like heads",
+            "Weathered honey sandstone",
+            "Reeds beside a broken acacia trunk"
+          ]
+        },
+        {
+          "filename": "04-props.png",
+          "type": "objects",
+          "cells": [
+            "Lit alabaster lamp on a low stand",
+            "Lit bronze oil lamp on a reed-wrapped post",
+            "Small offering niche with a plain balance pan",
+            "Closed blue-painted wooden coffer edged in copper",
+            "Same coffer open with a bare wooden lining",
+            "Small papyrus skiff with curled ends in side view"
+          ]
+        },
+        {
+          "filename": "05-grass.png",
+          "type": "surface",
+          "subject": "Dark narrow Nile sedges and cool moss"
+        },
+        {
+          "filename": "06-earth-road.png",
+          "type": "surface",
+          "subject": "Damp silt track with ochre grit"
+        },
+        {
+          "filename": "07-town-paving.png",
+          "type": "surface",
+          "subject": "Flat limestone paving with worn joins"
+        },
+        {
+          "filename": "08-water.png",
+          "type": "surface",
+          "subject": "Ink-blue Nile water with short level ripples"
+        },
+        {
+          "filename": "09-reed-court.png",
+          "type": "battle",
+          "town": 2,
+          "city": "Reed Court",
+          "subject": "A court enclosed by tall bundled reed columns. One water gauge has no markings. The night river climbs behind a low wall."
+        },
+        {
+          "filename": "10-potters-town.png",
+          "type": "battle",
+          "town": 3,
+          "city": "Potters’ Town",
+          "subject": "Two round kilns and a quay of upturned clay jars. In the distance the orderly row is broken by an empty space the size of a child."
+        },
+        {
+          "filename": "11-city-of-scales.png",
+          "type": "battle",
+          "town": 4,
+          "city": "City of Scales",
+          "subject": "A great empty bronze balance at the centre of a dark colonnade. The empty pan hangs lower. Two shadowy sailcloth screens flank the hall."
+        },
+        {
+          "filename": "12-east-gate.png",
+          "type": "battle",
+          "town": 5,
+          "city": "East Gate",
+          "subject": "Massive sandstone pylons half open to a black river. Twelve dim lamp niches form a trail towards a distant empty sun boat."
+        }
+      ]
+    },
+    {
+      "code": "cel",
+      "area": "Ireland",
+      "threshold": "The Hill",
+      "design": "Woven hazel walls, peat-dark thatch, bronze hinges and a few strands of russet wool. Guests wait for a morning that cannot come. Use round halls and mossy low stone.",
+      "assets": [
+        {
+          "filename": "01-buildings-a.png",
+          "type": "objects",
+          "cells": [
+            "Round wattle cottage with steep thatch",
+            "Broad wool trader’s hall with a low woven arcade",
+            "Two-level timber hostel with a circular stair turret",
+            "Small steaming stone sweat house",
+            "Hill smithy with a glowing fire in a low stone wall",
+            "Raised plank store on an island platform"
+          ]
+        },
+        {
+          "filename": "02-buildings-b.png",
+          "type": "objects",
+          "cells": [
+            "Large circular guest hall with layered conical roof",
+            "Genealogist's stone house with a round attic shutter",
+            "Coracle keeper’s bent-hazel hut",
+            "Porridge stall under russet striped wool",
+            "Paired oak doors in an arch of thorn branches",
+            "Tall round lookout with a pointed timber cap"
+          ]
+        },
+        {
+          "filename": "03-nature.png",
+          "type": "objects",
+          "cells": [
+            "Bent rowan",
+            "Tall old yew",
+            "White-flowered hawthorn",
+            "Heather clump",
+            "Three wet mossy basalt blocks",
+            "Bog rushes beside fallen birch"
+          ]
+        },
+        {
+          "filename": "04-props.png",
+          "type": "objects",
+          "cells": [
+            "Lit carved stone lamp",
+            "Lit horn lantern on a crooked post",
+            "Roadside offering niche with knotted coloured ribbons",
+            "Closed dark oak chest with bronze spiral clasp",
+            "Same oak chest open and lined in red wool",
+            "Small round hide coracle side view with low paddle"
+          ]
+        },
+        {
+          "filename": "05-grass.png",
+          "type": "surface",
+          "subject": "Damp heather and dark peat moss"
+        },
+        {
+          "filename": "06-earth-road.png",
+          "type": "surface",
+          "subject": "Packed peat with wet grit"
+        },
+        {
+          "filename": "07-town-paving.png",
+          "type": "surface",
+          "subject": "Broad slate slabs with quiet moss joins"
+        },
+        {
+          "filename": "08-water.png",
+          "type": "surface",
+          "subject": "Black lake water with irregular short curves"
+        },
+        {
+          "filename": "09-thorn-gate.png",
+          "type": "battle",
+          "town": 2,
+          "city": "Thorn Gate",
+          "subject": "A gate of interlaced hawthorn grows around an oak arch. White flowers open only inside. Rain catches the hinge."
+        },
+        {
+          "filename": "10-town-of-mourners.png",
+          "type": "battle",
+          "town": 3,
+          "city": "Town of Mourners",
+          "subject": "A distant row of dark roundhouses with pale mourning cloth along their lintels. One house still has both shutters open."
+        },
+        {
+          "filename": "11-bards-village.png",
+          "type": "battle",
+          "town": 4,
+          "city": "Bards’ Village",
+          "subject": "A semicircle of low bard halls and a string of suspended bronze bells. The central open door reveals an empty stool for the next singer."
+        },
+        {
+          "filename": "12-high-table.png",
+          "type": "battle",
+          "town": 5,
+          "city": "High Table",
+          "subject": "A long empty feast table behind a green mound cut open to the sky. One seat has been drawn back. Four dark furrows end before the central place."
+        }
+      ]
+    },
+    {
+      "code": "azt",
+      "area": "Mexico",
+      "threshold": "The Steps",
+      "design": "Volcanic basalt, lime plaster, split cane and oxidised turquoise with muted red earth. A lake city climbs towards its terraces. Designs belong to the game's invented world.",
+      "assets": [
+        {
+          "filename": "01-buildings-a.png",
+          "type": "objects",
+          "cells": [
+            "Small plastered courtyard home with a reed roof",
+            "Wide cacao trader’s hall with bundled cane shutters",
+            "Two-level plaster lodging with a set-back upper floor",
+            "Low domed sweat bath with a vent",
+            "Copper workshop with a low ceramic hearth",
+            "Maize warehouse high on stout lake piles"
+          ]
+        },
+        {
+          "filename": "02-buildings-b.png",
+          "type": "objects",
+          "cells": [
+            "Stepped temple with two shaded square sanctuaries",
+            "House of Paint with blank plaster panels and a lintel edged in turquoise",
+            "Lake ferryman's reed hut",
+            "Maize stall with brick-red striped cotton awning",
+            "Two stone terrace pylons joined by a painted lintel",
+            "Dry-stone signal tower with cane canopy"
+          ]
+        },
+        {
+          "filename": "03-nature.png",
+          "type": "objects",
+          "cells": [
+            "Twisted lakeshore willow",
+            "Tall Montezuma cypress",
+            "Coral tree with brick-red flowers",
+            "Blue agave rosette",
+            "Black porous volcanic outcrop",
+            "Marsh tule around a fallen trunk"
+          ]
+        },
+        {
+          "filename": "04-props.png",
+          "type": "objects",
+          "cells": [
+            "Lit low basalt fire bowl",
+            "Lit caged lamp on a reed-bound post",
+            "Tiny stepped roadside shrine with a single carved sandal",
+            "Closed low cedar chest with turquoise corner mosaic",
+            "Same chest open with a plain empty cedar lining",
+            "Slender lake dugout in side view"
+          ]
+        },
+        {
+          "filename": "05-grass.png",
+          "type": "surface",
+          "subject": "Dark wet lakeside grass"
+        },
+        {
+          "filename": "06-earth-road.png",
+          "type": "surface",
+          "subject": "Pressed earth with obsidian grit and shallow water"
+        },
+        {
+          "filename": "07-town-paving.png",
+          "type": "surface",
+          "subject": "Weathered volcanic paving with muted pale joins"
+        },
+        {
+          "filename": "08-water.png",
+          "type": "surface",
+          "subject": "Lake ripples with dark intermittent turquoise strokes"
+        },
+        {
+          "filename": "09-water-garden.png",
+          "type": "battle",
+          "town": 2,
+          "city": "Water Garden",
+          "subject": "Narrow canals enclose raised gardens. A stone causeway crosses them below a woven shade. A fringe of wet feathers hangs from the eaves."
+        },
+        {
+          "filename": "10-house-of-paint.png",
+          "type": "battle",
+          "town": 3,
+          "city": "House of Paint",
+          "subject": "A workshop of blank folding bark-paper panels under a red cornice. One folded edge opens onto a narrow stair the building should not have."
+        },
+        {
+          "filename": "11-ember-square.png",
+          "type": "battle",
+          "town": 4,
+          "city": "Ember Square",
+          "subject": "Windbreak screens shelter a row of dim clay braziers on a distant square. Only one brazier still holds a faint ember in the rain."
+        },
+        {
+          "filename": "12-high-terrace.png",
+          "type": "battle",
+          "town": 5,
+          "city": "High Terrace",
+          "subject": "A high stepped terrace tipping almost imperceptibly above the lake. Several distant bowls lie on their sides but flat circles of water hang above them."
+        }
+      ]
+    },
+    {
+      "code": "chi",
+      "area": "China",
+      "threshold": "The Wall",
+      "design": "Grey tile, rammed earth, subdued cinnabar joinery and quiet jade accents. Grey-brick courtyards frame gateways and high roof ridges. Blank paper and paired openings hint at copied lives.",
+      "assets": [
+        {
+          "filename": "01-buildings-a.png",
+          "type": "objects",
+          "cells": [
+            "Small grey courtyard house with a carved timber door",
+            "Broad rice merchant’s house with an unlettered maroon valance",
+            "Slender two-floor tea inn with projecting balcony",
+            "Courtyard bathhouse with ceramic vents",
+            "Iron forge with a tall brick flue and glowing hearth inside",
+            "Canal granary on squat hardwood pilings"
+          ]
+        },
+        {
+          "filename": "02-buildings-b.png",
+          "type": "objects",
+          "cells": [
+            "Temple hall with bracketed roof and broad stone threshold",
+            "Brush archive with blank paper lattices",
+            "Old canal boatman's hut",
+            "Dumpling stall with a woven striped awning",
+            "Traditional three-bay ceremonial gateway with blank plaques",
+            "Great Wall watchtower of grey brick with a hipped tile roof"
+          ]
+        },
+        {
+          "filename": "03-nature.png",
+          "type": "objects",
+          "cells": [
+            "Bent windswept pine",
+            "Tall dawn redwood",
+            "Plum in muted red blossom",
+            "Bamboo grove with sparse pale leaves",
+            "Weathered scholar stones",
+            "Reeds beside a fallen elm"
+          ]
+        },
+        {
+          "filename": "04-props.png",
+          "type": "objects",
+          "cells": [
+            "Lit low carved stone lantern",
+            "Lit red silk lantern on a timber post",
+            "Small roadside earth shrine with two blank tablets",
+            "Closed camphor chest with round brass lock",
+            "Same camphor chest open and empty",
+            "Small covered canal sampan in side view"
+          ]
+        },
+        {
+          "filename": "05-grass.png",
+          "type": "surface",
+          "subject": "Dark dewy grass with moss"
+        },
+        {
+          "filename": "06-earth-road.png",
+          "type": "surface",
+          "subject": "Fine earth road with wet gravel"
+        },
+        {
+          "filename": "07-town-paving.png",
+          "type": "surface",
+          "subject": "Worn grey brick paving with damp seams"
+        },
+        {
+          "filename": "08-water.png",
+          "type": "surface",
+          "subject": "Night canal water with short parallel ink ripples"
+        },
+        {
+          "filename": "09-well-town.png",
+          "type": "battle",
+          "town": 2,
+          "city": "Well Town",
+          "subject": "An octagonal well under a grey-tile canopy. Two identical buckets hang side by side but a single reflection is visible."
+        },
+        {
+          "filename": "10-tea-pass.png",
+          "type": "battle",
+          "town": 3,
+          "city": "Tea Pass",
+          "subject": "A winding mountain tea route below terraced shrubs and a timber mountain gate. Six closed tea cases shelter under a distant roof."
+        },
+        {
+          "filename": "11-five-flavours.png",
+          "type": "battle",
+          "town": 4,
+          "city": "Five Flavours",
+          "subject": "A quiet food street of five shuttered kitchens. A single open window shows two steaming bowls over a cold counter."
+        },
+        {
+          "filename": "12-upper-wall.png",
+          "type": "battle",
+          "town": 5,
+          "city": "Upper Wall",
+          "subject": "A wall climbs steeply into storm clouds on each side of a square watchtower. One pale blank stretch of paper lifts over a dark mountain pass."
+        }
+      ]
+    }
+  ]
+}
