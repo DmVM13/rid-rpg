@@ -11,6 +11,7 @@ function fieldGuide(){
     'Look for a bridge to cross water. The green point on the map shows your position. The gold diamonds are towns you have visited.',
     'A red mark means a possible fight. You can walk around it. Guard and use the indicated move to offer peace.',
     'Change eras on the map without moving. Only victory on the current watch takes a life. After succession, return to the stone at the battle site.',
+    'In town I look for the blue world gate and the stairs north of the square. Enter a house at the gold arrows.',
     'Your browser keeps two local saves per world. Use the same file and browser to continue.'
   ].map(key=>P(tr(key))).join('')+actBtn('Close','help')+'</section>';
 }
@@ -19,7 +20,7 @@ function fieldImage(src){
   return new Promise((ok,fail)=>{img.onload=()=>ok(img);img.onerror=()=>fail(Error('Missing image'));img.src=src;});
 }
 function saveFeet(g){
-  const a={x:g.p.x,y:g.p.y,rev:g.state.rev,visits:g.visits,zoom:g.zoom,weather:g.weather};
+  const a={x:g.p.x,y:g.p.y,rev:g.state.rev,inside:g.state.inside?.kind??null,visits:g.visits,zoom:g.zoom,weather:g.weather};
   checkpoints.set(g.id,a);
   try{localStorage.setItem(storePrefix+'position.'+g.id,JSON.stringify(a));}catch{}
 }
@@ -27,23 +28,36 @@ function newLand(){
   const id=w.id,f=makeLand(region,grid.towns[id]),home=f.towns[l.town-1];
   let old=checkpoints.get(id);
   try{old??=JSON.parse(localStorage.getItem(storePrefix+'position.'+id));}catch{}
-  const saved=old?.rev===s.rev&&passable(f,old.x,old.y);
-  const g={f,id,index:region,state:s,visits:[...new Set([l.town,...(saved&&Array.isArray(old.visits)?old.visits:[])])],
+  // During a resumed duel, position checkpoints can be older than the latest battle action.
+  const saved=(old?.rev===s.rev||s.inside&&old?.rev>=s.inside.entered&&old.rev<s.rev)&&
+    (old.inside??null)===(s.inside?.kind??null);
+  const g={world:f,f,id,index:region,state:s,visits:[...new Set([l.town,...(Array.isArray(old?.visits)?old.visits.filter(v=>f.towns[v-1]):[])])],
     p:{x:saved?old.x:home.x,y:saved?old.y:home.y+54,facing:1,walking:false,stride:0},
     weather:old?.weather??true,zoom:[.78,1,1.26].includes(old?.zoom)?old.zoom:1,
     route:[],target:null,keys:new Set(),axis:null,ready:false,near:null,place:'',dirty:true};
+  if(arrivingByGate===region&&!s.inside){
+    const dest=fieldLandmarks(f).find(a=>a.kind==='portal');
+    g.p.x=dest.x-55;g.p.y=dest.y+30;
+    if(!passable(f,g.p.x,g.p.y)){g.p.x=dest.x;g.p.y=dest.y;}
+    if(l.town!==1)arriveTown(g,1);
+    saveFeet(g);
+  }else useRoom(g,s,null,saved);
   const rig=fieldRigs[id];
   g.art={rig,pose:fieldCanvas()};g.art.pose.width=rig.cell[0];g.art.pose.height=rig.cell[1];
   g.loaded=Promise.all(Object.entries({parts:fieldArt[id],wild:fieldArt.wild,creatures:fieldArt.creatures,
+    rooms:fieldArt[region<4?'rooms1':'rooms2'],relics:fieldArt.relics,guardians:sheets.guardians,
     village:fieldArt.village,hosts:sheets['merchants'+(region<4?1:2)]}).map(async([k,v])=>{g.art[k]=await fieldImage(v);}))
     .then(()=>{
       if(g!==trek)return;
-      g.terrain=makeTerrain(f,fieldCanvas());g.ready=true;g.dirty=true;
+      g.terrain=makeTerrain(f,fieldCanvas());
+      if(g.f.kind)g.roomFloor=interiorGround(g.f,g.art);
+      g.ready=true;g.dirty=true;
     }).catch(()=>{g.failed=true;statusLine(tr('Could not load the landscape. Open this file in a browser.'));});
   return g;
 }
 function fieldPoints(g){
-  const points=[];
+  if(g.f.kind)return interiorMarkers(g);
+  const points=worldMarkers(g);
   for(const a of g.f.sites){
     const {kind,town,slot}=a;
     let enemy,caption,done=false;
@@ -91,7 +105,7 @@ function arriveTown(g,town){
 function positionUpdate(g,force=false){
   const nearTown=g.f.towns.find(t=>rangeTo(t,g.p)<293);
   if(nearTown&&(!g.visits.includes(nearTown.town)||nearTown.town!==l.town))arriveTown(g,nearTown.town);
-  const location=nearTown?city(nearTown.town):Math.abs(riverAt(g.f,g.p.y)-g.p.x)<155?tr('River crossing'):w.area;
+  const location=g.f.kind?roomLabel():nearTown?city(nearTown.town):Math.abs(riverAt(g.f,g.p.y)-g.p.x)<155?tr('River crossing'):w.area;
   const near=g.points.reduce((best,q)=>rangeTo(q,g.p)<(best?rangeTo(best,g.p):84)?q:best,null);
   if(force||g.near!==near){
     g.near=near;
@@ -109,7 +123,7 @@ function positionUpdate(g,force=false){
   if(info){
     const dest=g.target?.site??g.route.at(-1);
     const target=dest?((dest.caption??tr('Waypoint'))+' · '+Math.ceil(rangeTo(dest,g.p)/10)+' '+tr('m')):
-      (s.contract?tr('Parcel')+' → '+city(s.contract.to):tr('Act')+' '+rank(l.era)+' · '+city(l.era));
+      g.f.kind?nextRoomPoint(g).caption:(s.contract?tr('Parcel')+' → '+city(s.contract.to):tr('Act')+' '+rank(l.era)+' · '+city(l.era));
     if(info.textContent!==target)info.textContent=target;
   }
 }
@@ -141,6 +155,7 @@ function interact(a,panel=''){
   const g=trek;
   if(!a||rangeTo(a,g.p)>84||!g.points.some(v=>v.id===a.id))return;
   fieldStop(g);fieldTarget=a;
+  if(roomInteraction(g,a))return;
   if(a.kind==='cache'){
     execute({type:'unearth',slot:a.slot});return;
   }
@@ -174,8 +189,13 @@ function atStone(){
     actBtn('Revisit','seek',{memory:a.id},'accent')+actBtn('Learn','teach',{id:a.id});
 }
 function landscapeMap(){
+  if(s.inside)return interiorMap();
   return K(w.area+' · '+tr('Visited')+' '+trek.visits.length+'/5')+H(tr('Choose where to walk'))+
     '<canvas id="land-chart" width="840" height="630"></canvas>'+
+    actBtn('Hidden chamber','toSite',{kind:'vault',town:1},'accent')+
+    actBtn('World gate','toSite',{kind:'portal',town:1})+
+    actBtn('Enter the house','toSite',{kind:'door',town:l.town})+
+    (s.depths?.option!=null?actBtn('Family bequest','toSite',{kind:'legacy',town:1}):'')+
     '<div class="land-acts">'+join(w.acts,(a,i)=>actBtn(rank(i+1)+(l.keeper===i+1?' ◆':''),'epoch',{era:i+1},l.era===i+1?'selected':''))+'</div>'+
     P(tr('Change era in place. Pick a town to walk there.'))+
     actBtn('Approach the boss','trackGate',{},'warm')+
@@ -187,7 +207,7 @@ function landscapeMap(){
 }
 function showFieldPane(){
   const box=$field('overlay');if(!box)return;
-  const views={orders:campOrders,foe:trailFoe,echo:atStone,shop:shopPanel,bag,quests:journal,family:familyPanel,
+  const views={...roomPanes,outside:()=>P(tr('Return outside first.'))+actBtn('Return outside','outside',{},'warm'),orders:campOrders,foe:trailFoe,echo:atStone,shop:shopPanel,bag,quests:journal,family:familyPanel,
     atlas:landscapeMap,act:actPanel,help:fieldGuide,result:()=>resultMessage()};
   if(!fieldPane){fieldTarget=null;box.hidden=true;box.innerHTML='';trek.dirty=true;return;}
   if(!views[fieldPane])fieldPane='atlas';
@@ -201,6 +221,14 @@ function showFieldPane(){
     chart(c,trek,true);
     c.addEventListener('click',e=>{
       const r=c.getBoundingClientRect(),x=(e.clientX-r.left)*LAND_W/r.width,y=(e.clientY-r.top)*LAND_H/r.height;
+      if(trek.f.kind){
+        const bounds=trek.f.bounds,point={x:bounds.x+x*bounds.w/LAND_W,y:bounds.y+y*bounds.h/LAND_H};
+        const obj=trek.points.find(q=>rangeTo(q,point)<bounds.w*.05);
+        if(obj)approach(obj.kind,obj.town,obj.slot);else plot(trek,point);
+        return;
+      }
+      const marker=trek.points.find(q=>['portal','vault','legacy'].includes(q.kind)&&rangeTo(q,{x,y})<117);
+      if(marker){approach(marker.kind,marker.town,marker.slot);return;}
       const t=trek.f.towns.find(v=>rangeTo(v,{x,y})<178);
       if(t)approach('shop',t.town);
       else plot(trek,{x,y});
@@ -209,6 +237,7 @@ function showFieldPane(){
 }
 
 function chart(canvas,g,large=false){
+  if(g.f.kind)return roomChart(canvas,g,large);
   const ctx=canvas.getContext('2d'),f=g.f;
   ctx.save();ctx.fillStyle='#112d32';ctx.fillRect(0,0,canvas.width,canvas.height);
   ctx.scale(canvas.width/LAND_W,canvas.height/LAND_H);
@@ -225,6 +254,9 @@ function chart(canvas,g,large=false){
     if(large){ctx.textAlign='center';ctx.fillStyle='#071519';ctx.font='bold 93px serif';ctx.fillText(rank(v.town),v.x,v.y+28);}
   }
   for(const m of g.points)if(m.kind==='gate'||(large&&m.kind==='foe'))patch(ctx,m.x,m.y,large?49:78,large?49:78,m.done?'#8ea197':'#f47955');
+  for(const m of g.points)if(['vault','portal','legacy'].includes(m.kind)){
+    const radius=large?54:68;patch(ctx,m.x,m.y,radius,radius,{vault:'#d192ed',portal:'#44d7ff',legacy:'#f1cd79'}[m.kind]);
+  }
   const rad=large?56:100;
   patch(ctx,g.p.x,g.p.y,rad*1.4,rad*1.4,'#062126');
   patch(ctx,g.p.x,g.p.y,rad,rad,'#8bffe2');
@@ -271,6 +303,7 @@ function fieldFrame(ts){
   const g=trek,canvas=$field('scene');if(!g||!canvas||!g.ready)return;
   const dt=within((ts-(g.last??ts))/1000,0,.05);g.last=ts;
   if(!fieldPane&&!document.hidden){
+    for(const q of g.points)if(q.kind==='foe'&&q!==g.target?.site&&rangeTo(q,g.p)>105)patrol(g.f,q,ts/1000);
     const was=g.p.walking;
     if(travelTick(g,dt)){
       if(canvas!==$field('scene'))return;
@@ -319,7 +352,7 @@ function connectLandControls(g){
     const r=canvas.getBoundingClientRect(),v=g.view;
     const target={x:v.left+(e.clientX-r.left)/v.scale,y:v.top+(e.clientY-r.top)/v.scale};
     const hit=g.points.find(a=>{
-      const h=({gate:145,foe:105,shop:88,cache:69,board:100,echo:102})[a.kind];
+      const h=({gate:145,foe:105,shop:88,cache:69,board:100,echo:102})[a.kind]??depthOffsets[a.kind];
       return target.y>a.y-h-12&&target.y<a.y+24&&Math.abs(a.x-target.x)<(target.y<a.y-h+32?Math.min(115,10+a.caption.length*4.4):47);
     });
     if(hit)return approach(hit.kind,hit.town,hit.slot);
@@ -372,6 +405,7 @@ function fieldDispatch(c){
   const g=trek;
   if(!g||region<0||!$field('scene'))return false;
   if(c.type==='world'){fieldStop(g);return false;}
+  if(roomDispatch(g,c))return true;
   if(c.type==='help'||c.type==='backField'||c.type==='fieldPanel'||c.type==='panel'){
     fieldPane=c.type==='help'?(fieldPane==='help'?'':'help'):c.type==='backField'?'':c.panel;
     if(fieldPane==='shop'&&(!fieldTarget||fieldTarget.kind!=='shop'||rangeTo(fieldTarget,g.p)>84)){
@@ -405,10 +439,18 @@ function fieldDispatch(c){
   return false;
 }
 function fieldResult(c,old){
-  if(!trek||region<0||region!==trek.index)return;
+  if(region<0)return;
   const next=runs[region].state,g=trek;
+  if(!g||region!==g.index){
+    if(old?.fight?.guardian&&c.type==='play'&&next.result)fieldPane=next.result.type==='vault'?'guardian':'result';
+    return;
+  }
   if(c.type==='world')return;
   g.state=next;
+  if(c.type==='enter'||c.type==='outside'||c.type==='ringBell'&&next.depths.solved){
+    fieldStop(g);useRoom(g,next,c.type==='outside'?old.inside:null,c.type==='ringBell');
+    if(c.type!=='ringBell'){fieldPane='';fieldTarget=null;}
+  }
   if(c.type==='unearth'){
     fieldPane='';statusLine(tr('Chest')+' · '+['+5 ◉','+1 ◇','+1 '+tr('Healing potion')][c.slot%3]);
   }
@@ -416,6 +458,7 @@ function fieldResult(c,old){
   if(c.type==='dismiss'&&fieldPane==='result')fieldPane='';
   if(next.road||next.fight||next.pending){fieldStop(g);fieldPane='';}
   else if(old?.road||old?.fight)fieldPane=next.result?'result':'';
+  if(next.result?.type==='vault'&&old?.fight)fieldPane='guardian';
   if(c.type==='inherit'){
     const a=g.f.towns[next.line.town-1];g.p.x=a.x;g.p.y=a.y+54;
     if(!g.visits.includes(a.town))g.visits.push(a.town);

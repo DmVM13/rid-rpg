@@ -7,8 +7,8 @@ const field=process.argv.includes('--open');
 const args=process.argv.slice(2).filter(a=>a!=='--open');
 const out=args[0]||(field?'dist/RID-Open-World.html':'dist/RID-World-Map.html');
 const locale=args[1]?JSON.parse(readFileSync(args[1],'utf8')):{};
-const list=['reader/route','reader/market','game/rules','game/house','game/duel','game/road','game/atlas','game/archive','game/campaign','game/session','client/travel'];
-if(field)list.splice(-1,0,'game/overland','client/rig','client/landscape','client/roam');
+const list=['reader/route','reader/market','game/rules','game/house','game/duel','game/road','game/atlas','game/archive','game/depths','game/campaign','game/session','client/travel'];
+if(field)list.splice(-1,0,'game/overland','client/rig','game/rooms','client/landscape','client/interior','client/roam');
 const parts=list.map(n=>read(n+'.mjs').replace(/^import [^\n]*\n/gm,'').replace(/^export /gm,''));
 const grid=JSON.parse(read('client/art/maps/layout.json'));
 const stories=worlds.map(id=>{
@@ -29,6 +29,9 @@ const extra={};
 if(field){
   extra.fieldFrames=JSON.parse(read('client/art/field/frames.json'));
   extra.fieldArt=Object.fromEntries(['village','creatures','wild'].map(k=>[k,image('field/'+k)]));
+  extra.chambers=locale.chambers??JSON.parse(read('story/depths.json'));
+  for(const key of ['rooms1','rooms2','relics'])extra.fieldArt[key]=image('depths/'+key);
+  sheets.guardians=image('depths/guardians');
   extra.fieldRigs={};
   for(const id of worlds){
     extra.fieldRigs[id]=JSON.parse(read('client/art/houses/'+id+'.json'));

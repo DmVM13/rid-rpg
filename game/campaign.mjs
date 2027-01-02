@@ -1,3 +1,4 @@
+import { hostGift, depthAction, isInteriorCommand, freeGuardian } from './depths.mjs';
 import { mapAction,supplies } from './atlas.mjs';
 import { claimants, keeperPage, personalMove, rememberHome, household, stewardFor } from './house.mjs';
 import { dedicate } from './archive.mjs';
@@ -46,6 +47,12 @@ function expedition(s,story,cmd){
   requireRule(archived||l.town===l.era,'Visit the marked town first');
   const scar=cmd.scar??null;
   requireRule(scar===null||(mode==='memory'&&Number.isInteger(scar)&&SCARS[scar]),'Oaths are for memories');
+  const fight=prepareDuel(s,story,cmd,act,scar);
+  return {...s,fight,mode,result:null,report:''};
+}
+// Guardians and watches share the equipment, bonds and ancestry of the active keeper.
+function prepareDuel(s,story,cmd,act,scar){
+  const l=s.line;
   const teacher=s.history.find(h=>h.id===s.lesson)?.role??null;
   const steward=stewardFor(s,cmd);
   const training=steward?null:personalMove(keeperPage(story,s.history.length+1),s.personal);
@@ -54,12 +61,13 @@ function expedition(s,story,cmd){
     calls:s.history,slots:l.slots,inventory:l.inventory,boon:s.boon
   });
   if(steward)fight.steward=steward;
-  return {...s,fight,mode,result:null,report:''};
+  return fight;
 }
 function conclude(s,book,fight) {
   const {story,lore}=book;
   const closed={...s,fight:null,mode:null};
   if(fight.status==='lost') return {...closed,result:{type:'lost',turns:fight.turn-1}};
+  if(s.mode==='vault')return freeGuardian({...s,fight},fight.turn-1);
   const act=fight.act, key=fight.boss;
   if(s.mode!=='watch'){
     const past=s.mode==='memory';
@@ -95,9 +103,14 @@ function conclude(s,book,fight) {
   if(fight.boosts) inventory.stimulant-=fight.boosts;
   if(fight.wardUsed) inventory.ward--;
   const slots={...line.slots};
+  if(s.depths?.option===0) inventory.ration=(inventory.ration??0)+1;
+  if(s.depths?.option===1) inventory.ward=(inventory.ward??0)+1;
   if(v.prize&&!slots.relic&&story.id==='jap') slots.relic=v.prize;
+  let inherited={...line,town:line.keeper,inventory,slots};
+  const deliveries=Object.keys(s.parcels??{}).filter(t=>s.parcels[t]===member.id);
+  for(const town of deliveries)inherited=hostGift(inherited,Number(town),2);
   return {...closed,personal:null,claim:null,history:[...s.history,fallen],pending:true,boon:{},
-    line:{...line,town:line.keeper,inventory,slots},lesson:member.id,alliance:null,
+    line:inherited,lesson:member.id,alliance:null,
     result:{type:'watch',silver:line.money-s.line.money,act,prize:v.prize}};
 }
 
@@ -162,6 +175,13 @@ function reduce(s,book,c) {
     return b.status==='playing'?{...updated,fight:b}:conclude(updated,book,b);
   }
   const clean={...s,result:null,report:''};
+  if(book.overland&&!s.road&&isInteriorCommand(c.type))
+    return depthAction(clean,story,c,()=>prepareDuel(s,story,{},2,null),living(s,story));
+  if(s.inside){
+    const allowed=['dismiss','teach','ally','promise','train','pledge','choose','recall','wear','cancelDelivery'];
+    if(s.inside.kind==='house')allowed.push('buy','upgrade','restore','refit','recycle');
+    requireRule(allowed.includes(c.type),'Return outside first.');
+  }
   if(book.overland&&c.type==='unearth'&&!s.road){
     const k=c.slot;
     requireRule(Number.isInteger(k)&&k>=0&&k<8&&!s.hoards?.includes(k),'Unknown or empty chest');

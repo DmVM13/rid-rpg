@@ -108,3 +108,43 @@ test('On-foot client visits shops, switches eras in place, fights and remembers 
     send('world',{i:-1});
   }
 });
+test('Enter at a door, change worlds, return to the exact room, win the hidden duel and travel through the gate',()=>{
+  const api=runClient(),send=(type,c={})=>api.execute({type,...c});
+  const at=()=>[api.game.p.x,api.game.p.y];
+  const walk=(kind,slot)=>{
+    send('toSite',{kind,town:1,slot});
+    for(let n=0;api.game.route.length&&n<1900;n++)api.travelTick(api.game,.05);
+    assert.equal(api.game.route.length,0);
+  };
+  for(let i=0;i<8;i++){
+    send('world',{i});
+    walk('door');assert.equal(api.state.inside.kind,'house');
+    const outside=[api.state.inside.x,api.state.inside.y];
+    walk('witness');assert.equal(api.pane,'witness');send('witness');assert.equal(api.state.line.inventory.ration,1);
+    const inside=at();
+    send('world',{i:-1});send('world',{i});assert.deepEqual(at(),inside);
+    walk('shop');assert.equal(api.pane,'shop');send('backField');
+    walk('exit');assert.equal(api.state.inside,null);assert.deepEqual(at(),outside);
+    walk('vault');assert.equal(api.pane,'vault');send('goInside',{kind:'vault'});
+    assert.equal(api.game.f.kind,'vault');
+    for(const slot of [1,0]){
+      walk('stone',slot);assert.equal(api.pane,'stone');send('inscription',{slot});send('backField');
+    }
+    walk('bell');assert.equal(api.pane,'bell');
+    for(let option=0;option<3&&!api.state.depths.solved;option++)send('ringBell',{option});
+    walk('guardian');assert.equal(api.pane,'guardian');send('challenge');
+    assert.equal(api.state.mode,'vault');
+    const battlePoint=at();
+    send('play',pick(api.state.fight));send('world',{i:-1});send('world',{i});
+    assert.ok(api.state.fight.guardian);
+    while(api.state.fight)send('play',pick(api.state.fight));
+    assert.deepEqual(at(),battlePoint);
+    assert.equal(api.pane,'guardian');send('bequest',{option:i%2});send('outside');
+    assert.ok(api.game.points.some(q=>q.kind==='legacy'));
+    walk('portal');assert.equal(api.pane,'portal');
+    send('crossGate',{i:(i+1)%8});assert.equal(api.game.index,(i+1)%8);assert.equal(api.game.near.kind,'portal');
+    send('interact');send('crossGate',{i});
+    assert.equal(api.game.index,i);assert.ok(api.state.depths.cleared);
+    send('world',{i:-1});
+  }
+});

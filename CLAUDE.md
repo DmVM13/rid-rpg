@@ -6,7 +6,7 @@ Start with [the 64 keepers](docs/cast/README.md), [the 72 opponents](docs/bestia
 
 ## Free exploration
 
-Use the [on-foot client](docs/open-world.md) for world movement and interaction. Run `node tools/travel.mjs --open`. Keep the older node atlas and the Japanese chapter as independently runnable references with separate saves. Run the traversal and campaign tests before changing collision data or the arrival rules.
+Use the [on-foot client](docs/open-world.md) for world movement and interaction. Run `node tools/travel.mjs --open`. Read the [interior, gate and guardian rules](docs/depths.md) before changing saves or combat. The eight optional guardians have independent turn patterns, one-time victories and permanent local decisions. The 40 host choices can defer a doubled gift to the next generation. Keep the older node atlas and the Japanese chapter as independently runnable references with separate saves. Run the traversal and campaign tests before changing collision data or the arrival rules.
 
 ## Eight-world atlas
 

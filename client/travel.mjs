@@ -134,7 +134,7 @@ function overview(){
     <main class="home"><div class="mast">${K(tr(onFoot?'RID · Open world':'Atlas of the living and the dead'))}<h1>${textOf(total===40?'Eight lines endure':'Eight thresholds')}</h1>
     ${P(tr(total===40?'Every family has answered. Revisit the dead or lead another generation.':onFoot?'Choose a land and explore it on foot. Each family keeps its own history.':'Choose a homeland. Each family keeps its own history, silver and equipment.'))}</div>
     ${openHint?help():''}${total===40?together():''}<div class="worlds">${all}</div>
-    <footer>${textOf('40 towns')}　✦　${textOf('48 road encounters')}　✦　${textOf('24 bosses')}</footer>
+    <footer>${textOf('40 towns')}　✦　${textOf('48 road encounters')}　✦　${textOf(onFoot?'24 story bosses and 8 hidden guardians':'24 bosses')}</footer>
     ${runs.some(r=>r.warning)?P(tr('Local saving is unavailable or a backup is damaged. Keep this page open.')):''}</main>`;
 }
 function help(){
@@ -258,6 +258,7 @@ function shopPanel(){
   }
   if(l.town===5)vendors+=relics();
   return K(city(l.town))+'<h2>'+esc(tag(l.town))+'</h2>'+
+    (onFoot&&!s.inside?actBtn('Enter the house','toSite',{kind:'door',town:l.town},'warm'):'')+
     row(host(l.town-1),'<strong>'+esc(npc.name)+'</strong>'+P(npc.line))+block(tr('Meet the host'),P(npc.meeting))+
     vendors+H(tr('Other services'))+join(zoneNames,(name,i)=>l.town!==i+1?btn(textOf(name)+' · '+esc(city(i+1)),{type:'walk',town:i+1,panel:'shop'}):'');
 }
@@ -290,7 +291,7 @@ function actPanel(){
 }
 function journal(){
   const todo=available(l,scriptLore);
-  return K(tr('Local stories')+' · '+s.journal.length+'/8')+'<h2>'+textOf('Quests')+'</h2>'+
+  return (onFoot?depthJournal():'')+K(tr('Local stories')+' · '+s.journal.length+'/8')+'<h2>'+textOf('Quests')+'</h2>'+
     (join(todo,e=>'<div class="inset">'+K(tr('Act')+' '+rank(e.mg))+H(e.n[1])+P(e.x[1])+
       join(e.c,(opt,option)=>btn(esc(opt[0][1]),{type:'choose',id:e.i,option}))+'</div>')||
       P(tr('No open choices in this act. Try another era.')))+
@@ -321,7 +322,7 @@ function familyPanel(){
     (p?block(tr('Biography'),P(p.birth)+P(p.bio)+P(p.secret))+familyTask(p):'')+
     H(tr('Alliance'))+join(w.clans,(c,i)=>btn(esc(c.name)+'<small>'+esc(c.gift)+'</small>',{type:'ally',index:i},s.alliance===i?'selected':'',!!s.personal?.married))+
     (s.alliance!=null?actBtn('Leave alliance','ally',{index:null},'',!!s.personal?.married):'')+
-    H(tr('Family tree'))+
+    (onFoot&&s.depths?.option!=null?legacyText():'')+H(tr('Family tree'))+
     (join([...s.history].reverse(),a=>'<div class="ancestor">'+row(head(a),'<b>'+a.id+' · '+esc(a.name)+'</b>'+
       P(rank(a.act)+' · '+w.creatures[a.boss])+P(tr(ECHO[a.role].passive)))+
       block(tr('Last watch'),P(a.ending)+P(a.home?.change)+P(a.home?.scene.join(' / '))+P(a.home?.branch?.name))+
@@ -333,7 +334,7 @@ function bar(value,max,c=''){
 }
 const moves={cut:'Cut',spell:'Spell',guard:'Guard',focus:'Focus',peace:'Peace',tonic:'Healing potion',stimulant:'Vigour potion',relic:'Use relic'};
 function arena(){
-  const b=s.fight||s.road,duel=!!s.fight,id=duel?b.boss:w.roster[b.slot],o=w.notes[id];
+  const b=s.fight||s.road,duel=!!s.fight,id=duel?b.boss:w.roster[b.slot],o=b.guardian?chambers[w.id]:w.notes[id];
   const next=duel?intent(b):null;
   const tip=duel?tr(next.hint):b.step===2?o.peace:b.step===1?tr('Reply')+' · '+tr(moves[roadReply(b)]):tr('Guard first to open a peaceful path.');
   const caption=duel?tr(next.name)+' · '+next.damage:tr('On the road');
@@ -352,7 +353,7 @@ function arena(){
   const truth=duel&&b.kit.mirror?P(tr('Next')+' · '+tr(intent(b,1).name)):'';
   return `<article class="arena"><div class="landscape" style="background-image:var(--${w.id})"></div>
     <div class="match"><div>${head(hero)}<strong>${esc(hero.name)}</strong>${bar(b.hp,b.max)}♥ ${b.hp} / ${b.max}　◆ ${b.energy}</div>
-      <div>${foe(id)}<strong>${esc(w.creatures[id])}</strong>${bar(b.foe,b.total,'red')}♥ ${b.foe} / ${b.total}</div></div>
+      <div>${b.guardian?guardianPortrait():foe(id)}<strong>${esc(b.guardian?o.boss:w.creatures[id])}</strong>${bar(b.foe,b.total,'red')}♥ ${b.foe} / ${b.total}</div></div>
     <section>${K(tr('Turn')+' '+b.turn+'/'+(duel?LIMIT:10)+(duel?' · '+tr('Phase')+' '+rank(b.phase)+' · '+tr(s.mode):''))}
     <h2>${esc(caption)}</h2>${P(tip)}${truth}
     ${duel&&b.knot?'<b class="gold">'+textOf('Break the knot')+' · '+answer(b).map(k=>textOf(moves[k])).join(' → ')+'</b>':''}
@@ -364,6 +365,8 @@ function inheritance(){
   const last=s.history.at(-1),a=s.result;
   return `<article class="inherit">${K(tr('Watch completed')+' · '+rank(last.act))}${row(head(last),'<h2>'+esc(last.name)+'</h2>'+P(last.after))}
     ${P(last.ending)}${P(w.notes[last.boss].exit)}${last.act===5?H(w.reveal):''}
+    ${onFoot?wrappedGifts(last.id,'Parcels from the previous keeper'):''}
+    ${onFoot&&s.depths?.option!=null?P(tr('Family bequest')+' · +1 '+tr(s.depths.option?'Binding ward':'Travel ration')):''}
     ${P('+'+a.silver+' ◉ · +'+materials[last.act-1]+' ◇'+(last.act>=3?' · +1 ✦':''))}
     ${H(tr('Next keeper')+' · '+hero.name)}${P(tr('Choose a teacher. Your equipment stays in the family.'))}
     ${join([...s.history].reverse(),v=>btn(esc(v.name)+' · '+textOf(ECHO[v.role].passive),{type:'inherit',id:v.id},'accent'))}
@@ -371,7 +374,7 @@ function inheritance(){
 }
 function resultMessage(){
   const r=s.result;
-  const message=r?.type==='lost'||r?.outcome==='lost'?tr('Defeat. You keep your life and supplies.'):
+  const message=r?.type==='vault'?chambers[w.id].release+' · +12 ◉ · +1 ◇':r?.type==='lost'||r?.outcome==='lost'?tr('Defeat. You keep your life and supplies.'):
     r?.type==='road'?[tr(r.outcome==='peace'?'Peace':'Cleared'),w.creatures[r.id],'+'+r.silver+' ◉',r.delivery?tr('Parcel delivered'):null,
       r.outcome==='peace'?w.notes[r.id].keepsake:null].filter(Boolean).join(' · '):r?.text||tr(s.report);
   return message?'<div class="feedback">'+esc(message)+' '+actBtn('Close','dismiss',{},'quiet')+'</div>':'';

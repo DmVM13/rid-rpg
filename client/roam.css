@@ -69,3 +69,6 @@ body.on-land{overflow:hidden;overscroll-behavior:none;user-select:none;-webkit-u
   .land-stage #land-interact{font-size:13px;width:21vw;min-height:50px}
   #notice{bottom:80px}
 }
+.picture.guardian,.match .picture.guardian{width:min(103px,26vw);background-color:transparent;border-radius:0;box-shadow:none;filter:drop-shadow(0 5px 8px #0008)}
+.land-card .panel .guardian{width:min(124px,32vw)}
+@media(max-width:520px){#land-place{overflow-wrap:anywhere}.land-center{max-width:calc(100% - 136px)}}

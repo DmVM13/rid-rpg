@@ -20,6 +20,8 @@ She smiles. “Well. I’ve had less to worry about.”
 
 Build with `node tools/travel.mjs --open` and launch `dist/RID-Open-World.html` offline. Walk around buildings, leave a trail, cross a bridge, look for supplies and meet a local keeper. Touch a destination or drag to steer. Desktop controls include WASD, the arrow keys, E for interaction and M for the map. [Open-world controls and implementation](docs/open-world.md)
 
+Each of the 40 towns has a marked house. Visit its host to take supplies now or save twice as much for the next heir. In the first town of each land, walk north to investigate a hidden guardian or south to cross into a neighbouring world. [Explore the eight dungeons and their rewards](docs/depths.md)
+
 ## Explore all eight worlds
 
 Build with `node tools/travel.mjs` and open `dist/RID-World-Map.html` offline. Each region has five freely accessible towns, five eras, hosts, supplies, equipment, quests, road encounters and a separate family record. Turn on **Hosts** or **Roads** for an overlay. [How to play and use the data](docs/world-map.md)

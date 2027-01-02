@@ -1,0 +1,234 @@
+{
+  "sla": {
+    "returns": [
+      "The last loaf has two crusts and no middle. A small voice under the counter explains that the middle was warm.",
+      "Hammer blows wake the whole street. Today someone in the next yard answers with a wooden spoon.",
+      "They carved the lost names under the new pier. At low water you can read them from a boat.",
+      "There is a row of bells at knee height. The children have worked out how to ring them without hands.",
+      "A schoolchild has corrected the register in large square letters. No one has dared correct the child."
+    ],
+    "place": "The Mill Below the Steps",
+    "boss": "The Straw Miller",
+    "casefile": "At Two Ovens, a widow brought grain in her apron. The new miller charged her for a sack. The old one came up through the floor that night. He is still grinding what she was owed.",
+    "clues": [
+      "Two prices on the beam. A sack costs eight coppers. An apron costs one.",
+      "In the till lie eight coppers, all stamped with the little swallow from her ring."
+    ],
+    "ask": "How many coppers should go back to her?",
+    "options": [
+      "One",
+      "Seven",
+      "Eight"
+    ],
+    "gesture": "The stone grinds faster. His sleeves are empty.",
+    "phase": "A straw hand opens. The ring fits none of its fingers.",
+    "release": "“Put the change in her apron.” The widow is long gone. Her granddaughter still comes on flour day.",
+    "legacy": [
+      "She planted the seven kernels. Before harvest a neighbour brings a spare apron.",
+      "They bake after dark now. The last loaf is small and costs one copper."
+    ]
+  },
+  "nor": {
+    "returns": [
+      "A plank with a familiar knot in it floats to the door. Someone has painted a little sail on the knot.",
+      "All the bent nails have been hammered into a map of the wind. The newest points straight inland.",
+      "The council has finally filled the empty chair. It takes three grandchildren to keep the cushion warm.",
+      "A line of the song is stitched into a sail. It takes two hands to stretch the cloth far enough to sing it.",
+      "The first pan of meltwater boils dry. At the bottom lies a fishhook sharp enough to use again."
+    ],
+    "place": "The Dry Anchorage",
+    "boss": "Skardi, Last on the Rope",
+    "casefile": "The shipwright cut a man loose to keep the launch moving. The rope came up with a perfect knot and no man. Skardi has kept the hull from drifting ever since.",
+    "clues": [
+      "The rope was cut on the dry side of the knot. Whoever held the wet end went under.",
+      "An anchor with no chain. The broken link is sewn into the cuff of the drowned man."
+    ],
+    "ask": "What held the ship that night?",
+    "options": [
+      "The iron chain",
+      "The knot on the quay",
+      "Skardi’s hands"
+    ],
+    "gesture": "He lifts the anchor. A ring of ice comes up with it.",
+    "phase": "The ice gives way. Both hands are still closed.",
+    "release": "“Your turn.” The anchor is as light as an empty glove.",
+    "legacy": [
+      "Children hang their first knots from the branches. Someone always checks them.",
+      "A lamp burns at the quay until the last pair of hands is counted."
+    ]
+  },
+  "gre": {
+    "returns": [
+      "A stack of return tickets covers the counter. All but one have been used for shopping lists.",
+      "The second witness left a thumbprint in hot wax. The court had to give it a seat.",
+      "The audience applauds an empty stage. Under the boards, a carpenter quietly takes a bow.",
+      "Yesterday is pinned under a shell. If you lift it, you hear a child practising your name.",
+      "Two children brought a seventh stone. Now there are nine questions."
+    ],
+    "place": "The Empty Orchestra",
+    "boss": "The Third Mask",
+    "casefile": "A stagehand spoke the lines after the lead lost his voice. Both men were paid. When the judges called for the witness, neither was permitted to take off his mask.",
+    "clues": [
+      "The actor’s mask is lined with wax to stop a cough. There is no opening for a voice.",
+      "Under the boards, a cue sheet bears wet thumbprints where a man turned the page with his mouth full of lines."
+    ],
+    "ask": "Whose voice did the mountain give back?",
+    "options": [
+      "The stagehand’s",
+      "The judge’s",
+      "The lead actor’s"
+    ],
+    "gesture": "The bronze lips move a heartbeat too late.",
+    "phase": "Someone under the stage is running out of breath.",
+    "release": "A man crawls out from under the boards. His first unscripted word is “Water.”",
+    "legacy": [
+      "The new trees cast a strip of shade right across the cheap seats.",
+      "On opening night the footlights turn towards the crew for the first bow."
+    ]
+  },
+  "egy": {
+    "returns": [
+      "Work begins with a whistle from the date stall. After a long pause, a single bird whistles back.",
+      "The flood left a straight line across the workshop wall. Someone has added a child’s height beside it.",
+      "The pot bears the print of a paw. The potter has set aside a little saucer of milk as payment.",
+      "A girl unpicks the last knot with a fishbone. The whole room applauds, startling her into tying another.",
+      "The sundial has acquired two marks for dawn. The first is labelled with a feather."
+    ],
+    "place": "The Weigh House",
+    "boss": "The Weigher of Hours",
+    "casefile": "The boat came in before dawn. The clerk counted the crew by their shadows and paid nobody. A little jackal of black wood took the scales and grew until it could reach the sun.",
+    "clues": [
+      "The clerk counted shadows before sunrise. His slate is blank.",
+      "Six oars lie on the bank. Each has a different name worn into its grip."
+    ],
+    "ask": "How many wages should hang from the scales?",
+    "options": [
+      "None",
+      "One",
+      "Six"
+    ],
+    "gesture": "The lighter pan is full of dark water.",
+    "phase": "Sunlight crawls under the door. The scales begin to tilt.",
+    "release": "The jackal shrinks. It fits back into a child’s palm. Six men collect their pay.",
+    "legacy": [
+      "The ferrymen rest under the new trees between dawn and the first birdsong.",
+      "The lamp casts six long shadows across the paymaster’s desk before dawn."
+    ]
+  },
+  "jap": {
+    "returns": [
+      "The lamp casts a shadow in the shape of a hand. It waves a moment after you do.",
+      "A sword rests in a rack beside a pair of chopsticks. The apprentice practises on beans before touching steel.",
+      "A passenger has folded a ticket into a boat. The harbour master demands a mooring fee.",
+      "A pair of muddy footprints turns left at the door. A clean pair returns from the right.",
+      "The heaviest crate is finally open. Inside is the sound of rain on a roof that no longer stands."
+    ],
+    "place": "The Rain Archive",
+    "boss": "The Unwritten Messenger",
+    "casefile": "A courier brought a flood warning in a storm. At the court he unfolded a blank sheet. His sentence was to carry it until someone could read it.",
+    "clues": [
+      "The brush is dry. The sheet has tiny holes where the villages ought to be.",
+      "A trial sheet held against a lamp throws a map of the river on the wall."
+    ],
+    "ask": "How can the court read the warning?",
+    "options": [
+      "Hold it to the lantern",
+      "Soak it in rain",
+      "Write over it"
+    ],
+    "gesture": "He shields a tiny flame with both hands.",
+    "phase": "His hat falls away. Behind the paper, rain is falling upwards.",
+    "release": "“I said the river would change its course.” He turns the sheet. “I never said which way.”",
+    "legacy": [
+      "They tie the pierced sheets to branches. On sunny days the map moves across the street.",
+      "A second lamp hangs at child height. Children spot a new tributary before the court does."
+    ]
+  },
+  "cel": {
+    "returns": [
+      "Your change has sprouted roots in the till. A tiny oak leaf sticks out between the coins.",
+      "The old spear now holds up a wedding canopy. Its point has been wrapped in both families’ ribbons.",
+      "The mourners have agreed on a single minute for jokes. The sandglass has a suspiciously narrow neck.",
+      "At the best part of the song every child in the room interrupts. The tune fits around them perfectly.",
+      "A guest has finally offered to wash the dishes. Three generations of plates await him."
+    ],
+    "place": "The Hollow Table",
+    "boss": "The Stag of the Last Verse",
+    "casefile": "The bard promised to sing until every guest was fed. A servant kept setting one more place. The hall emptied long ago. Antlers have grown through the rafters.",
+    "clues": [
+      "A bowl waits by the door. No guest sits with their back to the fire in this hall.",
+      "Only one stool faces the hearth. A broken harp string is curled around its leg."
+    ],
+    "ask": "Who has yet to eat?",
+    "options": [
+      "The king",
+      "The bard",
+      "The last guest"
+    ],
+    "gesture": "One string keeps sounding under his palm.",
+    "phase": "The antlers scrape an old tune out of the roof.",
+    "release": "He takes a mouthful. For the first time the hall hears the rain on its roof.",
+    "legacy": [
+      "The first fruit goes to whoever played at supper. By custom they eat it in silence.",
+      "The light stays on until the kitchen crew have finished their supper."
+    ]
+  },
+  "azt": {
+    "returns": [
+      "Fresh tracks run across the wet clay. At the door they double back for a forgotten sandal.",
+      "A polished stone changes from green to blue in a basin. A child insists the water has changed instead.",
+      "The picture now hangs low enough for the porters to point out which shoulders belong to them.",
+      "A beetle comes out of the timber. The apprentice marks the end of a very long listening shift.",
+      "An apprentice has swept a path around one footprint. Rain fills it before the afternoon is out."
+    ],
+    "place": "The House of Soles",
+    "boss": "The Mirror Carrier",
+    "casefile": "A runner received all the honours for carrying a coal up the terrace. The one who walked behind him with a windbreak appears only in the polished stone on his chest.",
+    "clues": [
+      "The sandal prints run in two rows. At every turn one row changes sides.",
+      "The coal left no soot on the runner’s palms. The woven screen is black on one side."
+    ],
+    "ask": "Whose feet kept changing sides?",
+    "options": [
+      "The runner’s",
+      "The windbreak bearer’s",
+      "The priest’s"
+    ],
+    "gesture": "Smoke crosses the mirror from right to left.",
+    "phase": "A second pair of feet stops when yours does.",
+    "release": "The mirror turns. Someone offers you the screen. The walk back is much windier.",
+    "legacy": [
+      "The trees grow in two staggered rows. The flame survives the windiest turn.",
+      "The night runners carry their light in pairs. They trade places halfway up."
+    ]
+  },
+  "chi": {
+    "returns": [
+      "Your shadow has already set a second bowl on the table. This time it remembered the spoon.",
+      "Someone answers from the bottom of the well. The echo asks for a little less hammering on market days.",
+      "An unpaid tea bill has become a bookmark. The page gives directions to a vanished inn.",
+      "The kettle whistles a tune from your kitchen. The cook swears it came with the water.",
+      "The brush lies across the register. A left-handed child has written a small family of birds in the margin."
+    ],
+    "place": "The Office of Returns",
+    "boss": "The Porcelain Registrar",
+    "casefile": "The clerk stamped every bowl before supper. A missing traveller had two names and one bowl. The tally never closed. Even the clerk’s skin has taken the glaze.",
+    "clues": [
+      "Two names are cut into the foot of a bowl. The cuts are years apart.",
+      "A mother’s note lies under the lid. “He is taller now. He still leaves the ginger.”"
+    ],
+    "ask": "How many travellers are expected at this table?",
+    "options": [
+      "Two",
+      "Nobody",
+      "One"
+    ],
+    "gesture": "A hairline crack runs from his lip to the seal.",
+    "phase": "Ink leaks through the crack. There is the smell of ginger.",
+    "release": "The clerk crosses out a line. A grown man sits down, picks out the ginger and starts to cry.",
+    "legacy": [
+      "Parents carve children’s heights into the trunks. Some marks have two names.",
+      "The night cook sets a lamp beside every bowl that is still warm."
+    ]
+  }
+}

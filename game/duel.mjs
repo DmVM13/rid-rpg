@@ -52,16 +52,17 @@ export function startDuel(story,options={}) {
   };
 }
 export function intent(b,offset=0) {
-  let sequence=DUELS[b.boss][b.phase];
+  let sequence=(b.guardian?.pattern??DUELS[b.boss])[b.phase];
   // Same opponent, new behaviour. Rematches bring the binding forward.
   if(b.act===3) sequence='E'+sequence.slice(1)+'B';
   if(b.act===4) sequence='B'+sequence.slice(1)+'F';
-  if(b.cycle>4) sequence+=[ 'EF','BV','HE' ][(b.cycle+b.act)%3];
+  if(!b.guardian&&b.cycle>4) sequence+=[ 'EF','BV','HE' ][(b.cycle+b.act)%3];
   const code=sequence[(b.beat+offset)%sequence.length];
   const value=code==='H'?b.heavy:b.light+({F:6,B:-3,E:2,L:0,V:3}[code]??0);
   return {code,damage:value,name:INTENTS[code][0],hint:INTENTS[code][1]};
 }
 export function answer(b) {
+  if(b.guardian)return b.guardian.break;
   const [lead,finish]=KNOTS[b.boss];
   if(b.act===3||b.act===4) return [lead==='guard'?'focus':'guard',finish==='cut'?'spell':'cut'];
   return [lead,finish];

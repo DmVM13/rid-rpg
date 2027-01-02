@@ -137,6 +137,7 @@ function lifeFigure(g,a,player,feet,slot,t){
   g.drawImage(a.pose,-27,-78-jump,54,81);g.restore();
 }
 export function worldCamera(f,hero,width,height,zoom){
+  if(f.kind)return roomCamera(f,hero,width,height,zoom);
   const scale=within(Math.min(width/470,height/515),.63,1.4)*zoom;
   const w=width/scale,h=height/scale;
   return {left:within(hero.x-w/2,0,Math.max(0,LAND_W-w)),top:within(hero.y-h*.52,0,Math.max(0,LAND_H-h)),scale,w,h};
@@ -147,9 +148,10 @@ export function drawLand(ctx,game,now){
   ctx.save();ctx.scale(v.scale,v.scale);ctx.translate(-left,-top);
   ctx.fillStyle='#0d2023';ctx.fillRect(left,top,w,h);
   ctx.imageSmoothingQuality='medium';
-  ctx.drawImage(terrain,0,0,LAND_W,LAND_H);
+  if(f.kind)paintRoom(ctx,game,now);
+  else ctx.drawImage(terrain,0,0,LAND_W,LAND_H);
   const frame=(a,margin=195)=>a.x>=left-margin&&a.x<=left+w+margin&&a.y>=top-28&&a.y<=top+h+margin;
-  if(left<f.bank+280&&left+w>f.bank-280){
+  if(!f.kind&&left<f.bank+280&&left+w>f.bank-280){
     for(let j=0;j<70;j++){
       const y=top+(j*83+now*17)%h;
       if(f.bridges.some(b=>Math.abs(b.y-y)<55))continue;
@@ -172,10 +174,13 @@ export function drawLand(ctx,game,now){
   }
   for(const q of visible)if(q.kind!=='board')list.push(q);
   list.push({kind:'player',x:p.x,y:p.y});
-  list.sort((a,b)=>a.y-b.y);
+  // Interactable art can be wider than the approach radius. Keep the player visible near it.
+  const layer=a=>depthOffsets[a.kind]&&rangeTo(a,p)<89?Math.min(a.y,p.y-1):a.y;
+  list.sort((a,b)=>layer(a)-layer(b));
   for(const q of list){
     const {x,y,kind,slot:n,width}=q;
     const fade=y>p.y&&y-p.y<218&&Math.abs(x-p.x)<width*.46;
+    if(depthOffsets[kind])paintLandmark(ctx,game,q,now);
     if(kind==='player')lifeFigure(ctx,art,p,p,slot,now);
     if(kind==='house')scenery(ctx,art,'village',f.index*4+n,x,y,width,fade?.42:1);
     if(kind==='tree'||kind==='prop'){
@@ -184,6 +189,7 @@ export function drawLand(ctx,game,now){
       if(id===7||id===11)halo(ctx,x-(id===7?8:0),y-(id===7?34:24),49+2*Math.sin(now*6+x),'#ff9b3763');
     }
     if(kind==='shop'){
+      if(f.kind)depthArt(ctx,art,8,x,y+34,117);
       patch(ctx,x,y+1,16,6,'#050d18b8');
       const i=f.index%4,k=q.town-1;
       ctx.save();ctx.beginPath();ctx.arc(x,y-24,22,0,2*Math.PI);ctx.clip();
@@ -207,10 +213,10 @@ export function drawLand(ctx,game,now){
   for(const a of visible){
     const distance=rangeTo(a,p);
     if(a.kind==='cache'&&distance>220)continue;
-    const label=a.caption,y=a.y-({foe:93,gate:140,shop:62,cache:56,board:86,echo:82}[a.kind]);
+    const label=a.caption,y=a.y-({foe:93,gate:140,shop:62,cache:56,board:86,echo:82}[a.kind]??depthOffsets[a.kind]);
     const color=a.done?'#9ddac6':a.kind==='foe'||a.kind==='gate'?'#ffb698':'#ffdaa2';
     ctx.font='600 15px Arial,sans-serif';
-    const r=Math.min(232,ctx.measureText(label).width+22);
+    const r=Math.min(f.kind==='house'?w*.37:232,ctx.measureText(label).width+22,232);
     ctx.fillStyle='#08171ce8';ctx.strokeStyle=color;ctx.lineWidth=1;
     ctx.beginPath();ctx.roundRect(a.x-r/2,y-17,r,25,5);ctx.fill();ctx.stroke();
     ctx.textAlign='center';ctx.fillStyle=color;ctx.fillText(label,a.x,y+1,r-15);
@@ -220,7 +226,7 @@ export function drawLand(ctx,game,now){
   const vgn=ctx.createRadialGradient(W/2,H/2,0,W/2,H/2,Math.hypot(W,H)*.56);
   vgn.addColorStop(0,'#04151e00');vgn.addColorStop(.55,'#02172913');vgn.addColorStop(1,'#031021b8');
   ctx.fillStyle=vgn;ctx.fillRect(0,0,W,H);
-  if(game.weather){
+  if(game.weather&&!f.kind){
     const snow=f.index===1,leaf=f.index===4||f.index===3||f.index===2;
     ctx.fillStyle=snow?'#ecf4ffb9':f.index===4?'#ffb5b4b0':'#ffd38881';
     ctx.strokeStyle='#b6d7e846';ctx.beginPath();
