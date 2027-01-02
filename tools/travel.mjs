@@ -1,11 +1,14 @@
-// Compile a self-contained atlas. Optional translations replace narrative strings, never event effects.
+// Compile the self-contained atlas or the optional on-foot client. Optional translations replace narrative strings, never event effects.
 import {read,worlds,load} from './load.mjs';
 import {writeFileSync,mkdirSync,readFileSync} from 'node:fs';
 import {dirname} from 'node:path';
 import {Script} from 'node:vm';
-const out=process.argv[2]||'dist/RID-World-Map.html';
-const locale=process.argv[3]?JSON.parse(readFileSync(process.argv[3],'utf8')):{};
+const field=process.argv.includes('--open');
+const args=process.argv.slice(2).filter(a=>a!=='--open');
+const out=args[0]||(field?'dist/RID-Open-World.html':'dist/RID-World-Map.html');
+const locale=args[1]?JSON.parse(readFileSync(args[1],'utf8')):{};
 const list=['reader/route','reader/market','game/rules','game/house','game/duel','game/road','game/atlas','game/archive','game/campaign','game/session','client/travel'];
+if(field)list.splice(-1,0,'game/overland','client/rig','client/landscape','client/roam');
 const parts=list.map(n=>read(n+'.mjs').replace(/^import [^\n]*\n/gm,'').replace(/^export /gm,''));
 const grid=JSON.parse(read('client/art/maps/layout.json'));
 const stories=worlds.map(id=>{
@@ -22,12 +25,22 @@ for(const id of worlds){
   sheets[id+'foe']=image('foes/'+id+'-faces');
 }
 for(const key of Object.keys(grid))if(key!=='towns')sheets[key]=image('maps/'+key);
+const extra={};
+if(field){
+  extra.fieldFrames=JSON.parse(read('client/art/field/frames.json'));
+  extra.fieldArt=Object.fromEntries(['village','creatures','wild'].map(k=>[k,image('field/'+k)]));
+  extra.fieldRigs={};
+  for(const id of worlds){
+    extra.fieldRigs[id]=JSON.parse(read('client/art/houses/'+id+'.json'));
+    extra.fieldArt[id]=image('houses/'+id+'-parts');
+  }
+}
 const script=['"use strict";','const LORE_NEW={};',...worlds.map(id=>read('lore/'+id+'.js')),
-  ...Object.entries({stories,sheets,grid,words:locale.labels??{}}).map(([k,v])=>'const '+k+'='+JSON.stringify(v)+';'),...parts].join('\n');
+  ...Object.entries({stories,sheets,grid,...extra,words:locale.labels??{}}).map(([k,v])=>'const '+k+'='+JSON.stringify(v)+';'),...parts].join('\n');
 new Script(script);
 const html=read('client/travel.html').replace('lang="en"','lang="'+(locale.lang||'en')+'"')
-  .replace('RID · The eight roads',()=>locale.labels?.['RID · The eight roads']??'RID · The eight roads')
-  .replace('/*STYLE*/',()=>read('client/travel.css')).replace('/*SCRIPT*/',()=>script.replace(/<\/script/gi,'<\\/script'));
+  .replace('RID · The eight roads',()=>field?(locale.labels?.['RID · Open world']??'RID · Open world'):(locale.labels?.['RID · The eight roads']??'RID · The eight roads'))
+  .replace('/*STYLE*/',()=>read('client/travel.css')+(field?'\n'+read('client/roam.css'):'')).replace('/*SCRIPT*/',()=>script.replace(/<\/script/gi,'<\\/script'));
 mkdirSync(dirname(out),{recursive:true});
 writeFileSync(out,html);
 console.log(out,Buffer.byteLength(html),'bytes');

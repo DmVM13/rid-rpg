@@ -16,6 +16,7 @@ const listOfGoods=[['tonic','stimulant','ward','ration'],['weapon','armour','cha
 const tags=['Ukrainian','Norse','Greek','Egyptian','Japanese','Irish','Mexica','Chinese'];
 const stockKeys=['weapon','armour','charm','material','special','commission'],sharedKeys=['tonic','stimulant','ward','ration','coat','mirror'];
 const marks=['I','II','III','IV','V','VI','VII','VIII'];
+const onFoot=typeof fieldFrames!=='undefined';
 const atlasBooks=stories.map(story=>{
   const lore=LORE_NEW[story.id],a=story.copy,pair=v=>[v,v];
   if(a){
@@ -29,9 +30,9 @@ const atlasBooks=stories.map(story=>{
       e.c.forEach((c,j)=>{c[0]=pair(v[2+j*2]);c[1]=pair(v[3+j*2]);});
     });
   }
-  return {story,lore,atlas:true};
+  return {story,lore,atlas:true,overland:onFoot};
 });
-const storePrefix='rid.map.1.';
+const storePrefix=onFoot?'rid.roam.1.':'rid.map.1.';
 const runs=atlasBooks.map(b=>session(b,{getItem:k=>localStorage.getItem(storePrefix+k),
   setItem:(k,v)=>localStorage.setItem(storePrefix+k,v)}));
 for(const [name,url] of Object.entries(sheets))root.style.setProperty('--'+name,'url('+url+')');
@@ -130,13 +131,14 @@ function overview(){
     return btn(text,{type:'world',i},'world');
   }).join('');
   return `<header>${brand()}<div class="grow"></div><b class="gold">${total} / 40</b>${actBtn('Guide','help',{},'quiet')}</header>
-    <main class="home"><div class="mast">${K(tr('Atlas of the living and the dead'))}<h1>${textOf(total===40?'Eight lines endure':'Eight thresholds')}</h1>
-    ${P(tr(total===40?'Every family has answered. Revisit the dead or lead another generation.':'Choose a homeland. Each family keeps its own history, silver and equipment.'))}</div>
+    <main class="home"><div class="mast">${K(tr(onFoot?'RID · Open world':'Atlas of the living and the dead'))}<h1>${textOf(total===40?'Eight lines endure':'Eight thresholds')}</h1>
+    ${P(tr(total===40?'Every family has answered. Revisit the dead or lead another generation.':onFoot?'Choose a land and explore it on foot. Each family keeps its own history.':'Choose a homeland. Each family keeps its own history, silver and equipment.'))}</div>
     ${openHint?help():''}${total===40?together():''}<div class="worlds">${all}</div>
     <footer>${textOf('40 towns')}　✦　${textOf('48 road encounters')}　✦　${textOf('24 bosses')}</footer>
     ${runs.some(r=>r.warning)?P(tr('Local saving is unavailable or a backup is damaged. Keep this page open.')):''}</main>`;
 }
 function help(){
+  if(onFoot)return fieldGuide();
   return '<section class="guide">'+H(tr('How to travel'))+[
     'Touch any town to move there. The map follows roads automatically. Roman numerals also mark the home of each act.',
     'Choose an act under the map. Travel back to fight a memory or scout a future boss. Only victory on the current watch costs a life and passes on your gear.',
@@ -375,8 +377,10 @@ function resultMessage(){
   return message?'<div class="feedback">'+esc(message)+' '+actBtn('Close','dismiss',{},'quiet')+'</div>':'';
 }
 function render(){
+  if(onFoot)leaveLandscape();
   if(region<0){root.innerHTML=overview();return;}
   w=stories[region];scriptLore=atlasBooks[region].lore;s=runs[region].state;l=s.line;hero=living(s,w);
+  if(onFoot&&!s.pending&&!s.fight&&!s.road)return renderLandscape();
   const caption=`<header>${brand()}${actBtn('Worlds','world',{i:-1},'quiet')}<div class="grow"></div>
     <div class="cash" title="${textOf('Silver · Materials · Seals')}">${l.money} ◉ <span>${l.materials} ◇</span> ${l.seals} ✦</div>${actBtn('?','help',{},'quiet')}</header>`;
   const warning=runs[region].warning?'<div class="warning">'+textOf('Local saving is unavailable or a backup is damaged. Keep this page open.')+'</div>':'';
@@ -387,6 +391,7 @@ function render(){
       `<main class="game">${paneMap()}<aside><nav>${tabs}</nav><div class="panel">${resultMessage()}${panels[tab]()}</div></aside></main>`);
 }
 function execute(c){
+  if(onFoot&&fieldDispatch(c))return;
   const oldTab=tab,oldRegion=region,old=region>=0?runs[region].state:null;
   const previous=document.querySelector('.panel')?.scrollTop??0;
   if(c.type!=='help')openHint=false;
@@ -410,13 +415,14 @@ function execute(c){
     if(c.type==='contract')statusLine(tr('Parcel')+' → '+city(c.town));
     if(c.type==='walk'&&track.length>1)statusLine(track.map(city).join(' → '));
   }
+  if(onFoot)fieldResult(c,old);
   render();
   const screen=region>=0?runs[region].state:null;
   const change=oldRegion!==region||!!(old?.fight||old?.road||old?.pending)!==!!(screen?.fight||screen?.road||screen?.pending)||(!old?.pending&&screen?.pending);
   const panel=document.querySelector('.panel');
   if(panel&&oldTab===tab&&!change&&c.type!=='walk'&&!screen.result&&!screen.report)panel.scrollTop=previous;
   if(change||c.type==='help')window.scrollTo(0,0);
-  else if((c.type==='walk'||c.type==='panel'||screen?.result||screen?.report)&&window.innerWidth<900)
+  else if(!onFoot&&(c.type==='walk'||c.type==='panel'||screen?.result||screen?.report)&&window.innerWidth<900)
     document.querySelector('aside')?.scrollIntoView({block:'start'});
 }
 root.addEventListener('click',e=>{

@@ -162,6 +162,15 @@ function reduce(s,book,c) {
     return b.status==='playing'?{...updated,fight:b}:conclude(updated,book,b);
   }
   const clean={...s,result:null,report:''};
+  if(book.overland&&c.type==='unearth'&&!s.road){
+    const k=c.slot;
+    requireRule(Number.isInteger(k)&&k>=0&&k<8&&!s.hoards?.includes(k),'Unknown or empty chest');
+    const line={...s.line,inventory:{...s.line.inventory}};
+    if(k%3===0)line.money+=5;
+    if(k%3===1)line.materials++;
+    if(k%3===2)line.inventory.tonic=(line.inventory.tonic??0)+1;
+    return {...clean,line,hoards:[...(s.hoards??[]),k]};
+  }
   if(book.atlas&&(s.road||['walk','contract','cancelDelivery','scout','recall'].includes(c.type)))
     return mapAction(clean,story,c);
   switch(c.type){

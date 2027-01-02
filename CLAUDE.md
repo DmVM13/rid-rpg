@@ -4,6 +4,10 @@ You are continuing an original turn-based mobile RPG. The owner’s priority is 
 
 Start with [the 64 keepers](docs/cast/README.md), [the 72 opponents](docs/bestiary/README.md) and [household rules, regional spoilers and art handoff](docs/households.md). The eight primary people per house each have a personal quest and two training branches. Secondary heirs can steward memories and take the main oath from generation nine. Protect the distinction between a keeper’s numeric generation and their content ID.
 
+## Free exploration
+
+Use the [on-foot client](docs/open-world.md) for world movement and interaction. Run `node tools/travel.mjs --open`. Keep the older node atlas and the Japanese chapter as independently runnable references with separate saves. Run the traversal and campaign tests before changing collision data or the arrival rules.
+
 ## Eight-world atlas
 
 Start with [the playable map](docs/world-map.md) for the cross-region client. Open `dist/RID-World-Map.html` after the check. Its map pins, 40 local hosts, 48 rewarding road encounters, five eras per family, memorial choices and ending ring use shared campaign rules. The Japanese animated reference, portrait viewer and bestiary remain independent. The tickets below describe the remaining production goals, including device validation and region-specific systems.

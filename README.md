@@ -16,6 +16,10 @@ She smiles. “Well. I’ve had less to worry about.”
 
 [Read the prologue](docs/prologue.md) · [Meet all 64 keepers](docs/cast/README.md) · [Meet the 72 opponents](docs/bestiary/README.md) · [Browse shops and balance](docs/economy.md) · [Read the ending — spoilers](docs/finale.md)
 
+## Walk the world
+
+Build with `node tools/travel.mjs --open` and launch `dist/RID-Open-World.html` offline. Walk around buildings, leave a trail, cross a bridge, look for supplies and meet a local keeper. Touch a destination or drag to steer. Desktop controls include WASD, the arrow keys, E for interaction and M for the map. [Open-world controls and implementation](docs/open-world.md)
+
 ## Explore all eight worlds
 
 Build with `node tools/travel.mjs` and open `dist/RID-World-Map.html` offline. Each region has five freely accessible towns, five eras, hosts, supplies, equipment, quests, road encounters and a separate family record. Turn on **Hosts** or **Roads** for an overlay. [How to play and use the data](docs/world-map.md)

@@ -2,6 +2,8 @@
 
 Run `node tools/travel.mjs` for `dist/RID-World-Map.html` and `node tools/atlas-data.mjs` for `dist/world-map.json`. Both run under Node 20+ with no packages or remote services. The English build is the default. Each command accepts an output path and an optional translation JSON as the second argument. Only use project-maintained translation files. The HTML contains the region artwork and the game code.
 
+The [open-world client](open-world.md) uses the same towns and campaigns with free movement and a separate save history. The controls described below apply to the original atlas.
+
 ## One playable route
 
 1. Pick a family and open **Hosts** or **Roads**. Tap a pin for a new town while keeping the current era. The act strip brings you to that act's home town and chooses the corresponding era. A road between two pins shows the logical connection. The trails painted into a backdrop are decorative.

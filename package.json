@@ -1,14 +1,14 @@
 {
   "name": "rid-eight-thresholds",
-  "version": "0.5.0",
+  "version": "0.6.0",
   "private": true,
   "engines": {
     "node": ">=20"
   },
   "scripts": {
     "test": "node --test",
-    "build": "node tools/build.mjs && node tools/manifest.mjs && node tools/gallery.mjs && node tools/bestiary.mjs && node tools/travel.mjs && node tools/atlas-data.mjs",
+    "build": "node tools/build.mjs && node tools/manifest.mjs && node tools/gallery.mjs && node tools/bestiary.mjs && node tools/travel.mjs && node tools/travel.mjs --open && node tools/atlas-data.mjs",
     "balance": "node balance/check.mjs && node balance/house.mjs",
-    "check": "node --test && node tools/build.mjs && node tools/manifest.mjs && node tools/gallery.mjs && node tools/bestiary.mjs && node tools/travel.mjs && node tools/atlas-data.mjs && node balance/check.mjs && node balance/house.mjs"
+    "check": "node --test && node tools/build.mjs && node tools/manifest.mjs && node tools/gallery.mjs && node tools/bestiary.mjs && node tools/travel.mjs && node tools/travel.mjs --open && node tools/atlas-data.mjs && node balance/check.mjs && node balance/house.mjs"
   }
 }
