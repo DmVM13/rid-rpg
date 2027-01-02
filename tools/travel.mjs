@@ -8,7 +8,7 @@ const args=process.argv.slice(2).filter(a=>a!=='--open');
 const out=args[0]||(field?'dist/RID-Open-World.html':'dist/RID-World-Map.html');
 const locale=args[1]?JSON.parse(readFileSync(args[1],'utf8')):{};
 const list=['reader/route','reader/market','game/rules','game/house','game/duel','game/road','game/atlas','game/archive','game/depths','game/campaign','game/session','client/travel'];
-if(field)list.splice(-1,0,'game/overland','client/rig','game/rooms','client/landscape','client/interior','client/roam');
+if(field)list.splice(-1,0,'game/overland','client/rig','game/rooms','client/landscape','client/interior','client/roam','client/battle');
 const parts=list.map(n=>read(n+'.mjs').replace(/^import [^\n]*\n/gm,'').replace(/^export /gm,''));
 const grid=JSON.parse(read('client/art/maps/layout.json'));
 const stories=worlds.map(id=>{
@@ -28,7 +28,9 @@ for(const key of Object.keys(grid))if(key!=='towns')sheets[key]=image('maps/'+ke
 const extra={};
 if(field){
   extra.fieldFrames=JSON.parse(read('client/art/field/frames.json'));
-  extra.fieldArt=Object.fromEntries(['village','creatures','wild'].map(k=>[k,image('field/'+k)]));
+  extra.fieldArt=Object.fromEntries(['village','wild'].map(k=>[k,image('field/'+k)]));
+  extra.battleFigures=Object.fromEntries(worlds.map(k=>[k,image('battles/'+k+'-figures')]));
+  extra.battleArt=Object.fromEntries(worlds.map(k=>[k,image('battles/'+k)]));
   extra.chambers=locale.chambers??JSON.parse(read('story/depths.json'));
   for(const key of ['rooms1','rooms2','relics'])extra.fieldArt[key]=image('depths/'+key);
   sheets.guardians=image('depths/guardians');
@@ -43,7 +45,7 @@ const script=['"use strict";','const LORE_NEW={};',...worlds.map(id=>read('lore/
 new Script(script);
 const html=read('client/travel.html').replace('lang="en"','lang="'+(locale.lang||'en')+'"')
   .replace('RID · The eight roads',()=>field?(locale.labels?.['RID · Open world']??'RID · Open world'):(locale.labels?.['RID · The eight roads']??'RID · The eight roads'))
-  .replace('/*STYLE*/',()=>read('client/travel.css')+(field?'\n'+read('client/roam.css'):'')).replace('/*SCRIPT*/',()=>script.replace(/<\/script/gi,'<\\/script'));
+  .replace('/*STYLE*/',()=>read('client/travel.css')+(field?'\n'+read('client/roam.css')+'\n'+read('client/battle.css'):'')).replace('/*SCRIPT*/',()=>script.replace(/<\/script/gi,'<\\/script'));
 mkdirSync(dirname(out),{recursive:true});
 writeFileSync(out,html);
 console.log(out,Buffer.byteLength(html),'bytes');

@@ -44,7 +44,7 @@ function newLand(){
   }else useRoom(g,s,null,saved);
   const rig=fieldRigs[id];
   g.art={rig,pose:fieldCanvas()};g.art.pose.width=rig.cell[0];g.art.pose.height=rig.cell[1];
-  g.loaded=Promise.all(Object.entries({parts:fieldArt[id],wild:fieldArt.wild,creatures:fieldArt.creatures,
+  g.loaded=Promise.all(Object.entries({parts:fieldArt[id],wild:fieldArt.wild,creatures:battleFigures[id],
     rooms:fieldArt[region<4?'rooms1':'rooms2'],relics:fieldArt.relics,guardians:sheets.guardians,
     village:fieldArt.village,hosts:sheets['merchants'+(region<4?1:2)]}).map(async([k,v])=>{g.art[k]=await fieldImage(v);}))
     .then(()=>{

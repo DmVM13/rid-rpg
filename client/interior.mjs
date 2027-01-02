@@ -152,7 +152,7 @@ function paintLandmark(ctx,game,q,now){
       halo(ctx,x,y-53,137,q.done?'#7fecd35a':'#dd5a404d');
       patch(ctx,x,y+2,47,13,'#011018c1');
       if(q.done)depthArt(ctx,art,7,x,y,145);
-      else guardianArt(ctx,art,f.index,x,y+2*Math.sin(now*2.5),172);break;
+      else guardianArt(ctx,art,f.index,x,y+9+2*Math.sin(now*2.5),176);break;
     case 'stone':case 'bell':case 'record':
       halo(ctx,x,y-28,100,q.done?'#f6ce7742':'#5edeff5d');
       depthArt(ctx,art,{stone:4,bell:3,record:11}[kind],x,y,kind==='record'?89:114);break;
@@ -189,7 +189,7 @@ function useRoom(g,state,back=null,restore=false){
   if(g.ready)g.roomFloor=inside?interiorGround(g.f,g.art):null;
 }
 function guardianPortrait(){
-  return sprite('guardians',region%4,Math.floor(region/4),'guardian',[4,2]);
+  return sprite('guardians',region%4,Math.floor(region/4),'guardian',[4,2],1);
 }
 const roomLabel=()=>s.inside?.kind==='house'?tag(l.town)+' · '+city(l.town):chambers[w.id].place;
 const clueLabel=i=>tr('Clue')+' '+rank(i+1);

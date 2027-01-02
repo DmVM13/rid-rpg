@@ -8,6 +8,8 @@ Start with [the 64 keepers](docs/cast/README.md), [the 72 opponents](docs/bestia
 
 Use the [on-foot client](docs/open-world.md) for world movement and interaction. Run `node tools/travel.mjs --open`. Read the [interior, gate and guardian rules](docs/depths.md) before changing saves or combat. The eight optional guardians have independent turn patterns, one-time victories and permanent local decisions. The 40 host choices can defer a doubled gift to the next generation. Keep the older node atlas and the Japanese chapter as independently runnable references with separate saves. Run the traversal and campaign tests before changing collision data or the arrival rules.
 
+See [Battle paintings](docs/battle-art.md) for the on-foot gallery, the region and site mapping, the two sprite grids and the combat canvas. Run `node --test test/battle.test.mjs test/overland.test.mjs` when replacing combat artwork.
+
 ## Eight-world atlas
 
 Start with [the playable map](docs/world-map.md) for the cross-region client. Open `dist/RID-World-Map.html` after the check. Its map pins, 40 local hosts, 48 rewarding road encounters, five eras per family, memorial choices and ending ring use shared campaign rules. The Japanese animated reference, portrait viewer and bestiary remain independent. The tickets below describe the remaining production goals, including device validation and region-specific systems.

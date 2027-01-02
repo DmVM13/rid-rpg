@@ -1,0 +1,57 @@
+.arena.illustrated,.artbook{display:grid;grid-template-columns:minmax(0,1.68fr) minmax(318px,1fr);max-width:1310px;margin:16px auto;padding:0;align-items:center;background:#081a1f;border:1px solid #80694a;box-shadow:0 14px 40px #010b1159}
+.illustrated .duel-view{position:relative;background:#05161a;isolation:isolate;border-right:1px solid #856944;align-self:start}
+.battle-picture{display:block;width:100%;height:auto;aspect-ratio:1.5;opacity:0;transition:opacity .18s}
+.duel-view .battle-picture{transition:none}
+.battle-picture.painted{opacity:1}
+.duel-life{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8%;position:absolute;inset:0 0 auto;z-index:1;padding:clamp(9px,1.3vw,18px) 4% 26px;background:linear-gradient(#041116fa 0%,#041318bc 54%,transparent);pointer-events:none;text-shadow:0 2px 3px #020609}
+.duel-life>div+div{text-align:right}
+.duel-life strong{display:block;line-height:1.1;font-size:clamp(13px,1.3vw,17px);text-wrap:balance}
+.duel-life small{color:#ffedce;font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.duel-life .meter{margin:6px 0 2px;height:6px;box-shadow:0 0 0 1px #162224}
+.duel-life .meter>div{background-color:#79d9bd}
+.duel-life .meter.red>div{background-color:#ff8761}
+.duel-place{text-align:center;color:#e4b979;padding:9px 8px;background:#061418;border-top:1px solid #80694a;font:15px/1.25 var(--serif)}
+.arena.illustrated section{padding:20px 18px;align-self:start;background:linear-gradient(135deg,#153239,#081b21);width:100%}
+.illustrated section h2{font-size:clamp(23px,2.1vw,34px);margin-bottom:8px}
+.illustrated .moves{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:10px}
+.illustrated .move{margin:0;padding:8px 5px}
+.illustrated .eyebrow{line-height:1.5;letter-spacing:.11em}
+.illustrated .move small{color:#b8d5c6}
+.artbook{grid-template-columns:minmax(0,2.05fr) minmax(300px,1fr)}
+.artboard{min-width:0;background:#071416}
+.artbook .checker{background-color:#203537;background-image:conic-gradient(#2e4646 25%,transparent 25% 50%,#2e4646 50% 75%,transparent 75%);background-position:0 0;background-size:26px 26px}
+.artbook section{padding:18px}
+.artbook h2{font-size:clamp(25px,2vw,33px)}
+.artbook section button{margin:0;padding:7px 5px;font-size:13px}
+.art-modes,.art-worlds,.art-places{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;padding:10px 0;border-top:1px solid #856944}
+.art-modes{grid-template-columns:repeat(3,minmax(0,1fr))}
+.art-places{grid-template-columns:1fr;padding-bottom:0}
+.art-places button{text-align:left;padding-left:14px!important}
+.art-modes .selected{background:#803820;border-color:#de975b}
+@media(max-width:820px) and (orientation:portrait),(max-width:650px){
+  .arena.illustrated,.artbook{display:block;max-width:650px;margin:10px auto}
+  .arena.illustrated section,.artbook section{padding:12px}
+  .illustrated .duel-view{border-right:0}
+  .duel-place{padding:6px 3px;font-size:14px}
+  .duel-life{padding-top:8px;gap:5%}
+  .duel-life .meter{height:4px;margin:4px 0 0}
+  .duel-life small{font-size:11px}
+  .art-worlds{grid-template-columns:repeat(4,minmax(0,1fr))}
+  .art-worlds button{font-size:clamp(11px,3vw,13px)!important;overflow-wrap:anywhere}
+  .art-places{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .art-places button:first-child{grid-column:1/-1}
+}
+@media(max-height:530px) and (orientation:landscape) and (min-width:651px){
+  #root:has(.arena.illustrated),#root:has(.artbook){padding-inline:10px;padding-bottom:0}
+  #root:has(.arena.illustrated) header,#root:has(.artbook) header{height:48px}
+  .arena.illustrated,.artbook{margin:4px auto;grid-template-columns:minmax(0,1fr) minmax(289px,38%);align-items:center}
+  .illustrated .duel-view{align-self:center}
+  .illustrated .battle-picture,.artboard .battle-picture{max-height:calc(100dvh - 85px);object-fit:contain}
+  .illustrated .duel-life{padding-top:6px}
+  .duel-place{font-size:13px;padding:5px}
+  .arena.illustrated section,.artbook section{padding:9px 12px;max-height:calc(100dvh - 60px);overflow-y:auto;overscroll-behavior:contain;touch-action:pan-y}
+  .illustrated .move{min-height:44px;padding:5px}
+  .illustrated p{font-size:13px;margin-block:5px}
+  .illustrated section h2{font-size:23px}
+}
+@media(prefers-reduced-motion:reduce){.battle-picture{transition:none}}

@@ -70,8 +70,28 @@ function runClient(){
   const inPage={document,window,localStorage:{getItem:k=>local.get(k)??null,setItem:(k,v)=>local.set(k,v)},
     setTimeout(){},clearTimeout(){},Image:class{},requestAnimationFrame(){},cancelAnimationFrame(){}};
   // Loading is intentionally suspended. Exercise input, navigation and replay without a browser.
-  return runInNewContext(src+'\n;({execute,approach,fieldKeys,travelTick,get state(){return s},get game(){return trek},get pane(){return fieldPane}})',inPage);
+  return runInNewContext(src+'\n;({execute,approach,fieldKeys,travelTick,get state(){return s},get game(){return trek},get pane(){return fieldPane},get html(){return root.innerHTML},saves:()=>runs.map(r=>r.snapshot())})',inPage);
 }
+test('Previewing eight guardians and all forty battle sites leaves every family untouched',()=>{
+  const api=runClient();
+  const initial=api.saves();
+  assert.match(api.html,/Battle gallery/);
+  for(const [index,id] of worlds.entries()){
+    const story=load(id).story;
+    for(let site=1;site<=5;site++){
+      api.execute({type:'gallery',mode:'land',index,site});
+      assert.match(api.html,/id="battle-art"/);
+      if(site>1)assert.ok(api.html.includes(story.cities[site-1]));
+      api.execute({type:'gallery',mode:'fight'});
+      assert.doesNotMatch(api.html,/battle-picture checker/);
+    }
+    api.execute({type:'gallery',mode:'cutout'});
+    assert.match(api.html,/battle-picture checker/);
+  }
+  api.execute({type:'world',i:-1});
+  assert.doesNotMatch(api.html,/id="battle-art"/);
+  assert.deepEqual(api.saves(),initial);
+});
 test('On-foot client visits shops, switches eras in place, fights and remembers an exact position',()=>{
   const api=runClient(),send=(type,c={})=>api.execute({type,...c});
   const rest=()=>{

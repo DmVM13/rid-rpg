@@ -121,9 +121,9 @@ function scenery(g,art,kind,slot,x,y,w,opacity=1,mirror=false){
   g.drawImage(art[kind],left,top,width,height,-w/2,-h,w,h);
   g.restore();return h;
 }
-function drawCreature(g,art,index,slot,x,y,n){
-  const col=index%4*3+slot%3,row=Math.floor(index/4)*3+Math.floor(slot/3);
-  g.drawImage(art.creatures,176*col,176*row,176,176,x-n/2,y-n,n,n);
+function drawCreature(g,art,slot,x,y,n){
+  const cell=art.creatures.width/3,col=slot%3,row=Math.floor(slot/3);
+  g.drawImage(art.creatures,cell*col,cell*row,cell,cell,x-n/2,y-n,n,n);
 }
 function lifeFigure(g,a,player,feet,slot,t){
   const run=player.walking,beat=run?Math.sin(player.stride):0;
@@ -200,7 +200,7 @@ export function drawLand(ctx,game,now){
       const size=kind==='gate'?115:82;
       halo(ctx,x,y-29,size*.7,q.done?'#60c2b434':'#e461415c');
       patch(ctx,x,y,32,9,'#03111ba6');
-      drawCreature(ctx,art,f.index,q.enemy,x,y+Math.sin(now*2+x)*1.5,size);
+      drawCreature(ctx,art,q.enemy,x,y+Math.sin(now*2+x)*1.5,size);
     }
     if(kind==='cache'){
       halo(ctx,x,y-10,48,'#f3a94255');scenery(ctx,art,'wild',8,x,y,44);

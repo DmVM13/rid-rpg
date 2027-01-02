@@ -41,9 +41,9 @@ function statusLine(message){
   notice.textContent=message;notice.classList.add('visible');
   clearTimeout(timer);timer=setTimeout(()=>notice.classList.remove('visible'),3000);
 }
-function sprite(key,col,row,style='face',size=grid[key]){
+function sprite(key,col,row,style='face',size=grid[key],aspect=null){
   const [x,y]=size;
-  return `<i aria-hidden="true" class="picture ${style}" style="background-image:var(--${key});background-size:${x*100}% ${y*100}%;background-position:${100*col/(x-1)}% ${100*row/(y-1)}%;aspect-ratio:${style.startsWith('face')?1:1.5*y/x}"></i>`;
+  return `<i aria-hidden="true" class="picture ${style}" style="background-image:var(--${key});background-size:${x*100}% ${y*100}%;background-position:${100*col/(x-1)}% ${100*row/(y-1)}%;aspect-ratio:${aspect??(style.startsWith('face')?1:1.5*y/x)}"></i>`;
 }
 function head(who){
   const n=who.portrait??0;
@@ -132,7 +132,8 @@ function overview(){
   }).join('');
   return `<header>${brand()}<div class="grow"></div><b class="gold">${total} / 40</b>${actBtn('Guide','help',{},'quiet')}</header>
     <main class="home"><div class="mast">${K(tr(onFoot?'RID · Open world':'Atlas of the living and the dead'))}<h1>${textOf(total===40?'Eight lines endure':'Eight thresholds')}</h1>
-    ${P(tr(total===40?'Every family has answered. Revisit the dead or lead another generation.':onFoot?'Choose a land and explore it on foot. Each family keeps its own history.':'Choose a homeland. Each family keeps its own history, silver and equipment.'))}</div>
+    ${P(tr(total===40?'Every family has answered. Revisit the dead or lead another generation.':onFoot?'Choose a land and explore it on foot. Each family keeps its own history.':'Choose a homeland. Each family keeps its own history, silver and equipment.'))}
+    ${onFoot?actBtn('Battle gallery','gallery',{},'accent'):''}</div>
     ${openHint?help():''}${total===40?together():''}<div class="worlds">${all}</div>
     <footer>${textOf('40 towns')}　✦　${textOf('48 road encounters')}　✦　${textOf(onFoot?'24 story bosses and 8 hidden guardians':'24 bosses')}</footer>
     ${runs.some(r=>r.warning)?P(tr('Local saving is unavailable or a backup is damaged. Keep this page open.')):''}</main>`;
@@ -351,9 +352,10 @@ function arena(){
       btn(textOf('Call')+' · '+esc(a.name)+forecast('call',a.id),{type:'play',key:'call',who:a.id},'move accent')):
     join(roadMoves(b),key=>btn(textOf(moves[key]),{type:'step',key},key===(['guard',roadReply(b),'peace'][b.step])?'move accent':'move'));
   const truth=duel&&b.kit.mirror?P(tr('Next')+' · '+tr(intent(b,1).name)):'';
-  return `<article class="arena"><div class="landscape" style="background-image:var(--${w.id})"></div>
+  const stage=onFoot?duelStage(b,hero,b.guardian?o.boss:w.creatures[id]):`<div class="landscape" style="background-image:var(--${w.id})"></div>
     <div class="match"><div>${head(hero)}<strong>${esc(hero.name)}</strong>${bar(b.hp,b.max)}♥ ${b.hp} / ${b.max}　◆ ${b.energy}</div>
-      <div>${b.guardian?guardianPortrait():foe(id)}<strong>${esc(b.guardian?o.boss:w.creatures[id])}</strong>${bar(b.foe,b.total,'red')}♥ ${b.foe} / ${b.total}</div></div>
+      <div>${b.guardian?guardianPortrait():foe(id)}<strong>${esc(b.guardian?o.boss:w.creatures[id])}</strong>${bar(b.foe,b.total,'red')}♥ ${b.foe} / ${b.total}</div></div>`;
+  return `<article class="arena${onFoot?' illustrated':''}">${stage}
     <section>${K(tr('Turn')+' '+b.turn+'/'+(duel?LIMIT:10)+(duel?' · '+tr('Phase')+' '+rank(b.phase)+' · '+tr(s.mode):''))}
     <h2>${esc(caption)}</h2>${P(tip)}${truth}
     ${duel&&b.knot?'<b class="gold">'+textOf('Break the knot')+' · '+answer(b).map(k=>textOf(moves[k])).join(' → ')+'</b>':''}
@@ -392,8 +394,10 @@ function render(){
   root.innerHTML=caption+warning+(openHint?help():'')+
    (s.pending?inheritance():s.fight||s.road?arena():
       `<main class="game">${paneMap()}<aside><nav>${tabs}</nav><div class="panel">${resultMessage()}${panels[tab]()}</div></aside></main>`);
+  if(onFoot&&(s.fight||s.road))mountBattle(battleSpec());
 }
 function execute(c){
+  if(onFoot&&c.type==='gallery'&&region<0)return gallery(c);
   if(onFoot&&fieldDispatch(c))return;
   const oldTab=tab,oldRegion=region,old=region>=0?runs[region].state:null;
   const previous=document.querySelector('.panel')?.scrollTop??0;
